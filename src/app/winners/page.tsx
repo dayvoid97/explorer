@@ -27,7 +27,7 @@ interface Winner {
 
 const WINNERS: Winner[] = [
   {
-    name: 'Warren Buffet',
+    name: 'Warren Buffett',
     tag: 'The American Exceptionalist . 1930 - Dec.1 2026',
     body: 'THE ONLY BILLIONAIRE EVERYONE RESPECTED. Warren shows it is possible to net a $100 billion plus on a single long-term investment. Buffet is known for his beliefs on American Exceptionalism. Took berkshire Hataway from a mill to a trillion dollar valuation company that has a hand in almost everything the US economy touches. RIP , Legend! ',
     memoriam: true,
