@@ -27,6 +27,12 @@ interface Winner {
 
 const WINNERS: Winner[] = [
   {
+    name: 'Warren Buffet',
+    tag: 'The American Exceptionalist . 1930 - Dec.1 2026',
+    body: 'THE ONLY BILLIONAIRE EVERYONE RESPECTED. Warren shows it is possible to net a $100 billion plus on a single long-term investment. Buffet is known for his beliefs on American Exceptionalism. Took berkshire Hataway from a mill to a trillion dollar valuation company that has a hand in almost everything the US economy touches. RIP , Legend! ',
+    memoriam: true,
+  },
+  {
     name: 'Paul Graham',
     tag: 'The Essayist of Silicon Valley',
     body: 'Built Viaweb, sold it to Yahoo, then co-founded Y Combinator and rewired how the world funds young companies. Airbnb, Stripe, Dropbox, Reddit — thousands of startups trace their first check, and their first real advice, back to PG. His essays taught a generation to make something people want.',
@@ -35,6 +41,7 @@ const WINNERS: Winner[] = [
     name: 'Jim Simons',
     tag: 'The Man Who Solved the Market · 1938–2024',
     body: 'World-class mathematician turned founder of Renaissance Technologies. The Medallion Fund posted returns no one else has ever come close to, decade after decade, by trusting data over ego. He then gave billions away to math and science education. The greatest quant who ever lived.',
+    memoriam: true,
   },
   {
     name: 'The Investors of Nepal',
@@ -102,14 +109,14 @@ export default function WinnersPage() {
         {/* Hero */}
         <header className="mb-16 text-center">
           <p className="uppercase tracking-widest text-sm text-gray-400 mb-4" style={grotesk}>
-            Financial Gurkha is for the winners
+            FINANCIAL GURKHA IS FOR THE WINNERS
           </p>
           <h1 className="text-5xl sm:text-7xl leading-none mb-6" style={serif}>
             THE WINNERS
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto" style={grotesk}>
-            A hall of fame for the biggest Ws of life. Builders, traders, teachers, parents, and one
-            city. Only dubs in the chat.
+            A hall of fame for the biggest Ws of life. Investors, Builders, traders, teachers,
+            parents, and one city. Only dubs in the chat.
           </p>
         </header>
 
