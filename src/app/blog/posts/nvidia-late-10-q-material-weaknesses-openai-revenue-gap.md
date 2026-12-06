@@ -24,35 +24,27 @@ author: 'Niraj Neupane'
 
 ![Nvidia CEO Jensen Huang is sworn in before a Senate hearing in Washington on December 3](/nvidia-late-10-q-material-weaknesses-openai-revenue-gap/hero_jensen_huang_senate_hearing.jpg)
 
-_Photo: [CONFIRM CREDIT AND LICENSE BEFORE PUBLISHING]_
-
 _MARKETS · GOVERNANCE · ACCOUNTING · AI · MODEL RISK · NEW RESEARCH_
 
 **By Niraj Neupane, CA (ICAI)**
 _Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute · Founder, Wall Street Feed_
 
-> **Contributing author.** Not Financial Gurkha views. Views of the author.
-
 _Disclaimer: This article is for educational purposes only and is not investment advice._
-
-> **Position disclosure:** [CONFIRM BEFORE PUBLISHING: whether the author holds a position in NVIDIA (NVDA), or in other securities discussed.]
-
-> **AI disclosure:** [CONFIRM BEFORE PUBLISHING: if AI drafted or generated any text or images, say so in one line; otherwise delete this line.]
 
 On Friday, the most important company in the AI economy told the SEC it could not file its quarterly report on time and that its internal controls had failed at the top. On the same day, a report said OpenAI's revenue was running about 20% below its own target. The market had stopped asking how fast AI is growing. It started asking whether the numbers can be trusted, and whether the money is really there.
 
 ## The 60-Second Version
 
-| | |
-|---|---|
-| **−0.01%** | S&P 500 for the week, to 7,297.07: flat |
-| **−1.47%** | S&P 500 on Friday alone, as AI stocks sold off |
-| **−7.81%** | Nvidia on Friday, to $138.81; about $283 billion of market value lost |
-| **−43%** | Nvidia below its 52-week high of $243.37 |
-| **3** | Material weaknesses in Nvidia's internal control over financial reporting |
-| **2006** | The last time Nvidia missed a quarterly filing deadline |
-| **≈ 20%** | OpenAI's reported revenue shortfall against its internal Q4 target |
-| **−6,000** | November payrolls, against a forecast of about +86,000 |
+|            |                                                                           |
+| ---------- | ------------------------------------------------------------------------- |
+| **−0.01%** | S&P 500 for the week, to 7,297.07: flat                                   |
+| **−1.47%** | S&P 500 on Friday alone, as AI stocks sold off                            |
+| **−7.81%** | Nvidia on Friday, to $138.81; about $283 billion of market value lost     |
+| **−43%**   | Nvidia below its 52-week high of $243.37                                  |
+| **3**      | Material weaknesses in Nvidia's internal control over financial reporting |
+| **2006**   | The last time Nvidia missed a quarterly filing deadline                   |
+| **≈ 20%**  | OpenAI's reported revenue shortfall against its internal Q4 target        |
+| **−6,000** | November payrolls, against a forecast of about +86,000                    |
 
 - **What happened.** Nvidia filed a Form 12b-25 (NT 10-Q) on December 4, disclosing three material weaknesses in internal control, all tied to senior management. It also said earlier conclusions that its controls were effective, including its auditor PwC's opinion, "should no longer be relied upon." The same day, The Wall Street Journal reported that OpenAI's annualized revenue had stalled at about $50 billion.
 - **What it means.** The two biggest risks to the AI trade are no longer valuation and rates. They are **trust in reported numbers** at the supplier, and **revenue reality** at the customer. Both surfaced on the same Friday.
@@ -60,30 +52,48 @@ On Friday, the most important company in the AI economy told the SEC it could no
 
 ### What's in this report
 
+- [The 60-Second Version](#the-60-second-version)
+  - [What's in this report](#whats-in-this-report)
 - [1. A flat week that hid a sharp Friday](#1-a-flat-week-that-hid-a-sharp-friday)
 - [2. The filing: what Nvidia actually told the SEC](#2-the-filing-what-nvidia-actually-told-the-sec)
+  - [2.1 An expanded board investigation](#21-an-expanded-board-investigation)
+  - [2.2 Three material weaknesses](#22-three-material-weaknesses)
+  - [2.3 Non-reliance on earlier conclusions](#23-non-reliance-on-earlier-conclusions)
+  - [2.4 Two further reviews](#24-two-further-reviews)
+  - [2.5 What the filing does _not_ say](#25-what-the-filing-does-not-say)
 - [3. Why a "material weakness" matters: an accountant's reading](#3-why-a-material-weakness-matters-an-accountants-reading)
+  - [3.1 What a material weakness is](#31-what-a-material-weakness-is)
+  - [3.2 Why these three are unusually serious](#32-why-these-three-are-unusually-serious)
+  - [3.3 Why the certifications matter](#33-why-the-certifications-matter)
+  - [3.4 What happens next](#34-what-happens-next)
 - [4. The demand signal: OpenAI's revenue gap](#4-the-demand-signal-openais-revenue-gap)
 - [5. Growth is not the question any more](#5-growth-is-not-the-question-any-more)
 - [6. The macro backdrop: a weak jobs report before a rate hike](#6-the-macro-backdrop-a-weak-jobs-report-before-a-rate-hike)
 - [7. What the research says: controls and models fail the same way](#7-what-the-research-says-controls-and-models-fail-the-same-way)
+  - [7.1 Passing validation on average, failing in stress](#71-passing-validation-on-average-failing-in-stress)
+  - [7.2 New on SSRN: Taming the Tail](#72-new-on-ssrn-taming-the-tail)
+  - [7.3 The strong models fail too](#73-the-strong-models-fail-too)
+  - [7.4 A good average can hide a bad regime](#74-a-good-average-can-hide-a-bad-regime)
 - [8. The case against my reading](#8-the-case-against-my-reading)
 - [9. What to watch](#9-what-to-watch)
 - [Frequently Asked Questions](#frequently-asked-questions)
 - [Conclusion and Key Takeaways](#conclusion-and-key-takeaways)
+  - [Your take](#your-take)
 - [Methodology and Sources](#methodology-and-sources)
+  - [Read the research](#read-the-research)
+  - [About the author](#about-the-author)
 
 ## 1. A flat week that hid a sharp Friday
 
 ![A flat week that hid a sharp Friday](/nvidia-late-10-q-material-weaknesses-openai-revenue-gap/fig1_week_vs_friday.png)
 
-| Index | Friday close | Friday | Week |
-|---|---|---|---|
-| S&P 500 | 7,297.07 | −1.47% | **−0.01%** |
-| Dow Jones | 50,760.79 | −0.77% | −0.03% |
-| Nasdaq Composite | 24,186.78 | −2.37% | +0.24% |
-| Russell 2000 | 2,772.90 | −0.21% | **+0.82%** |
-| VIX | 21.67 | +17.4% | |
+| Index            | Friday close | Friday | Week       |
+| ---------------- | ------------ | ------ | ---------- |
+| S&P 500          | 7,297.07     | −1.47% | **−0.01%** |
+| Dow Jones        | 50,760.79    | −0.77% | −0.03%     |
+| Nasdaq Composite | 24,186.78    | −2.37% | +0.24%     |
+| Russell 2000     | 2,772.90     | −0.21% | **+0.82%** |
+| VIX              | 21.67        | +17.4% |            |
 
 Through Thursday, the S&P 500 was up about 1.5% for the week. Friday took all of it back. Chip stocks fell 6.4% in a single session and Nvidia fell nearly 8%.
 
@@ -112,27 +122,27 @@ The board's independent investigation, which began November 8 and is run by outs
 
 ### 2.2 Three material weaknesses
 
-| Material weakness | What the filing says |
-|---|---|
-| **1. Control environment** | Senior management "failed to set an appropriate tone at the top" |
-| **2. Reporting of relationships** | Senior management failed to report relationships as the Code of Conduct requires |
+| Material weakness                   | What the filing says                                                                                                  |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| **1. Control environment**          | Senior management "failed to set an appropriate tone at the top"                                                      |
+| **2. Reporting of relationships**   | Senior management failed to report relationships as the Code of Conduct requires                                      |
 | **3. Communication and escalation** | Prior Speak Up Hotline reports involving a former executive officer "were not escalated to the appropriate personnel" |
 
 ### 2.3 Non-reliance on earlier conclusions
 
 On December 3, after discussions with the Audit Committee, Nvidia concluded that the following **should no longer be relied upon**:
 
-| Prior conclusion | Period |
-|---|---|
-| Management's assessment that internal control over financial reporting was effective | As of January 25, 2026 (fiscal 2026 annual report) |
-| PwC's audit report on internal control over financial reporting | Same date |
-| Disclosure-controls conclusions | Annual report, and the 10-Qs for the quarters ended April 26 and July 26, 2026 |
+| Prior conclusion                                                                     | Period                                                                         |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| Management's assessment that internal control over financial reporting was effective | As of January 25, 2026 (fiscal 2026 annual report)                             |
+| PwC's audit report on internal control over financial reporting                      | Same date                                                                      |
+| Disclosure-controls conclusions                                                      | Annual report, and the 10-Qs for the quarters ended April 26 and July 26, 2026 |
 
 ### 2.4 Two further reviews
 
 Nvidia is re-evaluating **certain shipments of controlled products in Taiwan** for U.S. export compliance and any related accounting, reporting and control implications. It is also re-evaluating its **disclosures in light of recent Congressional hearings**.
 
-### 2.5 What the filing does *not* say
+### 2.5 What the filing does _not_ say
 
 This matters as much as what it does say:
 
@@ -151,7 +161,7 @@ As a Chartered Accountant, I want to explain why this disclosure deserves more a
 
 ### 3.1 What a material weakness is
 
-Under PCAOB auditing standard AS 2201, a material weakness is *a deficiency, or a combination of deficiencies, in internal control over financial reporting, such that there is a reasonable possibility that a material misstatement of the company's annual or interim financial statements will not be prevented or detected on a timely basis.*
+Under PCAOB auditing standard AS 2201, a material weakness is _a deficiency, or a combination of deficiencies, in internal control over financial reporting, such that there is a reasonable possibility that a material misstatement of the company's annual or interim financial statements will not be prevented or detected on a timely basis._
 
 The key word is **possibility**. A material weakness does not mean a misstatement has occurred. It means the controls that should catch one cannot be relied on to do so.
 
@@ -161,13 +171,13 @@ Most material weaknesses are **process-level**: a reconciliation that was not re
 
 Nvidia's three are **entity-level**, and they sit in the **control environment**, the first and foundational component of the COSO internal control framework that U.S. companies use. Every other control depends on it:
 
-| COSO component | Role | Affected here? |
-|---|---|---|
-| **Control environment** (tone at the top, integrity, ethics, oversight) | The foundation for everything else | **Yes: weakness 1** |
-| Risk assessment | Identifying what could go wrong | Indirectly |
-| Control activities | The specific checks and approvals | Not stated |
-| **Information and communication** | Getting the right information to the right people | **Yes: weaknesses 2 and 3** |
-| Monitoring | Checking that controls work over time | **Yes: hotline reports not escalated** |
+| COSO component                                                          | Role                                              | Affected here?                         |
+| ----------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------------- |
+| **Control environment** (tone at the top, integrity, ethics, oversight) | The foundation for everything else                | **Yes: weakness 1**                    |
+| Risk assessment                                                         | Identifying what could go wrong                   | Indirectly                             |
+| Control activities                                                      | The specific checks and approvals                 | Not stated                             |
+| **Information and communication**                                       | Getting the right information to the right people | **Yes: weaknesses 2 and 3**            |
+| Monitoring                                                              | Checking that controls work over time             | **Yes: hotline reports not escalated** |
 
 When the weakness sits at the top, it is **pervasive**: it can affect any account, because the people who sign off on the numbers are the ones whose conduct is in question. That is why the remediation is harder. You cannot fix "tone at the top" by adding a reconciliation.
 
@@ -179,13 +189,13 @@ The disclosure-control conclusions in those reports are now among those that "sh
 
 ### 3.4 What happens next
 
-| Date / step | What to watch |
-|---|---|
-| **December 9** | Deadline to file the 10-Q within the extension. A 10-Q filed in time is treated as timely under Rule 12b-25. |
-| If December 9 is missed | Exchange deficiency notices and questions about eligibility for shelf registration become possible (general practice, not stated in Nvidia's filing). |
-| The 10-Q itself | Whether it contains new disclosures on Taiwan shipments, related parties or export exposure. |
-| Remediation plan | How and when the three weaknesses will be fixed, and who will own it. |
-| PwC | Whether the auditor's report on the 10-Q and next annual report contains an adverse opinion on internal control (expected when a material weakness exists at year end). |
+| Date / step             | What to watch                                                                                                                                                           |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **December 9**          | Deadline to file the 10-Q within the extension. A 10-Q filed in time is treated as timely under Rule 12b-25.                                                            |
+| If December 9 is missed | Exchange deficiency notices and questions about eligibility for shelf registration become possible (general practice, not stated in Nvidia's filing).                   |
+| The 10-Q itself         | Whether it contains new disclosures on Taiwan shipments, related parties or export exposure.                                                                            |
+| Remediation plan        | How and when the three weaknesses will be fixed, and who will own it.                                                                                                   |
+| PwC                     | Whether the auditor's report on the 10-Q and next annual report contains an adverse opinion on internal control (expected when a material weakness exists at year end). |
 
 ---
 
@@ -199,15 +209,15 @@ _Photo: [CONFIRM CREDIT AND LICENSE BEFORE PUBLISHING]_
 
 If the Nvidia filing raised questions about the **supply side** of the AI economy, the Wall Street Journal report raised questions about the **demand side**.
 
-| OpenAI, as reported by the WSJ | |
-|---|---|
-| Annualized revenue, end of November | **about $50 billion** |
-| Change over two months | roughly **flat** |
-| Versus internal fourth-quarter target | **about 20% below** |
-| Reported cause | a sluggish debut for its latest model, GPT-6.2 |
+| OpenAI, as reported by the WSJ          |                                                                    |
+| --------------------------------------- | ------------------------------------------------------------------ |
+| Annualized revenue, end of November     | **about $50 billion**                                              |
+| Change over two months                  | roughly **flat**                                                   |
+| Versus internal fourth-quarter target   | **about 20% below**                                                |
+| Reported cause                          | a sluggish debut for its latest model, GPT-6.2                     |
 | Company response (via a source to CNBC) | broader trends "remain strong"; internal targets "may be volatile" |
 
-*OpenAI is private; these figures are from press reports, not audited statements.*
+_OpenAI is private; these figures are from press reports, not audited statements._
 
 Why does a private company's revenue move public stocks? Because OpenAI sits at the center of a web of very large commitments to buy computing capacity. Oracle's roughly **$300 billion** agreement with OpenAI is reported to represent about **45% of Oracle's backlog**. Chipmakers, cloud providers and data-center operators have all built capacity on the assumption that OpenAI's revenue keeps compounding.
 
@@ -225,10 +235,10 @@ The report also widened a competitive gap. Rival Anthropic reportedly booked abo
 
 Two strong earnings reports earlier in the week show how much the market's question has changed.
 
-| Company | Results | Market reaction |
-|---|---|---|
-| **Marvell** (Q3 FY2027) | Record revenue of **$3.155B**, up 52%; data-center revenue up 75% to $2.65B; Q4 guide $3.9B ±5%; FY2028 outlook raised to above $22B | Guidance fell short of the highest estimates |
-| **Salesforce** (Q3 FY2027) | Revenue of **$11.6B**, up 13%, above estimates; adjusted EPS $4.14 vs about $3.45 expected; full-year midpoint raised | Shares fell about **10%** after hours on a Q4 guide of 8%–10% growth |
+| Company                    | Results                                                                                                                              | Market reaction                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------- |
+| **Marvell** (Q3 FY2027)    | Record revenue of **$3.155B**, up 52%; data-center revenue up 75% to $2.65B; Q4 guide $3.9B ±5%; FY2028 outlook raised to above $22B | Guidance fell short of the highest estimates                         |
+| **Salesforce** (Q3 FY2027) | Revenue of **$11.6B**, up 13%, above estimates; adjusted EPS $4.14 vs about $3.45 expected; full-year midpoint raised                | Shares fell about **10%** after hours on a Q4 guide of 8%–10% growth |
 
 Both companies grew. Salesforce beat on revenue and earnings and raised its annual outlook. Its stock still fell 10%, because the next quarter's growth rate slowed.
 
@@ -244,13 +254,13 @@ This is the same pattern that has defined the past five weeks: **good results ar
 
 ![Hiring stalls days before an expected rate hike](/nvidia-late-10-q-material-weaknesses-openai-revenue-gap/fig4_jobs.png)
 
-| November jobs report | |
-|---|---|
-| Nonfarm payrolls | **−6,000** (consensus about +86,000) |
-| Revisions to September and October | **−78,000** combined |
-| Prior 12-month average | +67,000 a month |
-| Unemployment rate | **4.0%**, down from 4.1%, because the labor force shrank by about 178,000 |
-| Wage growth | about 3.0% year over year |
+| November jobs report               |                                                                           |
+| ---------------------------------- | ------------------------------------------------------------------------- |
+| Nonfarm payrolls                   | **−6,000** (consensus about +86,000)                                      |
+| Revisions to September and October | **−78,000** combined                                                      |
+| Prior 12-month average             | +67,000 a month                                                           |
+| Unemployment rate                  | **4.0%**, down from 4.1%, because the labor force shrank by about 178,000 |
+| Wage growth                        | about 3.0% year over year                                                 |
 
 On the surface, unemployment fell. Underneath, employers cut jobs, earlier months were revised sharply lower, and the unemployment rate improved only because fewer people were looking for work.
 
@@ -270,11 +280,11 @@ Nvidia's internal controls were certified effective in its annual report as of J
 
 That is precisely the failure pattern my research documents in **market-risk models**:
 
-| Paper | What it found |
-|---|---|
-| [**When Backtests Lie**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318) | VaR models that pass the standard backtests a supervisor emphasizes breach **two to five times** their target rate in stress |
-| [**When the Tail Lies Too**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689721) | Expected Shortfall, the Basel FRTB capital measure, understates realized stress losses by **10% to 44%**, and the mandated checks do not catch it |
-| [**Taming the Tail**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181) *(new)* | A regime-aware calibration method repairs both failures where strong conventional models do not |
+| Paper                                                                                      | What it found                                                                                                                                     |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**When Backtests Lie**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318)      | VaR models that pass the standard backtests a supervisor emphasizes breach **two to five times** their target rate in stress                      |
+| [**When the Tail Lies Too**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689721)  | Expected Shortfall, the Basel FRTB capital measure, understates realized stress losses by **10% to 44%**, and the mandated checks do not catch it |
+| [**Taming the Tail**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181) _(new)_ | A regime-aware calibration method repairs both failures where strong conventional models do not                                                   |
 
 In each case, the problem is the same: **a validation that looks clean on average hides a failure in the regime that matters most.** For a risk model, that regime is a market crisis. For a company's controls, it is the moment the people at the top come under scrutiny.
 
@@ -282,18 +292,17 @@ In each case, the problem is the same: **a validation that looks clean on averag
 
 > **Taming the Tail: Regime-Adaptive Conformal Calibration of Value-at-Risk and Expected Shortfall**
 > Niraj Neupane, CA (ICAI) · November 2026
-> **SSRN:** [papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181)
-> **Replication code and data:** [github.com/nirajneupane17/racc](https://github.com/nirajneupane17/racc)
+> **SSRN:** [papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181) > **Replication code and data:** [github.com/nirajneupane17/racc](https://github.com/nirajneupane17/racc)
 
 The first two papers diagnosed the problem. This one supplies a remedy: **Regime-Adaptive Conformal Calibration (RACC)**. In plain terms, RACC keeps **two separate memories** of how a risk model has been wrong, one for calm markets and one for stressed markets, and recalibrates from the memory that matches today's conditions. It adjusts online: if breaches in the current regime run above target, it widens the risk estimate; if they run below, it tightens.
 
 Its design principles map directly onto what a good control system needs:
 
-| RACC property | Why it matters for governance |
-|---|---|
-| **Model-agnostic** | Layers onto the risk engine a bank already runs; nothing is replaced |
-| **Point-in-time** | Uses only information available before each forecast; no look-ahead |
-| **Auditable** | A few state variables per regime that a validator can read and reproduce |
+| RACC property               | Why it matters for governance                                                                                                      |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| **Model-agnostic**          | Layers onto the risk engine a bank already runs; nothing is replaced                                                               |
+| **Point-in-time**           | Uses only information available before each forecast; no look-ahead                                                                |
+| **Auditable**               | A few state variables per regime that a validator can read and reproduce                                                           |
 | **Honest about its limits** | The VaR leg carries a formal coverage guarantee per regime; the ES leg is a transparent, bounded adjustment, and the paper says so |
 
 ### 7.3 The strong models fail too
@@ -302,27 +311,27 @@ Its design principles map directly onto what a good control system needs:
 
 The paper tests RACC against the methods desks actually use, Filtered Historical Simulation (FHS) and GARCH–EVT, under the full validation battery.
 
-| S&P 500, 97.5%, 2000–2026 | Breach rate | Kupiec p | Stress Λ | ES tests | Stress ES severity | Pinball loss | Full battery |
-|---|---|---|---|---|---|---|---|
-| Gaussian (weak base) | 3.78% | 0.000 | 4.94 | fail | 1.38 | 0.00096 | FAIL |
-| Filtered Historical Simulation | 3.09% | 0.004 | 1.69 | fail | 1.10 | 0.00081 | FAIL |
-| GARCH–EVT | 3.06% | 0.007 | 1.65 | fail | 1.09 | 0.00081 | FAIL |
-| **RACC** | **2.54%** | **0.834** | **1.07** | **pass** | **1.02** | **0.00078** | **PASS** |
+| S&P 500, 97.5%, 2000–2026      | Breach rate | Kupiec p  | Stress Λ | ES tests | Stress ES severity | Pinball loss | Full battery |
+| ------------------------------ | ----------- | --------- | -------- | -------- | ------------------ | ------------ | ------------ |
+| Gaussian (weak base)           | 3.78%       | 0.000     | 4.94     | fail     | 1.38               | 0.00096      | FAIL         |
+| Filtered Historical Simulation | 3.09%       | 0.004     | 1.69     | fail     | 1.10               | 0.00081      | FAIL         |
+| GARCH–EVT                      | 3.06%       | 0.007     | 1.65     | fail     | 1.09               | 0.00081      | FAIL         |
+| **RACC**                       | **2.54%**   | **0.834** | **1.07** | **pass** | **1.02**           | **0.00078**  | **PASS**     |
 
-*Source: Neupane (2026), Taming the Tail, Table 1. Target breach rate 2.5%. Λ = stress breach rate ÷ target; 1.00 is correct. Lower pinball loss is better.*
+_Source: Neupane (2026), Taming the Tail, Table 1. Target breach rate 2.5%. Λ = stress breach rate ÷ target; 1.00 is correct. Lower pinball loss is better._
 
-FHS and GARCH–EVT, the "better models", still breach about 65%–70% more often than target in stress and fail both Expected Shortfall tests. A well-specified volatility filter and an extreme-value tail are not enough, because a fixed tail does not adapt as the regime turns. RACC, wrapping deliberately the *weakest* base model, passes every pillar, at the **lowest pinball loss**. It is more accurate, not merely more conservative.
+FHS and GARCH–EVT, the "better models", still breach about 65%–70% more often than target in stress and fail both Expected Shortfall tests. A well-specified volatility filter and an extreme-value tail are not enough, because a fixed tail does not adapt as the regime turns. RACC, wrapping deliberately the _weakest_ base model, passes every pillar, at the **lowest pinball loss**. It is more accurate, not merely more conservative.
 
 ![Zero, zero, zero, five, six](/nvidia-late-10-q-material-weaknesses-openai-revenue-gap/fig8_racc_passes.png)
 
 | Assets passing the full battery at 97.5% (of six) | Volatility-based regime | VIX-based regime |
-|---|---|---|
-| Gaussian | 0 | |
-| Filtered Historical Simulation | 0 | |
-| GARCH–EVT | 0 | |
-| **RACC** | **5** | **6** |
+| ------------------------------------------------- | ----------------------- | ---------------- |
+| Gaussian                                          | 0                       |                  |
+| Filtered Historical Simulation                    | 0                       |                  |
+| GARCH–EVT                                         | 0                       |                  |
+| **RACC**                                          | **5**                   | **6**            |
 
-*Source: Neupane (2026), Taming the Tail, Tables 2 and 4.*
+_Source: Neupane (2026), Taming the Tail, Tables 2 and 4._
 
 ### 7.4 A good average can hide a bad regime
 
@@ -330,12 +339,12 @@ FHS and GARCH–EVT, the "better models", still breach about 65%–70% more ofte
 
 The single most relevant result for this week is the paper's ablation test. A **regime-blind** version, which calibrates from one pooled history, reaches roughly the same average accuracy as RACC. But it gets there by being wrong in both directions:
 
-| S&P 500, 97.5% | Calm Λ | Stress Λ |
-|---|---|---|
-| RACC (regime-aware) | **1.01** | **1.07** |
-| Global conformal (regime-blind) | 1.11 | **0.49** |
+| S&P 500, 97.5%                  | Calm Λ   | Stress Λ |
+| ------------------------------- | -------- | -------- |
+| RACC (regime-aware)             | **1.01** | **1.07** |
+| Global conformal (regime-blind) | 1.11     | **0.49** |
 
-*Source: Neupane (2026), Taming the Tail, Table 5.*
+_Source: Neupane (2026), Taming the Tail, Table 5._
 
 The regime-blind method runs hot in calm markets and over-covers stress, breaching at only half the target rate. That sounds safe, but it means holding too much capital exactly when capital is scarcest.
 
@@ -357,14 +366,14 @@ The governance parallel is direct. An annual control certification is a **regime
 
 ## 9. What to watch
 
-| Date / signal | Why it matters |
-|---|---|
-| **Wed, Dec 9: Nvidia 10-Q deadline** | Filing on time with no new surprises would ease the governance discount; a further delay would deepen it |
-| **Wed, Dec 9: Fed decision** | A hike into a stalling labor market raises recession risk |
-| **Thu, Dec 10: November CPI** | Headline expected flat month on month; a hot print would make the Fed's path harder |
-| **The content of Nvidia's 10-Q** | New disclosures on Taiwan shipments, export exposure or related parties would matter more than the headline numbers |
-| **OpenAI's response and suppliers' commentary** | Any sign that capacity contracts are being renegotiated would turn a revenue story into a credit story |
-| **Market breadth** | If AI keeps falling while most stocks rise, the market is repricing one theme, not the economy |
+| Date / signal                                   | Why it matters                                                                                                      |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **Wed, Dec 9: Nvidia 10-Q deadline**            | Filing on time with no new surprises would ease the governance discount; a further delay would deepen it            |
+| **Wed, Dec 9: Fed decision**                    | A hike into a stalling labor market raises recession risk                                                           |
+| **Thu, Dec 10: November CPI**                   | Headline expected flat month on month; a hot print would make the Fed's path harder                                 |
+| **The content of Nvidia's 10-Q**                | New disclosures on Taiwan shipments, export exposure or related parties would matter more than the headline numbers |
+| **OpenAI's response and suppliers' commentary** | Any sign that capacity contracts are being renegotiated would turn a revenue story into a credit story              |
+| **Market breadth**                              | If AI keeps falling while most stocks rise, the market is repricing one theme, not the economy                      |
 
 ## Frequently Asked Questions
 
@@ -415,6 +424,7 @@ Is Nvidia's late filing a governance problem that will pass once the 10-Q is fil
 This is a contributing-author article. The analysis, figures and sources are the author's, listed below as supplied. Financial Gurkha has not independently verified them, and the views are the author's own, not Financial Gurkha's. OpenAI is private, and its figures come from press reports. Research results are historical. Charts are the author's own.
 
 **Nvidia**
+
 - [NVIDIA, Form NT 10-Q for the quarter ended October 25, 2026 (filed Dec 4, 2026)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm)
 - [NVIDIA, 10-Q for the quarter ended April 26, 2026, Exhibits 31.1 and 32.1 (certifications)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000052/nvda2027q1ex311.htm)
 - [NVIDIA, Form 8-K on CEO reinstatement (Nov 23, 2026)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
@@ -425,6 +435,7 @@ This is a contributing-author article. The analysis, figures and sources are the
 - [Filing Insights, NVIDIA's late 10-Q (Dec 3 close, 52-week high)](https://filinginsights.substack.com/p/nvidias-late-10-q-what-the-sec-form)
 
 **OpenAI and AI stocks**
+
 - [Bloomberg, OpenAI revenue slowdown report fuels global AI selloff](https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says)
 - [CNBC, Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)
 - [The Motley Fool, OpenAI is reportedly 20% behind its revenue target (Oracle backlog share)](https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/)
@@ -432,12 +443,14 @@ This is a contributing-author article. The analysis, figures and sources are the
 - [NewsLantern, OpenAI misses revenue target (Anthropic comparison)](https://newslantern.com/news/26880/2026-12-04/openai-misses-revenue-target-by-20-triggering-broad-ai-sector-sell-off)
 
 **Earnings**
+
 - Marvell Q3 FY2027 results: [Earnings Whispers](https://www.earningswhispers.com/epsdetails/MRVL/202610), [Neoteo](https://www.neoteo.com/en/marvell-reported-record-fiscal-q3-2027-revenue-up-52)
 - [Salesforce, Record third quarter fiscal 2027 results](https://finviz.com/news/429358/salesforce-delivers-record-third-quarter-fiscal-2027-results)
 - [StockAnalysis, Salesforce Q3 and Q4 forecast](https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/)
 - [Four Week MBA, Salesforce falls 10% late](https://fourweekmba.com/ai-salesforce-tops-its-guide-with-11-63b-then-falls-10-late/)
 
 **Markets and macro**
+
 - [AP via WTOP, How major US stock indexes fared Friday 12/4/2026](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026)
 - [Yahoo Finance / AP, weekly changes](https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html)
 - [Open Outcry, Weekly market wrap-up and look ahead (chip stocks, Fed, calendar)](https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-948)
@@ -447,6 +460,7 @@ This is a contributing-author article. The analysis, figures and sources are the
 - [CEO Economy, payrolls and labor force](https://ceoeconomy.com/article/us-jobs-report-november-2026-payrolls-fall-6000)
 
 **Standards and research**
+
 - PCAOB Auditing Standard AS 2201, An Audit of Internal Control Over Financial Reporting That Is Integrated with An Audit of Financial Statements.
 - COSO (2013), Internal Control: Integrated Framework.
 - Neupane, N. (2026). [Taming the Tail: Regime-Adaptive Conformal Calibration of Value-at-Risk and Expected Shortfall](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181). SSRN 7738181.
