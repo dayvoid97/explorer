@@ -31,7 +31,7 @@ function RailAdBox() {
   return (
     <aside className="mt-10" aria-label="Advertisement">
       <div ref={ref} className="ad-slot sticky top-28">
-        <div className="border-y-2 border-stone-800 py-3">
+        <div className="border-y-2 border-black py-3">
           <AdLabel align="center" />
           <div className="mx-auto h-[600px] w-[300px]">
             {shouldRender && (

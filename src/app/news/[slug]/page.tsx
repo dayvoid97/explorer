@@ -94,7 +94,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
         <main className="lg:col-span-3">
           <Link
             href="/news"
-            className="inline-flex items-center text-sm font-semibold text-amber-700 hover:text-amber-900 mb-6 transition"
+            className="inline-flex items-center text-sm font-semibold text-black/70 hover:text-black mb-6 transition"
           >
             <span className="mr-2">←</span>
             All news
@@ -102,23 +102,23 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
 
           {/* Warm fuzzy card — the news desk's home. Cream paper, soft edges,
               friendly serif: the opposite of a trading terminal. */}
-          <article className="max-w-3xl rounded-2xl border border-amber-100 bg-[#FDF9F0] p-6 sm:p-10 shadow-[0_2px_24px_rgba(201,162,75,0.08)]">
+          <article className="max-w-3xl rounded-2xl border border-black/15 bg-white p-6 sm:p-10 shadow-[0_2px_24px_rgba(0,0,0,0.06)]">
             <p
               className="mb-4 text-sm font-bold uppercase"
-              style={{ letterSpacing: '0.22em', color: '#C9A24B' }}
+              style={{ letterSpacing: '0.22em', color: 'rgba(0, 0, 0, 0.6)' }}
             >
               The Daily Brief
             </p>
 
             <h1
-              className="text-3xl sm:text-4xl font-bold mb-4 text-stone-900"
+              className="text-3xl sm:text-4xl font-bold mb-4 text-black"
               style={{ fontFamily: "'Freight Big Pro', Georgia, serif", letterSpacing: '-0.02em' }}
             >
               {item.headline}
             </h1>
 
             <p
-              className="text-lg sm:text-xl text-stone-600 mb-6 leading-relaxed"
+              className="text-lg sm:text-xl text-black/65 mb-6 leading-relaxed"
               style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
             >
               {item.dek}
@@ -126,7 +126,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
 
             {/* Cover image — shown when the brief sets an `image` in frontmatter. */}
             {item.image && (
-              <figure className="relative mb-8 aspect-video overflow-hidden rounded-xl border border-amber-100 bg-[#efe6d2]">
+              <figure className="relative mb-8 aspect-video overflow-hidden rounded-xl border border-black/15 bg-black/5">
                 <NewsThumb
                   src={item.image}
                   alt={item.headline}
@@ -136,9 +136,9 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
               </figure>
             )}
 
-            <div className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-stone-500">
+            <div className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-black/55">
               <span>Financial Gurkha News Desk</span>
-              <span className="text-stone-300">·</span>
+              <span className="text-black/25">·</span>
               <time dateTime={toIsoDate(item.date)}>{formatNewsDate(item.date, 'long')}</time>
             </div>
 
@@ -147,7 +147,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
                 {item.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="text-sm bg-amber-100/70 px-3 py-1 rounded-full text-amber-900"
+                    className="text-sm bg-black/5 px-3 py-1 rounded-full text-black/80"
                   >
                     {tag}
                   </span>
@@ -155,7 +155,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
               </div>
             )}
 
-            <div className="prose prose-lg max-w-none text-stone-800">
+            <div className="prose prose-lg max-w-none text-black">
               <MDXRemote
                 source={sanitizeMarkdownForMdx(top)}
                 components={makeComponents(false)}
@@ -168,7 +168,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
             <AdSenseInArticle position="news_mid" />
 
             {bottom && (
-              <div className="prose prose-lg max-w-none text-stone-800">
+              <div className="prose prose-lg max-w-none text-black">
                 <MDXRemote
                   source={sanitizeMarkdownForMdx(bottom)}
                   components={makeComponents(false)}
@@ -181,9 +181,9 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
 
             {/* Sources — every claim traceable, in plain sight. */}
             {item.sources?.length > 0 && (
-              <div className="mt-10 rounded-xl bg-white/70 border border-amber-100 p-5">
+              <div className="mt-10 rounded-xl bg-white border border-black/15 p-5">
                 <p
-                  className="mb-3 text-xs font-bold uppercase text-stone-500"
+                  className="mb-3 text-xs font-bold uppercase text-black/55"
                   style={{ letterSpacing: '0.18em' }}
                 >
                   Where this came from
@@ -195,7 +195,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
                         href={s.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-semibold text-stone-800 underline decoration-amber-300 decoration-2 underline-offset-4 hover:text-amber-800 transition"
+                        className="font-semibold text-black underline decoration-[#C8A048] decoration-2 underline-offset-4 hover:text-black/70 transition"
                       >
                         {s.name}
                       </a>
@@ -214,7 +214,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
               />
             </div>
 
-            <p className="mt-8 text-sm text-stone-400 italic">
+            <p className="mt-8 text-sm text-black/45 italic">
               Plain-English explainers, not advice. Nothing here tells you to buy, sell, or hold
               anything.
             </p>

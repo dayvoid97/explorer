@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { getAllPosts } from '../lib/markdown'
 import { resolveCoverImage as cover } from '../lib/cover-image'
 import { BlogPost } from './[slug]/metadata'
+import DisplayAd from '../components/DisplayAd'
 
 export const metadata = {
   title: 'Markets Research & Equity Valuations',
@@ -34,6 +35,12 @@ export default async function BlogListPage() {
         </h2>
         <div className="h-px flex-grow bg-white/10" />
       </div>
+
+      {/* AdSense unit "fg-blogs-header-display": under the header, above the first post */}
+      <div className="mb-8">
+        <DisplayAd position="blog_header" slot="1069517892" />
+      </div>
+
       <div className="space-y-8">
         {sortedPosts.map((post, i) => (
           <Link

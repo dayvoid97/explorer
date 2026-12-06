@@ -109,6 +109,7 @@ const siteSchema = {
       description: BRAND.bio,
       slogan: BRAND.tagline,
       foundingDate: BRAND.founded,
+      sameAs: BRAND.profiles,
       knowsAbout: [
         'Equity Valuation',
         'Discounted Cash Flow Analysis',

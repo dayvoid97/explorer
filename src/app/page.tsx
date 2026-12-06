@@ -10,6 +10,9 @@ import { resolveCoverImage } from './lib/cover-image'
 import MarketStrip from './components/home/MarketStrip'
 import MarketsPanel from './components/home/MarketsPanel'
 import StreetGallery from './components/home/StreetGallery'
+import FleetIntelligenceFeature from './components/home/FleetIntelligenceFeature'
+import DisplayAd from './components/DisplayAd'
+import { SECTION as FLEET } from './fleet-intelligence/content'
 import { getStreetPhotos } from './lib/street-photos'
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800', '900'] })
@@ -35,6 +38,9 @@ export const revalidate = 600
  * latest briefs), more briefs, the markets panel, research, then the Wall
  * Street postcards.
  */
+// Articles in the Fleet Intelligence special report (see app/fleet-intelligence/content.ts)
+const fleetSlugs: string[] = [...FLEET.articles]
+
 const kicker = (item: NewsSummary) => item.tags?.[0] ?? 'Markets'
 
 // Covers are full-size originals; the optimizer serves a resized copy that fits the slot.
@@ -83,16 +89,17 @@ function SectionHead({ title, href, cta }: { title: string; href: string; cta: s
 export default async function Home() {
   const [news, posts, markets] = await Promise.all([getAllNews(), getAllPosts(), getMarkets()])
   const streetPhotos = getStreetPhotos()
-  // The newest research article leads the hero; the research section below starts after it
-  const [featured, ...research] = [...posts]
+  // Hero: the three newest research articles (newest in the middle), the three latest briefs on the right
+  const newestFirst = [...posts]
     .filter((p) => p.slug)
     .sort((a, b) => newsTimestamp(b.date) - newsTimestamp(a.date))
-    .slice(0, 6)
+  const [featured, second, third] = newestFirst
+  // The Research section below continues after the hero. Special-report articles have their
+  // own band, so the grid skips them
+  const research = newestFirst.slice(3).filter((p) => !fleetSlugs.includes(p.slug!)).slice(0, 5)
 
-  // Hero: the newest brief on the left, the next one under it, three more under Latest
-  const [lead, second, ...others] = news
-  const latest = others.slice(0, 3)
-  const more = others.slice(3, 7)
+  const latest = news.slice(0, 3)
+  const more = news.slice(3, 7)
   const today = new Date().toLocaleDateString('en-US', {
     timeZone: 'America/New_York',
     weekday: 'long',
@@ -113,40 +120,41 @@ export default async function Home() {
           </Link>
         </div>
 
-        {/* ============ HERO: newest brief · newest research · latest ============ */}
-        {lead || featured ? (
+        {/* ============ HERO: three newest research · latest briefs ============ */}
+        {featured || latest.length ? (
           <section
             aria-label="Top stories"
             className="grid gap-10 border-t-2 border-black pt-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,2.2fr)_minmax(0,1fr)] lg:gap-0"
           >
-            {/* Left: the newest brief, with the next one pinned to the bottom */}
-            <div className="flex flex-col lg:pr-8">
-              {lead ? (
-                <Link href={`/news/${lead.slug}`} className="group block">
-                  <p className="text-[15px] font-semibold">{kicker(lead)}</p>
-                  <h1
+            {/* Left: the second-newest research article, with the third pinned to the bottom */}
+            <div className="order-2 flex flex-col lg:order-none lg:pr-8">
+              {second ? (
+                <Link href={`/blog/${second.slug}`} className="group block">
+                  <p className="text-[15px] font-semibold">{second.categories?.[0] ?? 'Research'}</p>
+                  <h2
                     className={`${serif.className} mt-3 text-[34px] font-semibold leading-[1.08] tracking-[-0.01em] group-hover:underline sm:text-[42px]`}
                   >
-                    {lead.headline}
-                  </h1>
-                  <p className="mt-4 line-clamp-4 text-[17px] leading-relaxed text-black/65">{lead.dek}</p>
+                    {second.title}
+                  </h2>
+                  <p className="mt-4 line-clamp-4 text-[17px] leading-relaxed text-black/65">{second.subtitle}</p>
                   <p className="mt-3 text-[12px] text-black/50">
-                    {formatNewsDate(lead.date)} · {lead.readMinutes} min read
+                    {second.author ? `By ${second.author} · ` : ''}
+                    {formatNewsDate(second.date)}
                   </p>
                 </Link>
               ) : null}
-              {second ? (
+              {third ? (
                 <Link
-                  href={`/news/${second.slug}`}
+                  href={`/blog/${third.slug}`}
                   className="group mt-8 block border-l border-black/30 pl-5 lg:mt-auto lg:pt-10"
                 >
-                  <h2
+                  <h3
                     className={`${serif.className} text-[20px] font-semibold leading-snug group-hover:underline`}
                   >
-                    {second.headline}
-                  </h2>
+                    {third.title}
+                  </h3>
                   <span className="mt-3 inline-block border border-black px-2 py-1 text-[11px] font-semibold uppercase tracking-[0.12em]">
-                    {kicker(second)}
+                    {third.categories?.[0] ?? 'Research'}
                   </span>
                 </Link>
               ) : null}
@@ -156,7 +164,7 @@ export default async function Home() {
             {featured ? (
               <Link
                 href={`/blog/${featured.slug}`}
-                className="group flex flex-col lg:border-l lg:border-black/15 lg:px-8"
+                className="group order-1 flex flex-col lg:order-none lg:border-l lg:border-black/15 lg:px-8"
               >
                 {featured.image ? (
                   <div className="relative aspect-[16/9] overflow-hidden bg-black/5">
@@ -165,12 +173,12 @@ export default async function Home() {
                 ) : null}
                 <div className="flex-1 bg-black/[0.05] px-6 py-6 text-center sm:px-10">
                   <p className="text-[15px] font-semibold">{featured.categories?.[0] ?? 'Research'}</p>
-                  <h2
+                  <h1
                     className={`${serif.className} mt-3 text-[26px] leading-tight group-hover:underline sm:text-[32px]`}
                   >
                     <span className="font-bold">Research.</span>{' '}
                     <span className="font-medium">{featured.title}</span>
-                  </h2>
+                  </h1>
                   <p className="mt-3 text-[13px] text-black/55">
                     {featured.author ? `By ${featured.author} · ` : ''}
                     {formatNewsDate(featured.date)}
@@ -179,9 +187,9 @@ export default async function Home() {
               </Link>
             ) : null}
 
-            {/* Right: Latest, the first with a picture */}
+            {/* Right: the three latest briefs, the first with a picture */}
             {latest.length ? (
-              <div className="lg:border-l lg:border-black/15 lg:pl-8">
+              <div className="order-3 lg:order-none lg:border-l lg:border-black/15 lg:pl-8">
                 <h2 className="text-[15px] font-semibold">
                   <Link href="/news" className="hover:underline">
                     Latest
@@ -213,6 +221,11 @@ export default async function Home() {
           </section>
         ) : null}
 
+        {/* ============ AD: AdSense unit "fg-homepage-dec", below the hero ============ */}
+        <div className="mt-10">
+          <DisplayAd position="home_hero_below" slot="6022461670" />
+        </div>
+
         {more.length ? (
           <section
             aria-label="More briefs"
@@ -243,6 +256,14 @@ export default async function Home() {
         <div className="mt-14">
           <MarketsPanel data={markets} />
         </div>
+
+        {/* ============ SPECIAL REPORT: Fleet Intelligence ============ */}
+        <FleetIntelligenceFeature
+          articles={posts
+            .filter((p) => p.slug && fleetSlugs.includes(p.slug))
+            .sort((a, b) => fleetSlugs.indexOf(a.slug!) - fleetSlugs.indexOf(b.slug!))
+            .map((p) => ({ slug: p.slug!, title: p.title }))}
+        />
 
         {/* ============ RESEARCH ============ */}
         {research.length ? (

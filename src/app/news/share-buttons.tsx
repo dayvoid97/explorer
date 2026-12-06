@@ -165,14 +165,14 @@ export function NewsShareButtons({
   }
 
   const btn =
-    'rounded-full transition bg-stone-900 text-amber-50 hover:bg-stone-700 active:scale-95 shadow-md flex items-center justify-center'
+    'rounded-full transition bg-black text-white hover:bg-black/80 active:scale-95 shadow-md flex items-center justify-center'
   const pad = compact ? 'p-2.5' : 'p-3.5'
   const size = compact ? 18 : 22
 
   return (
     <div className={compact ? 'flex items-center gap-2' : 'flex items-center gap-3'}>
       {!compact && (
-        <span className="text-sm font-semibold text-stone-500 mr-1">Share</span>
+        <span className="text-sm font-semibold text-black/55 mr-1">Share</span>
       )}
       <button
         onClick={handleStoryShare}
@@ -209,7 +209,7 @@ export function NewsShareButtons({
         <MessageCircle size={size} />
       </a>
       {hint && (
-        <span className="text-xs text-stone-500 font-medium transition-opacity">
+        <span className="text-xs text-black/55 font-medium transition-opacity">
           {hint}
         </span>
       )}
