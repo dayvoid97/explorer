@@ -1,4 +1,4 @@
-## FINANCIAL GURKHA EXPORER
+## Financial Gurkha - For the Winners
 
 ### The Search Engine for Stocks and Crypto
 
