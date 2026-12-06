@@ -29,8 +29,6 @@ _MARKETS · GOVERNANCE · ACCOUNTING · AI · MODEL RISK · NEW RESEARCH_
 **By Niraj Neupane, CA (ICAI)**
 _Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute · Founder, Wall Street Feed_
 
-_Disclaimer: This article is for educational purposes only and is not investment advice._
-
 On Friday, the most important company in the AI economy told the SEC it could not file its quarterly report on time and that its internal controls had failed at the top. On the same day, a report said OpenAI's revenue was running about 20% below its own target. The market had stopped asking how fast AI is growing. It started asking whether the numbers can be trusted, and whether the money is really there.
 
 ## The 60-Second Version
@@ -76,8 +74,7 @@ On Friday, the most important company in the AI economy told the SEC it could no
   - [7.4 A good average can hide a bad regime](#74-a-good-average-can-hide-a-bad-regime)
 - [8. The case against my reading](#8-the-case-against-my-reading)
 - [9. What to watch](#9-what-to-watch)
-- [Frequently Asked Questions](#frequently-asked-questions)
-- [Conclusion and Key Takeaways](#conclusion-and-key-takeaways)
+- [The bottom line](#the-bottom-line)
   - [Your take](#your-take)
 - [Methodology and Sources](#methodology-and-sources)
   - [Read the research](#read-the-research)
@@ -202,8 +199,6 @@ The disclosure-control conclusions in those reports are now among those that "sh
 ## 4. The demand signal: OpenAI's revenue gap
 
 ![The AI trade now has to show its demand, not just its promise](/nvidia-late-10-q-material-weaknesses-openai-revenue-gap/photo_ai_trade.jpg)
-
-_Photo: [CONFIRM CREDIT AND LICENSE BEFORE PUBLISHING]_
 
 ![The demand signal behind the selloff](/nvidia-late-10-q-material-weaknesses-openai-revenue-gap/fig3_openai_gap.png)
 
@@ -375,30 +370,7 @@ The governance parallel is direct. An annual control certification is a **regime
 | **OpenAI's response and suppliers' commentary** | Any sign that capacity contracts are being renegotiated would turn a revenue story into a credit story              |
 | **Market breadth**                              | If AI keeps falling while most stocks rise, the market is repricing one theme, not the economy                      |
 
-## Frequently Asked Questions
-
-**What did Nvidia tell the SEC on December 4?**
-It filed Form 12b-25, a notice that it could not file its quarterly report on time. The notice discloses three material weaknesses in internal control over financial reporting, all tied to senior management, and says earlier conclusions that its controls were effective "should no longer be relied upon."
-
-**What is a material weakness?**
-Under PCAOB auditing standard AS 2201, it is a deficiency, or combination of deficiencies, in internal control over financial reporting such that there is a reasonable possibility that a material misstatement will not be prevented or detected on a timely basis. It does not mean a misstatement has occurred.
-
-**Has Nvidia restated its financial results?**
-No restatement has been announced. The filing states that the weaknesses did not result in a misstatement of previously issued financial statements, and that they could result in one in future if not remediated.
-
-**What was reported about OpenAI's revenue?**
-The Wall Street Journal reported that OpenAI's annualized revenue had stalled at about $50 billion, roughly 20% below its internal fourth-quarter target. OpenAI is private, so the figures come from press reports and are unaudited.
-
-**How did the market react on Friday?**
-The article reports the S&P 500 fell 1.47% on Friday and ended the week flat, while Nvidia fell 7.81%. It notes that more stocks in the index rose than fell, which is what a concentrated selloff looks like.
-
-**When is Nvidia's 10-Q now due?**
-December 9, within the extension period. The article notes this is also the day of the Federal Reserve decision.
-
-**What is "Taming the Tail"?**
-It is the author's November 2026 paper on SSRN proposing Regime-Adaptive Conformal Calibration (RACC), which recalibrates Value-at-Risk and Expected Shortfall models separately for calm and stressed markets.
-
-## Conclusion and Key Takeaways
+## The bottom line
 
 On Friday, the AI trade was asked to show its work.
 
@@ -408,11 +380,6 @@ None of this proves the AI boom is over. It proves that the market's question ha
 
 That is also the lesson of my research. A risk model, or a control system, that passes on average but fails under stress is not validated. It is untested.
 
-- Nvidia's filing reports three material weaknesses at the entity level and no misstatement of past statements. The 10-Q is due December 9.
-- The OpenAI report moved attention from the supply side of AI to the demand side.
-- The market's evidence standard has changed: from growth to reliable revenue and trustworthy controls.
-- Validation that looks clean on average can hide failure in the regime that matters, for risk models and for control systems alike.
-
 > **Controls, like risk models, are only as good as their performance in the regime that matters.**
 
 ### Your take
@@ -421,7 +388,7 @@ Is Nvidia's late filing a governance problem that will pass once the 10-Q is fil
 
 ## Methodology and Sources
 
-This is a contributing-author article. The analysis, figures and sources are the author's, listed below as supplied. Financial Gurkha has not independently verified them, and the views are the author's own, not Financial Gurkha's. OpenAI is private, and its figures come from press reports. Research results are historical. Charts are the author's own.
+<sub>OpenAI's figures come from press reports of private information and are unaudited. The implied OpenAI target in the chart and the Nvidia market-value loss are approximations. Pre-market moves are not closing prices. Nvidia states that no previously issued financial statements were misstated; nothing in this article suggests otherwise. Research results are historical. Charts © Niraj Neupane.</sub>
 
 **Nvidia**
 
@@ -467,8 +434,6 @@ This is a contributing-author article. The analysis, figures and sources are the
 - Neupane, N. (2026). [When the Tail Lies Too](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689721). SSRN 7689721.
 - Neupane, N. (2026). [When Backtests Lie](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318). SSRN 7652318.
 
-<sub>OpenAI's figures come from press reports of private information and are unaudited. The implied OpenAI target in the chart and the Nvidia market-value loss are approximations. Pre-market moves are not closing prices. Nvidia states that no previously issued financial statements were misstated; nothing in this article suggests otherwise. Research results are historical. Charts © Niraj Neupane.</sub>
-
 ### Read the research
 
 - **NEW: Taming the Tail: Regime-Adaptive Conformal Calibration of Value-at-Risk and Expected Shortfall.** [SSRN 7738181](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7738181) · [Code](https://github.com/nirajneupane17/racc)
@@ -486,4 +451,6 @@ This is a contributing-author article. The analysis, figures and sources are the
 
 [LinkedIn](https://www.linkedin.com/in/nirajneupane17/) · [GitHub](https://github.com/nirajneupane17) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=12339168)
 
-_Not Financial Gurkha views. Views of the author. Not investment advice._
+_Views expressed are the author's own and are not investment advice._
+
+_Not Financial Gurkha views. Views of the author._
