@@ -25,9 +25,9 @@ export function NewsThumb({
 
   if (!img || failed) {
     return (
-      <div className="flex h-full w-full items-center justify-center bg-[#efe6d2]">
+      <div className="flex h-full w-full items-center justify-center bg-black/5">
         <span
-          className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#a8873c]"
+          className="text-[10px] font-bold uppercase tracking-[0.25em] text-black/60"
           style={{ fontFamily: "'Freight Big Pro', Georgia, serif" }}
         >
           The Daily Brief

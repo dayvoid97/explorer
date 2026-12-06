@@ -23,7 +23,7 @@ export const metadata = {
 
 const SERIF = "'Freight Big Pro', Georgia, 'Times New Roman', serif"
 const BODY = "Georgia, 'Times New Roman', serif"
-const GOLD = '#a8873c'
+const LABEL = 'rgba(0, 0, 0, 0.6)' // kicker text: black, as on the homepage
 /*
  * Ads on this page: desktop only, one sticky 300×600 in the newspaper ad column
  * (NewsRailAd). Phones and tablets get no ads on the front page; readers meet
@@ -37,13 +37,13 @@ function kicker(item: NewsSummary) {
 
 function Meta({ item }: { item: NewsSummary }) {
   return (
-    <p className="text-[11px] uppercase tracking-[0.16em] text-stone-500">
-      <span className="font-bold" style={{ color: GOLD }}>
+    <p className="text-[11px] uppercase tracking-[0.16em] text-black/55">
+      <span className="font-bold" style={{ color: LABEL }}>
         {kicker(item)}
       </span>
-      <span className="mx-2 text-stone-300">·</span>
+      <span className="mx-2 text-black/25">·</span>
       {formatNewsDate(item.date)}
-      <span className="mx-2 text-stone-300">·</span>
+      <span className="mx-2 text-black/25">·</span>
       {item.readMinutes} min read
     </p>
   )
@@ -56,7 +56,7 @@ function LeadStory({ item }: { item: NewsSummary }) {
       href={`/news/${item.slug}`}
       className="group grid items-start gap-6 md:grid-cols-[1.35fr_1fr] md:gap-8"
     >
-      <div className="relative aspect-video overflow-hidden rounded-sm bg-[#efe6d2]">
+      <div className="relative aspect-video overflow-hidden rounded-sm bg-black/5">
         <NewsThumb
           src={item.image}
           alt={item.headline}
@@ -67,18 +67,18 @@ function LeadStory({ item }: { item: NewsSummary }) {
       <div className="flex flex-col justify-center">
         <p
           className="mb-3 text-[11px] font-bold uppercase tracking-[0.25em]"
-          style={{ color: GOLD }}
+          style={{ color: LABEL }}
         >
           Latest brief
         </p>
         <h2
-          className="text-3xl font-bold leading-[1.1] text-stone-900 group-hover:underline group-hover:decoration-[#C9A24B] group-hover:decoration-2 group-hover:underline-offset-4 md:text-[1.75rem] lg:text-[2rem]"
+          className="text-3xl font-bold leading-[1.1] text-black group-hover:underline group-hover:decoration-[#C8A048] group-hover:decoration-2 group-hover:underline-offset-4 md:text-[1.75rem] lg:text-[2rem]"
           style={{ fontFamily: SERIF, letterSpacing: '-0.015em' }}
         >
           {item.headline}
         </h2>
         <p
-          className="mt-4 line-clamp-4 text-[17px] md:line-clamp-3 md:text-base leading-relaxed text-stone-600"
+          className="mt-4 line-clamp-4 text-[17px] md:line-clamp-3 md:text-base leading-relaxed text-black/65"
           style={{ fontFamily: BODY }}
         >
           {item.dek}
@@ -97,13 +97,13 @@ function BriefRow({ item }: { item: NewsSummary }) {
     <Link href={`/news/${item.slug}`} className="group flex gap-4 py-5 sm:gap-6">
       <div className="min-w-0 flex-1">
         <h3
-          className="text-[19px] font-bold leading-snug text-stone-900 group-hover:underline group-hover:decoration-[#C9A24B] group-hover:decoration-2 group-hover:underline-offset-4 sm:text-[22px]"
+          className="text-[19px] font-bold leading-snug text-black group-hover:underline group-hover:decoration-[#C8A048] group-hover:decoration-2 group-hover:underline-offset-4 sm:text-[22px]"
           style={{ fontFamily: SERIF }}
         >
           {item.headline}
         </h3>
         <p
-          className="mt-2 line-clamp-2 text-[15px] leading-relaxed text-stone-600 sm:text-base"
+          className="mt-2 line-clamp-2 text-[15px] leading-relaxed text-black/65 sm:text-base"
           style={{ fontFamily: BODY }}
         >
           {item.dek}
@@ -112,7 +112,7 @@ function BriefRow({ item }: { item: NewsSummary }) {
           <Meta item={item} />
         </div>
       </div>
-      <div className="relative mt-1 aspect-[4/3] w-24 shrink-0 self-start overflow-hidden rounded-sm bg-[#efe6d2] sm:aspect-video sm:w-44">
+      <div className="relative mt-1 aspect-[4/3] w-24 shrink-0 self-start overflow-hidden rounded-sm bg-black/5 sm:aspect-video sm:w-44">
         <NewsThumb src={item.image} alt="" sizes="(min-width: 640px) 176px, 96px" />
       </div>
     </Link>
@@ -139,36 +139,36 @@ export default async function NewsIndexPage() {
 
   return (
     <main className="px-3 py-6 sm:px-6 sm:py-10">
-      <div className="mx-auto max-w-5xl rounded-sm border border-[#eadfc6] bg-[#FDF9F0] px-5 pb-12 pt-6 shadow-[0_2px_24px_rgba(168,135,60,0.08)] sm:px-10">
+      <div className="mx-auto max-w-5xl rounded-sm border border-black/15 bg-white px-5 pb-12 pt-6 shadow-[0_2px_24px_rgba(0,0,0,0.06)] sm:px-10">
         {/* ---------- Nameplate ---------- */}
         <header className="text-center">
-          <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-stone-500 sm:text-[11px]">
+          <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-black/55 sm:text-[11px]">
             <span>Financial Gurkha</span>
             <span className="hidden sm:inline">Wall Street · New York</span>
             <span>{items.length} briefs</span>
           </div>
-          <div className="mt-3 border-t-[3px] border-double border-stone-800" />
+          <div className="mt-3 border-t-[3px] border-double border-black" />
           <h1
-            className="py-4 text-5xl font-bold leading-none text-stone-900 sm:py-5 sm:text-7xl"
+            className="py-4 text-5xl font-bold leading-none text-black sm:py-5 sm:text-7xl"
             style={{ fontFamily: SERIF, letterSpacing: '-0.02em' }}
           >
             The Daily Brief
           </h1>
-          <div className="border-t border-stone-800" />
-          <div className="flex flex-col items-center justify-between gap-1 py-2 text-[11px] uppercase tracking-[0.18em] text-stone-600 sm:flex-row">
+          <div className="border-t border-black" />
+          <div className="flex flex-col items-center justify-between gap-1 py-2 text-[11px] uppercase tracking-[0.18em] text-black/65 sm:flex-row">
             <span>{edition}</span>
             <span
-              className="normal-case tracking-normal italic text-stone-500"
+              className="normal-case tracking-normal italic text-black/55"
               style={{ fontFamily: BODY }}
             >
               The day&apos;s money news, explained like a friend would.
             </span>
           </div>
-          <div className="border-t border-stone-800" />
+          <div className="border-t border-black" />
         </header>
 
         {!lead ? (
-          <p className="py-16 text-center text-lg text-stone-500" style={{ fontFamily: BODY }}>
+          <p className="py-16 text-center text-lg text-black/55" style={{ fontFamily: BODY }}>
             The news desk is brewing its first brief. Check back soon.
           </p>
         ) : (
@@ -186,11 +186,11 @@ export default async function NewsIndexPage() {
               <div className="min-w-0">
                 {days.map((day) => (
                   <section key={day.label} className="mt-10" aria-label={day.label}>
-                    <h2 className="flex items-center gap-4 text-[11px] font-bold uppercase tracking-[0.25em] text-stone-800">
+                    <h2 className="flex items-center gap-4 text-[11px] font-bold uppercase tracking-[0.25em] text-black">
                       {day.label === edition ? `More from ${day.label}` : day.label}
-                      <span className="h-px flex-1 bg-stone-300" />
+                      <span className="h-px flex-1 bg-black/25" />
                     </h2>
-                    <div className="divide-y divide-[#eadfc6]">
+                    <div className="divide-y divide-black/15">
                       {day.items.map((item) => (
                         <BriefRow key={item.slug} item={item} />
                       ))}
@@ -203,7 +203,7 @@ export default async function NewsIndexPage() {
             </div>
 
             <footer
-              className="mt-12 border-t border-stone-300 pt-5 text-center text-sm text-stone-500"
+              className="mt-12 border-t border-black/25 pt-5 text-center text-sm text-black/55"
               style={{ fontFamily: BODY }}
             >
               <p className="italic">
@@ -212,7 +212,7 @@ export default async function NewsIndexPage() {
               <p className="mt-2">
                 <a
                   href="/rss.xml"
-                  className="font-semibold text-stone-700 underline decoration-[#C9A24B] decoration-2 underline-offset-4 hover:text-stone-900"
+                  className="font-semibold text-black/80 underline decoration-[#C8A048] decoration-2 underline-offset-4 hover:text-black"
                 >
                   Follow by RSS
                 </a>
