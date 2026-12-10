@@ -75,10 +75,16 @@ module.exports = {
       '/winners/date',
     ]
 
-    return blocked.flatMap((route) => [
+    return [
+      // 2026-12-10: the Fleet Intelligence special report became
+      // A Deeper Look Into Nvidia at /nvidia-report. Keep old links alive.
+      { source: '/fleet-intelligence', destination: '/nvidia-report', permanent: true },
+      { source: '/fleet-intelligence/:path*', destination: '/nvidia-report', permanent: true },
+      ...blocked.flatMap((route) => [
       { source: route, destination: '/winners', permanent: false },
-      { source: `${route}/:path*`, destination: '/winners', permanent: false },
-    ])
+        { source: `${route}/:path*`, destination: '/winners', permanent: false },
+      ]),
+    ]
   },
 
   // 2026-11-23: Vercel image-optimization quota exhausted (402

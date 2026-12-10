@@ -12,7 +12,7 @@ import MarketsPanel from './components/home/MarketsPanel'
 import StreetGallery from './components/home/StreetGallery'
 import FleetIntelligenceFeature from './components/home/FleetIntelligenceFeature'
 import DisplayAd from './components/DisplayAd'
-import { SECTION as FLEET } from './fleet-intelligence/content'
+import { SECTION as FLEET } from './nvidia-report/content'
 import { getStreetPhotos } from './lib/street-photos'
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800', '900'] })
@@ -38,7 +38,7 @@ export const revalidate = 600
  * latest briefs), more briefs, the markets panel, research, then the Wall
  * Street postcards.
  */
-// Articles in the Fleet Intelligence special report (see app/fleet-intelligence/content.ts)
+// Articles in A Deeper Look Into Nvidia (see app/nvidia-report/content.ts)
 const fleetSlugs: string[] = [...FLEET.articles]
 
 const kicker = (item: NewsSummary) => item.tags?.[0] ?? 'Markets'
@@ -257,7 +257,7 @@ export default async function Home() {
           <MarketsPanel data={markets} />
         </div>
 
-        {/* ============ SPECIAL REPORT: Fleet Intelligence ============ */}
+        {/* ============ SPECIAL REPORT: A Deeper Look Into Nvidia ============ */}
         <FleetIntelligenceFeature
           articles={posts
             .filter((p) => p.slug && fleetSlugs.includes(p.slug))

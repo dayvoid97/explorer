@@ -21,9 +21,9 @@ import {
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800', '900'] })
 
-const TITLE = 'Fleet Intelligence: NVIDIA’s Chip-Tracking Software, Explained'
+const TITLE = 'A Deeper Look Into Nvidia: Litigation, Financing and Fleet Intelligence'
 const DESCRIPTION =
-  'What NVIDIA’s Fleet Intelligence software does, why NVIDIA will require it of non-US neoclouds, and whether it can help close the chip smuggling gap. Sourced to NVIDIA’s own pages.'
+  'Financial Gurkha deep-dives on NVIDIA: the eight-lawsuit docket from the delayed 10-Q, the financing commitments behind the AI buildout, and the Fleet Intelligence chip-tracking software. Built from primary filings, research prepared with AI assistance.'
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -56,7 +56,7 @@ function Head({ id, children }: { id: string; children: React.ReactNode }) {
   )
 }
 
-export default async function FleetIntelligencePage() {
+export default async function NvidiaReportPage() {
   const all = await getAllPosts()
   const pick = (slugs: readonly string[]) =>
     slugs.map((s) => all.find((p) => p.slug === s)).filter((p): p is NonNullable<typeof p> => Boolean(p))

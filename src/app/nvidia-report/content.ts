@@ -1,16 +1,22 @@
-// Content for the Fleet Intelligence special report (/fleet-intelligence).
-// Every row traces to package.md in production/2026-12-06-nvidia-fleet-intelligence/.
-// Do not add a claim here that is not sourced there. NVIDIA statements are
-// attributed to NVIDIA; our own analysis is labeled as analysis.
+// Content for A Deeper Look Into Nvidia (/nvidia-report), the NVIDIA
+// content hub. Fleet Intelligence rows trace to package.md in
+// production/2026-12-06-nvidia-fleet-intelligence/; litigation and filing
+// rows trace to NVIDIA's Form 10-Q filed Dec 9, 2026 (EDGAR accession
+// 0001045810-26-000101), read directly. Do not add a claim here that is
+// not sourced. NVIDIA statements are attributed to NVIDIA; allegations are
+// labeled as allegations; our own analysis is labeled as analysis.
+// Research for this report is prepared with AI assistance and verified
+// against the primary filings before publication.
 
 export const SECTION = {
-  path: '/fleet-intelligence',
-  title: 'Fleet Intelligence',
+  path: '/nvidia-report',
+  title: 'A Deeper Look Into Nvidia',
   kicker: 'Special report',
-  dek: "NVIDIA's chip-fleet software began as a data center monitoring tool. It is now an export-control requirement for non-US neoclouds, and Jensen Huang pointed to it in the Senate. This is what NVIDIA's own pages say it does, and what they leave unexplained.",
-  updated: 'December 6, 2026',
+  dek: "Financial Gurkha's running deep-dive on NVIDIA: the litigation docket, the financing commitments behind the AI buildout, and the Fleet Intelligence software NVIDIA will require of non-US neoclouds. Every report is built from primary filings and NVIDIA's own pages, with research prepared with AI assistance and verified before publication.",
+  updated: 'December 10, 2026',
   // Posts shown in the section, in reading order. Titles and summaries come from the posts.
   articles: [
+    'nvidia-litigation-map',
     'nvidia-fleet-intelligence-chip-smuggling',
     'nvidia-fleet-intelligence-what-it-collects',
   ],
@@ -29,6 +35,8 @@ export const shortAnswer = [
 ] as const
 
 export const numbers = [
+  { value: '8', label: 'lawsuits filed Nov 9 to Dec 8, 2026 over Megaspeed and Huang relationships, disclosed in the delayed 10-Q', source: 'NVIDIA Form 10-Q, Dec 9, 2026' },
+  { value: '$107M', label: 'only litigation accrual in the filing, for the settling 2018 crypto-era class action', source: 'NVIDIA Form 10-Q, Dec 9, 2026' },
   { value: '100,000+', label: 'datacenter GPUs NVIDIA says Fleet Intelligence covers', source: 'NVIDIA press release, Nov 30, 2026' },
   { value: 'May 11, 2026', label: 'general availability, at no cost', source: 'NVIDIA Technical Blog' },
   { value: '2', label: 'GPU generations with integrity attestation: Blackwell and Vera Rubin', source: 'NVIDIA Technical Blog' },
@@ -42,6 +50,8 @@ export const timeline = [
   { date: 'Nov 19, 2026', text: 'The Federal Register carries a Bureau of Industry and Security interim final rule on remote access to advanced chips.', href: 'https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors', who: 'Federal Register' },
   { date: 'Nov 30, 2026', text: 'NVIDIA says it will require Fleet Intelligence for non-US neocloud providers, to verify identity and location for BIS audits.', href: 'https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs', who: 'NVIDIA press release' },
   { date: 'Dec 3, 2026', text: 'Jensen Huang describes Fleet Intelligence to the Senate Banking Committee.', href: '/blog/jensen-huang-senate-banking-hearing-transcript-december-3-2026', who: 'Financial Gurkha hearing record' },
+  { date: 'Nov 9 to Dec 8, 2026', text: 'Eight lawsuits are filed over Megaspeed and Huang relationships: three securities class actions and five derivative suits, including one attacking the June 2026 bond-offering documents and one attacking the reinstatement itself.', href: '/blog/nvidia-litigation-map', who: 'NVIDIA Form 10-Q contingencies note' },
+  { date: 'Dec 9, 2026', text: 'NVIDIA files its delayed 10-Q: disclosure controls not effective, material weaknesses disclosed, prior internal-controls conclusions and the PwC report no longer to be relied upon. SEC, Justice, Commerce and state investigations confirmed.', href: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm', who: 'SEC EDGAR' },
 ] as const
 
 export const establishment = [
@@ -53,6 +63,9 @@ export const establishment = [
 ] as const
 
 export const watch = [
+  'January 8, 2027: the lead-plaintiff deadline in the securities class actions.',
+  'Whether the Taiwan deliveries review ends in a self-report to export authorities, and at what price.',
+  'Who NVIDIA appoints as chief compliance officer, and whether the material weaknesses get remediated on any stated timetable.',
   'Whether NVIDIA publishes how location is determined, with a precision figure.',
   'A deadline and consequences for neoclouds that do not comply.',
   'BIS guidance on how audits will use Fleet Intelligence records.',
@@ -68,6 +81,8 @@ export const faq = [
 ] as const
 
 export const primarySources = [
+  { label: 'NVIDIA Form 10-Q for the quarter ended Oct 25, 2026, filed Dec 9, 2026 (SEC EDGAR)', href: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm' },
+  { label: 'NVIDIA Form 8-K (Item 5.02), Dec 9, 2026 (SEC EDGAR)', href: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm' },
   { label: 'NVIDIA press release, Nov 30, 2026', href: 'https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs' },
   { label: 'NVIDIA Technical Blog, May 11, 2026', href: 'https://developer.nvidia.com/blog/introducing-nvidia-fleet-intelligence-for-real-time-gpu-fleet-visibility-and-optimization/' },
   { label: 'NVIDIA Blog, Dec 10, 2025', href: 'https://blogs.nvidia.com/blog/optional-data-center-fleet-management-software/' },
