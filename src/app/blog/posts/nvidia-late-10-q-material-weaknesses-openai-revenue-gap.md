@@ -76,7 +76,7 @@ On Friday, the most important company in the AI economy told the SEC it could no
 - [9. What to watch](#9-what-to-watch)
 - [The bottom line](#the-bottom-line)
   - [Your take](#your-take)
-- [Methodology and Sources](#methodology-and-sources)
+- [Sources](#sources)
   - [Read the research](#read-the-research)
   - [About the author](#about-the-author)
 
@@ -386,7 +386,7 @@ That is also the lesson of my research. A risk model, or a control system, that 
 
 Is Nvidia's late filing a governance problem that will pass once the 10-Q is filed, or a sign of deeper reporting risk at the center of the AI trade? Share your view in the comments.
 
-## Methodology and Sources
+## Sources
 
 <sub>OpenAI's figures come from press reports of private information and are unaudited. The implied OpenAI target in the chart and the Nvidia market-value loss are approximations. Pre-market moves are not closing prices. Nvidia states that no previously issued financial statements were misstated; nothing in this article suggests otherwise. Research results are historical. Charts © Niraj Neupane.</sub>
 
