@@ -7,6 +7,7 @@ import { getAllPosts } from '@/app/lib/markdown'
 import { formatNewsDate } from '@/app/lib/news'
 import { resolveCoverImage } from '@/app/lib/cover-image'
 import DisplayAd from '@/app/components/DisplayAd'
+import ReportAnalytics from './ReportAnalytics'
 import {
   SECTION,
   shortAnswer,
@@ -93,7 +94,8 @@ export default async function NvidiaReportPage() {
   return (
     <div className={`${inter.className} bg-white text-black`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <div className="mx-auto max-w-[1100px] px-4 pb-24 sm:px-6">
+      <ReportAnalytics />
+      <div id="nvidia-report-body" className="mx-auto max-w-[1100px] px-4 pb-24 sm:px-6">
         {/* ---------- Header ---------- */}
         <header className="border-b border-black/15 pb-10 pt-12">
           <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-black/60">
