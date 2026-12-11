@@ -6,7 +6,7 @@ tags: ['Daily Brief', 'Global Markets', 'Selloff', 'Shutdown']
 image: '/news/daily-brief-2026-12-11.jpg'
 sources:
   - name: 'Reuters, Stocks slide on AI financing worries, boosting US bonds (December 11, 2026)'
-    url: 'https://wdsm710.com/2026/12/10/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain/'
+    url: 'https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/'
   - name: 'Associated Press, World shares sink after inflation report sends US stocks tumbling (December 11, 2026)'
     url: 'https://netscape.compuserve.com/pf/story/0001/20261211/c7c4583ff8491399ed73805531756146'
   - name: 'Deutsche Bank via FXStreet, Equities: AI concerns and rate fears fuel global selloff (December 11, 2026)'
