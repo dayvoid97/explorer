@@ -54,7 +54,6 @@ export default function ReportAnalytics() {
     })()
     const entry = window.location.hash.replace('#', '') || 'top'
 
-    track('nvidia_report_view', { report: REPORT, entry_section: entry, deep_linked: entry !== 'top', referrer_host: referrerHost })
 
     // Sections: the page's <h2 id> headings.
     const heads = Array.from(document.querySelectorAll<HTMLElement>('#nvidia-report-body h2[id]'))
@@ -142,9 +141,22 @@ export default function ReportAnalytics() {
     window.addEventListener('scroll', onScroll, { passive: true })
     document.addEventListener('click', onClick, { capture: true })
     document.addEventListener('visibilitychange', onLeave)
-    onScroll()
+
+    // Child effects run before PostHogProvider's, which calls posthog.init, and
+    // PostHog drops anything captured before init. Wait one tick so the first
+    // events on a direct visit are kept.
+    const start = window.setTimeout(() => {
+      track('nvidia_report_view', {
+        report: REPORT,
+        entry_section: entry,
+        deep_linked: entry !== 'top',
+        referrer_host: referrerHost,
+      })
+      onScroll()
+    }, 0)
 
     return () => {
+      window.clearTimeout(start)
       io.disconnect()
       clearInterval(heartbeat)
       activity.forEach((e) => window.removeEventListener(e, markActive))
