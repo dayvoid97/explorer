@@ -84,6 +84,6 @@ export const primarySources = [
 // AdSense ad-unit IDs for the section page. Leave empty until the unit exists:
 // an empty ID renders no ad, no label and no space (components/DisplayAd.tsx).
 export const AD_SLOTS = {
-  afterAnswer: '', // between "The short answer" and the scoreboard
+  afterAnswer: '9285292529', // ad-unit-inside-report // between "The short answer" and the scoreboard
   aboveQuestions: '', // right above "Questions"
 } as const

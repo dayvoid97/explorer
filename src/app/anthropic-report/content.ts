@@ -96,6 +96,6 @@ export const primarySources = [
 ] as const
 
 export const AD_SLOTS = {
-  afterAnswer: '',
+  afterAnswer: '9285292529', // ad-unit-inside-report
   aboveQuestions: '',
 } as const

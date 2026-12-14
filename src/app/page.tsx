@@ -10,7 +10,7 @@ import { resolveCoverImage } from './lib/cover-image'
 import MarketStrip from './components/home/MarketStrip'
 import MarketsPanel from './components/home/MarketsPanel'
 import StreetGallery from './components/home/StreetGallery'
-import FleetIntelligenceFeature from './components/home/FleetIntelligenceFeature'
+import ReportCarousel, { type ReportSlide } from './components/home/ReportCarousel'
 import DisplayAd from './components/DisplayAd'
 import { SECTION as FLEET } from './nvidia-report/content'
 import { getStreetPhotos } from './lib/street-photos'
@@ -97,6 +97,52 @@ export default async function Home() {
   // The Research section below continues after the hero. Special-report articles have their
   // own band, so the grid skips them
   const research = newestFirst.slice(3).filter((p) => !fleetSlugs.includes(p.slug!)).slice(0, 5)
+
+  const titleOf = (slug: string) => posts.find((p) => p.slug === slug)?.title ?? slug
+  const reportSlides: ReportSlide[] = [
+    {
+      id: 'nvidia-report',
+      kicker: 'Special report',
+      title: 'A Deeper Look Into Nvidia',
+      dek: 'Eight lawsuits in thirty days, a delayed 10-Q with failed controls, and the chip-tracking software NVIDIA will require of non-US neoclouds. Our running deep-dive on NVIDIA, built from the primary filings.',
+      href: '/nvidia-report',
+      headlines: [
+        ...posts
+          .filter((p) => p.slug && fleetSlugs.includes(p.slug))
+          .sort((a, b) => fleetSlugs.indexOf(a.slug!) - fleetSlugs.indexOf(b.slug!))
+          .map((p) => ({ label: p.title, href: `/blog/${p.slug}` })),
+        { label: 'Timeline: the docket, the filings, the software', href: '/nvidia-report#timeline' },
+      ],
+    },
+    {
+      id: 'us-china-ai',
+      kicker: 'Special report',
+      title: 'US vs China AI: The Race Map',
+      dek: 'Our running neck-to-neck comparison of American and Chinese AI companies: who raises the equity, who has the users, who books the revenue, who builds the concrete. China wins users and tokens; America wins the money, 23 to 1.',
+      href: '/us-china-ai',
+      headlines: [
+        { label: titleOf('us-china-ai-companies-neck-to-neck'), href: '/blog/us-china-ai-companies-neck-to-neck' },
+        { label: 'The scoreboard: equity, users, revenue, capex', href: '/us-china-ai#scoreboard' },
+        { label: titleOf('who-controls-anthropic-share-classes-long-term-benefit-trust'), href: '/blog/who-controls-anthropic-share-classes-long-term-benefit-trust' },
+        { label: titleOf('anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft'), href: '/blog/anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft' },
+        { label: 'What to watch: DeepSeek, Moonshot, token pricing', href: '/us-china-ai#watch' },
+      ],
+    },
+    {
+      id: 'anthropic-report',
+      kicker: 'Special report',
+      title: 'Anthropic Reporting',
+      dek: 'Our running coverage of Anthropic: the record IPO, the 23-date lockup calendar freeing about 15.5 billion shares, who owns ANT and who controls it, the revenue, the compute deals and the valuation.',
+      href: '/anthropic-report',
+      headlines: [
+        'anthropic-s1-ipo-filing-complete-analysis',
+        'who-controls-anthropic-share-classes-long-term-benefit-trust',
+        'anthropic-lockup-calendar-who-owns-ant',
+        'anthropic-revenue-growth-2023-2026-quarterly-annual',
+        'anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft',
+      ].map((slug) => ({ label: titleOf(slug), href: `/blog/${slug}` })),
+    },
+  ]
 
   const latest = news.slice(0, 3)
   const more = news.slice(3, 7)
@@ -257,13 +303,8 @@ export default async function Home() {
           <MarketsPanel data={markets} />
         </div>
 
-        {/* ============ SPECIAL REPORT: A Deeper Look Into Nvidia ============ */}
-        <FleetIntelligenceFeature
-          articles={posts
-            .filter((p) => p.slug && fleetSlugs.includes(p.slug))
-            .sort((a, b) => fleetSlugs.indexOf(a.slug!) - fleetSlugs.indexOf(b.slug!))
-            .map((p) => ({ slug: p.slug!, title: p.title }))}
-        />
+        {/* ============ SPECIAL REPORTS: Nvidia · US vs China AI · Anthropic ============ */}
+        <ReportCarousel slides={reportSlides} />
 
         {/* ============ RESEARCH ============ */}
         {research.length ? (
