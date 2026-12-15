@@ -1,0 +1,38 @@
+---
+date: '12/15/2026'
+headline: 'Pre-Market Dec 15: Futures Rise About 0.7% Before PPI, Anthropic Lockup Day'
+dek: 'Futures point to a bounce after Monday fell about 1%, Oracle leads pre-market, Anthropic shares unlock, and producer prices land at 8:30 a.m. Eastern.'
+tags: ['Pre-Market', 'Futures', 'PPI', 'Anthropic', 'Oracle', 'G20']
+image: '/news/premarket-2026-12-15-cover-v1.jpg'
+sources:
+  - name: 'Wall Street Journal, U.S. Futures Rise Ahead of Inflation Data (December 15, 2026)'
+    url: 'https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6'
+  - name: 'Wall Street Journal, Stocks to Watch: Oracle, AstraZeneca, Strategy (December 15, 2026)'
+    url: 'https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR'
+---
+
+Good morning. Tuesday starts with a bounce attempt, not a victory lap. As of about 6:45 a.m. Eastern, futures tied to the S&P 500 were up about 0.65%, Nasdaq futures about 0.7% and Dow futures about 0.6%, the Wall Street Journal reported, after Monday closed red across the board: the S&P 500 fell 1.15% to 6,984.58, the Nasdaq Composite 1.18% to 23,308.75, the Dow 1.01% to 48,499.55 and the Russell 2000 about 1% to about 2,621. Two clocks run the morning. Producer prices land at 8:30 a.m. Eastern, and Anthropic's first post-IPO lockup tranche becomes eligible for sale today. Everything before those two events is positioning.
+
+Asia did not confirm the bounce. South Korea's Kospi closed 2.4% lower at 5,010.04 as memory-chip names fell, Japan's Nikkei ended down 0.8% at 58,198.21, Hong Kong's Hang Seng lost 0.9% and Shanghai eased 0.1%, the Journal reported; Taiwan shed about 2.5%. Europe opened softer too, with the Stoxx 600 down about 0.3% in early trade. The pattern is plain: American futures are leaning on one strong earnings report from last night, while chip-heavy Asia is still selling the artificial-intelligence trade. Which signal wins usually gets decided in the first hour, and today the 8:30 print gets a vote first.
+
+The stocks in focus start with Oracle, up about 3% pre-market after fiscal second-quarter revenue of $22.1 billion, up 38%, with cloud infrastructure up 146% — our full read is in [the Oracle primer](https://financialgurkha.com/news/2026-12-14-oracle-stock-q2-earnings-revenue-22-1b-cloud-146). Chip names including Nvidia, Intel and Micron were firmer with it, the Journal reported, after Nvidia closed Monday at $123.62, about 3% lower and its lowest close since May 2025. Anthropic is the day's supply test: up to 303 million shares become eligible under the prospectus schedule we mapped in [the lockup primer](https://financialgurkha.com/news/2026-12-14-anthropic-lockup-dec-15-303-million-shares-ppi), the stock closed Monday up 1.29% at $123.21 and was higher in early trading as analyst coverage began. AstraZeneca and Rhythm were little changed pre-market after the up-to-$11.2 billion deal we broke down from the SEC filing in [the AstraZeneca–Rhythm primer](https://financialgurkha.com/news/2026-12-15-astrazeneca-buy-rhythm-11-2-billion-128-cash-cvr).
+
+Our other morning pieces frame the same AI question from three sides. Nvidia is giving Amazon 364 days to pay for chips while Meta got 90, per the FT via Reuters, against receivables that doubled to $81.0 billion — [the 364-days primer](https://financialgurkha.com/news/2026-12-15-nvidia-amazon-364-days-pay-ai-chips), now also in [A Deeper Look Into Nvidia](https://financialgurkha.com/nvidia-report). Bloomberg reports an Alibaba executive's firm was a client of companies tied to the alleged Nvidia smuggling case; Alibaba is not accused — [that primer](https://financialgurkha.com/news/2026-12-15-alibaba-executive-firm-client-alleged-nvidia-smuggler). South Korea switched on its free government AI service against ChatGPT — [AI for All](https://financialgurkha.com/news/2026-12-15-south-korea-free-ai-service-ai-for-all-chatgpt), next to our [US vs China AI track](https://financialgurkha.com/us-china-ai). And Australia's central bank sold 36 tons of gold, nearly half its reserves, while others kept buying — [the RBA primer](https://financialgurkha.com/news/2026-12-15-australia-central-bank-sells-36-tons-gold-reserves).
+
+Commodities and rates are calm on the surface, firm underneath. Brent crude eased about 0.4% to about $84.42 and West Texas Intermediate about 0.1% to about $77.44 early, the Journal reported; gold futures rose about 1.1% to about $3,731 an ounce and silver about 1.9% to about $42.90, with copper about $5.31 a pound and natural gas about $3.87 in early indications. The two-year Treasury yield slipped to about 4.72% and the ten-year held about 4.86%. The dollar index touched a 21-month high near 106.08 before easing to about 105.96, with the euro about $1.074, sterling about $1.283 and the yen about 161.8 per dollar. Bitcoin fell about 5.6% to about $43,691, its lowest since December 6, and ether about 4.8% to about $1,356, the Journal reported — crypto is not confirming risk-on this morning, and that split is worth respecting.
+
+The G20 in Miami enters its second and final day. Leaders pressed for AI guardrails without concrete regulation on Monday, Western leaders pressed a remote Vladimir Putin while Volodymyr Zelenskiy was not invited, and a communique was still being negotiated, Reuters reported. President Xi Jinping used his session speech to pitch open trade and stable supply chains and warn against politicizing economic issues, per the published text of his remarks. The market event is tonight: a Trump–Xi dinner, their fourth in-person meeting of the year, with a trade-truce extension beyond January 10 on the table and the White House not expecting announcements. Headlines from that dinner would land after the cash close, when liquidity is thinner — size accordingly if you carry positions overnight. That is a risk note, not a recommendation.
+
+What to watch, in order. At 8:30 a.m. Eastern, November producer prices: consensus expects headline down about 0.1% to 0.2% on the month after October rose 0.3% and 6.5% from a year earlier, with core up about 0.2% — forecasts only, and the annual rate is the number that matters for the Federal Reserve path. Through the session, Anthropic volume against that 303-million-share eligibility, Oracle holding its pre-market gain, and Nvidia after Monday's low close. Tonight, the Trump–Xi dinner and any G20 communique language on AI and trade. The rest of the week stacks up fast: retail sales and flash purchasing-manager surveys Wednesday; European Central Bank and Bank of England decisions plus Micron, Nike and Accenture earnings Thursday, alongside the New York City Council Amazon vote; Bank of Japan and options expiry Friday. Anthropic joins the Nasdaq-100 on December 21.
+
+Plainly: futures say bounce, Asia and crypto say caution, and the 8:30 print referees. We will update after the number. For education and information only — not financial advice, and nothing here is a buy or sell call.
+
+## External Sources
+
+Wall Street Journal. "U.S. Futures Rise Ahead of Inflation Data." Wall Street Journal, 15 Dec. 2026.
+
+Wall Street Journal. "Stocks to Watch: Oracle, AstraZeneca, Strategy." Wall Street Journal, 15 Dec. 2026.
+
+Reuters. G20 Miami summit reporting, 14 Dec. 2026, as cited in text.
+
+Disclosure: This article was researched and written in collaboration with Muse by Meta. [Try it today](https://muse.ai/join): redeem my code **5PLTO0** in Settings within 48 hours of joining and we'll both get 1 billion Muse tokens.
