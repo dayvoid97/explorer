@@ -13,7 +13,7 @@ export const SECTION = {
   title: 'A Deeper Look Into Nvidia',
   kicker: 'Special report',
   dek: "Financial Gurkha's running deep-dive on NVIDIA: the litigation docket, the financing commitments behind the AI buildout, and the Fleet Intelligence software NVIDIA will require of non-US neoclouds. Every report is built from primary filings and NVIDIA's own pages, with research prepared with AI assistance and verified before publication.",
-  updated: 'December 11, 2026',
+  updated: 'December 15, 2026',
   // Posts shown in the section, in reading order. Titles and summaries come from the posts.
   articles: [
     'nvidia-litigation-map',
@@ -42,6 +42,7 @@ export const numbers = [
   { value: '100,000+', label: 'datacenter GPUs NVIDIA says Fleet Intelligence covers', source: 'NVIDIA press release, Nov 30, 2026' },
   { value: 'May 11, 2026', label: 'general availability, at no cost', source: 'NVIDIA Technical Blog' },
   { value: '2', label: 'GPU generations with integrity attestation: Blackwell and Vera Rubin', source: 'NVIDIA Technical Blog' },
+  { value: '364 days', label: 'payment window FT reports Nvidia gave Amazon for tens of billions in GPUs; Meta 90 days; receivables $38.5B to $81.0B Jan-Oct, DSO 51 to 64 days', source: 'FT via Reuters Dec 15, 2026; NVIDIA 10-Q' },
   { value: '0', label: 'mentions of export controls, smuggling or location verification in the May launch blog', source: 'Our search of the full text' },
 ] as const
 
@@ -55,6 +56,8 @@ export const timeline = [
   { date: 'Nov 9 to Dec 8, 2026', text: 'Eight lawsuits are filed over Megaspeed and Huang relationships: three securities class actions and five derivative suits, including one attacking the June 2026 bond-offering documents and one attacking the reinstatement itself.', href: '/blog/nvidia-litigation-map', who: 'NVIDIA Form 10-Q contingencies note' },
   { date: 'Dec 9, 2026', text: 'NVIDIA files its delayed 10-Q: disclosure controls not effective, material weaknesses disclosed, prior internal-controls conclusions and the PwC report no longer to be relied upon. SEC, Justice, Commerce and state investigations confirmed.', href: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm', who: 'SEC EDGAR' },
   { date: 'Dec 10, 2026', text: 'Huang tells the House Intelligence Committee NVIDIA will supply complete systems to regional cloud providers and retain ownership for their entire useful life, starting immediately with Vera Rubin: a cloud provider cannot resell systems it does not own.', href: '/blog/nvidia-guarantee-mountain', who: 'Huang prepared remarks via WSJ and Reuters' },
+  { date: 'Dec 15, 2026', text: 'Bloomberg reports a Shanghai firm half-owned by Alibaba partner Jiang Jiangwei rented Hopper-chip servers from companies linked to indicted executive Sam Shao; Alibaba not accused of wrongdoing.', href: '/news/2026-12-15-alibaba-executive-firm-client-alleged-nvidia-smuggler', who: 'Bloomberg; DOJ indictment Dec 8' },
+  { date: 'Dec 15, 2026', text: 'FT reports Nvidia gave Amazon 364 days to pay for advanced GPUs and Meta 90 days; companies did not comment; Reuters could not verify.', href: '/news/2026-12-15-nvidia-amazon-364-days-pay-ai-chips', who: 'FT via Reuters' },
 ] as const
 
 export const establishment = [
@@ -74,6 +77,8 @@ export const watch = [
   'BIS guidance on how audits will use Fleet Intelligence records.',
   'Whether attestation or an equivalent comes to Hopper GPUs.',
   'Independent testing of the agent, which is possible because its code is public.',
+  'Whether prosecutors tie the Chengxin server rentals to the charged Shao scheme.',
+  'Days sales outstanding next filing: does 64 days keep rising?',
 ] as const
 
 export const faq = [
