@@ -133,7 +133,16 @@ function groupByDay(items: NewsSummary[]) {
 
 export default async function NewsIndexPage() {
   const items = await getAllNews() // newest first
-  const [lead, ...rest] = items
+  // Lead = the day's Daily Brief (newest pre-market / daily-brief item, same
+  // rule as the homepage left column); fallback to the newest item overall.
+  const lead =
+    items.find(
+      (n) =>
+        /pre-market|daily-brief/.test(n.slug) ||
+        /pre-market|daily brief/i.test(n.headline) ||
+        n.tags?.some((t) => /pre-market|daily brief/i.test(t))
+    ) ?? items[0]
+  const rest = items.filter((n) => n.slug !== lead?.slug)
   const days = groupByDay(rest)
   const edition = lead ? formatNewsDate(lead.date, 'long') : ''
 
