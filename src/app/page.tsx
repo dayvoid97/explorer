@@ -148,6 +148,20 @@ export default async function Home() {
         'anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft',
       ].map((slug) => ({ label: titleOf(slug), href: `/blog/${slug}` })),
     },
+    {
+      id: 'jacky-liang-case',
+      kicker: 'Special report · New York',
+      title: 'The Jacky Liang Case',
+      dek: 'Follow the court proceedings following the death of Jacky Liang in Brooklyn. A developing record of the separate cases, reported upcoming hearings, public statements and the wider New York context.',
+      href: '/the-jacky-liang-case',
+      headlines: [
+        { label: 'What comes next: upcoming court proceedings', href: '/the-jacky-liang-case#next' },
+        { label: 'Court tracker: the three separate cases', href: '/the-jacky-liang-case#courts' },
+        { label: 'Chronology of the case', href: '/the-jacky-liang-case#timeline' },
+        { label: 'Public statements and legal positions', href: '/the-jacky-liang-case#voices' },
+        { label: 'The New York backdrop', href: '/the-jacky-liang-case#backdrop' },
+      ],
+    },
   ]
 
   const restNews = brief ? news.filter((n) => n.slug !== brief.slug) : news
@@ -321,7 +335,7 @@ export default async function Home() {
           <MarketsPanel data={markets} />
         </div>
 
-        {/* ============ SPECIAL REPORTS: Nvidia · US vs China AI · Anthropic ============ */}
+        {/* ============ SPECIAL REPORTS: Nvidia · US vs China AI · Anthropic · Jacky Liang ============ */}
         <ReportCarousel slides={reportSlides} />
 
         {/* ============ RESEARCH ============ */}
