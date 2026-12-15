@@ -1,0 +1,40 @@
+---
+date: '12/15/2026'
+headline: 'South Korea Free AI Service AI for All Launches Against ChatGPT, 250B Won Budget'
+dek: 'South Korea switched on a free government-backed AI service at 10 a.m. Tuesday on domestic models from SK Telecom, KT and Kakao, pitched against ChatGPT in a country where ChatGPT mobile users number about 24.7 million.'
+tags: ['South Korea', 'AI', 'ChatGPT', 'Kakao', 'Naver']
+image: '/news/korea-ai-2026-12-15-cover-v1.jpg'
+sources:
+  - name: 'Reuters, South Korea to introduce public AI service on December 15, minister says (December 2, 2026)'
+    url: 'https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/'
+  - name: 'Reuters, South Korea picks SK Telecom, Kakao, KT for national AI project, Yonhap reports (August 28, 2026)'
+    url: 'https://www.reuters.com/world/asia-pacific/south-korea-picks-sk-telecom-kakao-kt-national-ai-project-yonhap-reports-2026-08-28/'
+---
+
+The Financial Times framed it as South Korea taking on ChatGPT with its own free AI service; Financial Gurkha has not read the FT piece in full, and the reporting below rests on Reuters. At 10 a.m. Seoul time on Tuesday, South Korea switched on "AI for All," a free, government-backed artificial intelligence service built on domestically developed models, Reuters reported. The science ministry rolled out the initial services in Seoul with telecom companies SK Telecom and KT and tech company Kakao. They are available through apps and websites, and some by telephone, text message, online messenger and television. That channel list is the strategy in miniature: this is not one more chatbot asking for a download, it is a public service inserted into the pipes Koreans already use.
+
+Each operator brings a different door. SK Telecom's agent provides regular briefings and can make calls and reservations, and obtain public certificates and book high-speed train tickets on a user's behalf, subject to approval and identity checks. Kakao's service, built on its Kanana model and LG AI Research's EXAONE, can obtain public certificates and book train tickets, and it lives where Korean messaging already lives: KakaoTalk reported about 49.7 million domestic monthly active users in the third quarter of 2026, in a country of about 51 million, according to Kakao's earnings materials. KT offers specialised agents in seven areas, from real estate and finance to welfare and public administration, identifying public benefits a user might qualify for and helping them apply. The services also provide real-time information such as stock prices and location-based recommendations, the ministry said.
+
+The money is public and the free commitment is explicit. The government earmarked about 250 billion won, about $189 million, for the service in its 2027 budget, including about 170 billion won for computing resources such as graphics processing units, Reuters reported. Science Minister Bae Kyung-hoon has said the commitment to provide the service free of charge remains unchanged; tokens, mileage or vouchers could come only after services move to paid or more advanced tiers. A 16-day public trial from December 15 to 30 will collect feedback on accuracy, bias and safety. President Lee Jae Myung has framed public AI as national-security and data-protection policy, Reuters reported earlier this month, citing a breach involving Anthropic's Claude Mythos. That is the sovereign argument: citizens' queries, certificates and welfare applications should not have to route through foreign models.
+
+The performance claim is where readers should slow down. Bae told a cabinet meeting this month that the service had reached almost 90% of the performance of paid foreign AI services, though he did not name the services compared or the criteria, Reuters reported. That claim is unverified. Artificial Analysis, an AI model benchmarking platform, scored the underlying models used by the operators between 8 and 11 on its intelligence index, compared with 65 for the top-ranked Anthropic model on Monday, Reuters reported. Those are different yardsticks — a ministry claim without published criteria against an independent, largely English-language benchmark that does not test booking a Korean train — and neither should be read as the other. What can be said plainly is that the frontier gap is large, and the government's own trial is about accuracy, bias and safety in Korean public tasks, which is the ground this service will actually be judged on.
+
+The incumbent is formidable. South Korea is one of the largest users of paid AI services and ranked among the world's top five markets for paid ChatGPT Pro subscribers, OpenAI said in November, Reuters reported. There were 24.7 million monthly active users of ChatGPT's mobile app in South Korea in September, market researcher WiseApp Retail said, nearly half the country's population of about 51.06 million. A free domestic service is therefore not filling a vacuum; it is asking a country that already pays for foreign AI to move everyday tasks home.
+
+Which raises the Naver question, because Korea has done this before. Koreans actually use Naver: by domestic query-log measurement reported in June 2026, Naver held about 64% of Korean search against about 28% for Google, though other panels that count search-referred page views put Google ahead — the share depends on what is counted, and searches that end inside Naver's own services are exactly what outside trackers miss. Naver built that position on Korean-language depth and its own ecosystem of blogs, cafes, places and shopping, and it now runs HyperCLOVA X models inside search as AI Briefing and a conversational AI Tab. Yet Naver is not in AI for All. Reuters reported in August that the government selected SK Telecom, Kakao and KT for the national project; no Tier 1 or Tier 2 source we found states why Naver was not among the three, and we will not guess. Separately, in the government's sovereign foundation-model contest, Naver Cloud was eliminated in January 2026 after the ministry ruled its submission used existing open-model weights for video and audio encoders rather than training them itself, a sovereignty criterion reported by Korean media. Two different programmes, one pattern: Seoul is enforcing domestic-model rules strictly enough to cut its own search champion.
+
+So is AI for All the Naver play repeated? Partly. The sovereign-platform instinct is the same, and distribution is again the weapon — KakaoTalk's near-universal reach, two telecom carriers, phone and TV access for citizens who will never open a chatbot app. The difference is the opponent. Naver beat Google on local content before AI answers existed; AI for All faces a ChatGPT habit already installed on about half the country's phones, and models that trail the frontier on independent benchmarks. Free, useful and inside KakaoTalk may be enough for certificates, trains and welfare — tasks where being Korean, authorised and present beats being brilliant. Whether it becomes Korea's default AI, the way Naver became its default search, is the open question the trial begins to answer.
+
+*Also on Financial Gurkha:* [US vs China AI](https://financialgurkha.com/us-china-ai) · [Anthropic Reporting](https://financialgurkha.com/anthropic-report)
+
+## External Sources
+
+Reuters. "South Korea to Launch Free Homegrown AI Service in Challenge to Foreign Rivals." BusinessWorld, 14 Dec. 2026.
+
+Reuters. "South Korea to Introduce Public AI Service on December 15, Minister Says." Reuters, 2 Dec. 2026.
+
+Reuters. "South Korea Picks SK Telecom, Kakao, KT for National AI Project, Yonhap Reports." Reuters, 28 Aug. 2026.
+
+Financial Times. "South Korea Takes on ChatGPT with Its Own Free AI Service." Financial Times, Dec. 2026. Headline as reported to Financial Gurkha; full text not read.
+
+Disclosure: This article was researched and written in collaboration with Muse by Meta. [Try it today](https://muse.ai/join): redeem my code **5PLTO0** in Settings within 48 hours of joining and we'll both get 1 billion Muse tokens.
