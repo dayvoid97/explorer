@@ -94,9 +94,15 @@ export default async function Home() {
     .filter((p) => p.slug)
     .sort((a, b) => newsTimestamp(b.date) - newsTimestamp(a.date))
   const [featured, second, third] = newestFirst
+  // Left hero = the Daily Brief section: newest pre-market / daily-brief item
+  const brief = news.find((n) =>
+    /pre-market|daily-brief/.test(n.slug) ||
+    /pre-market|daily brief/i.test(n.headline) ||
+    n.tags?.some((t) => /pre-market|daily brief/i.test(t))
+  )
   // The Research section below continues after the hero. Special-report articles have their
   // own band, so the grid skips them
-  const research = newestFirst.slice(3).filter((p) => !fleetSlugs.includes(p.slug!)).slice(0, 5)
+  const research = newestFirst.slice(brief ? 1 : 3).filter((p) => p.slug !== third?.slug).filter((p) => !fleetSlugs.includes(p.slug!)).slice(0, 5)
 
   const titleOf = (slug: string) => posts.find((p) => p.slug === slug)?.title ?? slug
   const reportSlides: ReportSlide[] = [
@@ -144,8 +150,9 @@ export default async function Home() {
     },
   ]
 
-  const latest = news.slice(0, 3)
-  const more = news.slice(3, 7)
+  const restNews = brief ? news.filter((n) => n.slug !== brief.slug) : news
+  const latest = restNews.slice(0, 3)
+  const more = restNews.slice(3, 7)
   const today = new Date().toLocaleDateString('en-US', {
     timeZone: 'America/New_York',
     weekday: 'long',
@@ -172,9 +179,20 @@ export default async function Home() {
             aria-label="Top stories"
             className="grid gap-10 border-t-2 border-black pt-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,2.2fr)_minmax(0,1fr)] lg:gap-0"
           >
-            {/* Left: the second-newest research article, with the third pinned to the bottom */}
+            {/* Left: the Daily Brief (newest pre-market/brief), third blog pinned below */}
             <div className="order-2 flex flex-col lg:order-none lg:pr-8">
-              {second ? (
+              {brief ? (
+                <Link href={`/news/${brief.slug}`} className="group block">
+                  <p className="text-[15px] font-semibold">The Daily Brief</p>
+                  <h2
+                    className={`${serif.className} mt-3 text-[34px] font-semibold leading-[1.08] tracking-[-0.01em] group-hover:underline sm:text-[42px]`}
+                  >
+                    {brief.headline}
+                  </h2>
+                  <p className="mt-4 line-clamp-4 text-[17px] leading-relaxed text-black/65">{brief.dek}</p>
+                  <p className="mt-3 text-[12px] text-black/50">{formatNewsDate(brief.date)}</p>
+                </Link>
+              ) : second ? (
                 <Link href={`/blog/${second.slug}`} className="group block">
                   <p className="text-[15px] font-semibold">{second.categories?.[0] ?? 'Research'}</p>
                   <h2
