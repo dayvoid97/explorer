@@ -25,6 +25,22 @@ export default function JackyLiangCase() {
  <section id="next" className="scroll-mt-32 space-y-4">
  <h2 className="text-3xl font-bold">What comes next</h2>
  <p>No trial date has been established in the reporting reviewed. These are reported upcoming events, not trial dates.</p>
+ <div className="border border-current/25 p-5 space-y-4">
+ <h3 className="text-xl font-bold">Attending the proceedings</h3>
+ <div className="space-y-2">
+ <h4 className="font-semibold">Thursday, December 17, 2026 — Kings County Family Court</h4>
+ <p>330 Jay Street, Brooklyn, NY 11201. The girl's attorney reportedly gave noon EST as her hearing time; the younger boy's separate hearing time and courtroom are not verified. Confirm both schedules with the clerk before traveling.</p>
+ <p>Public and press access is generally permitted under 22 NYCRR § 205.4, subject to judicial restrictions. Admission to these particular hearings has not been confirmed. Juvenile records are subject to separate confidentiality rules.</p>
+ <p><a href="tel:3474019610" className="underline">Clerk: 347-401-9610</a> · <a className="underline" href="https://www.nycourts.gov/courts/2nd-judicial-district/kings-county-family-court">Official courthouse information</a> · <a className="underline" href="https://www.nycourts.gov/rules/part-205-uniform-rules-family-court">Family Court access rules</a></p>
+ </div>
+ <div className="border-t border-current/20 pt-4 space-y-2">
+ <h4 className="font-semibold">Monday, February 8, 2027 — Kings County Supreme Court, Criminal Term</h4>
+ <p>320 Jay Street, Brooklyn, NY 11201. Youth Part appearance; time and courtroom not verified. Criminal proceedings are generally open, subject to applicable youth privacy protections and court orders. Admission to this appearance has not been confirmed.</p>
+ <p><a href="tel:3472961076" className="underline">Court information: 347-296-1076</a> · <a className="underline" href="https://www.nycourts.gov/courts/2nd-judicial-district/kings-county-supreme-court-criminal-term">Official courthouse information</a></p>
+ </div>
+ <p className="text-sm">Schedule reporting: <SourceLink id="abc"/> · <SourceLink id="nbc"/>. Noon is a reported time, not a court-calendar confirmation; the underlying attorney statement needs a direct source link before editorial release. Expect security screening; ask court staff about note-taking, photography, recording and any access restrictions. Do not assume permission to record or photograph minors.</p>
+ <p className="font-mono text-xs">Status as of December 15, 2026 · Clerk confirmation pending</p>
+ </div>
  <div className="grid gap-4 md:grid-cols-3">{upcoming.map(e=><div key={e.date} className="border border-current/25 p-5 space-y-3"><time className="font-mono text-sm" dateTime={e.date}>{e.date}</time><h3 className="font-bold text-xl">{e.title}</h3><p>{e.detail}</p><SourceLink id={e.source}/></div>)}</div>
  </section>
  <section id="timeline" className="scroll-mt-32 space-y-4"><h2 className="text-3xl font-bold">Chronology</h2>{timeline.map(e=><div key={e.title} className="border-t border-current/20 py-4 space-y-2"><time dateTime={e.date} className="font-mono text-sm">{e.date}</time><h3 className="text-xl font-semibold">{e.title}</h3><p>{e.detail}</p><SourceLink id={e.source}/></div>)}</section>
