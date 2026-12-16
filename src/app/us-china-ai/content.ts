@@ -15,7 +15,7 @@ export const SECTION = {
   title: 'US vs China AI',
   kicker: 'The neck-to-neck track',
   dek: "Financial Gurkha's running comparison of American and Chinese AI companies: who raises the equity, who has the users, who books the revenue, who builds the concrete. China wins users and tokens; America wins the money, by an order of magnitude. Every related report is published on this track and collected here, with sources and fences on every number.",
-  updated: 'December 13, 2026',
+  updated: 'December 16, 2026',
   // Posts shown in the section, in reading order. Titles and summaries come from the posts.
   articles: [
     'us-china-ai-companies-neck-to-neck',
@@ -59,6 +59,8 @@ export const scoreboard = [
 ] as const
 
 export const watch = [
+  'December 17, 2026, 9 a.m. Eastern: Senate Banking oversight hearing with Commerce Secretary Howard Lutnick, Hart 216; verify any further schedule changes on the official notice.',
+  'Whether primary transaction records establish delivery, ultimate end use, authorization or an enforceable violation; whether Nvidia clarifies the separately reported shipment pause.',
   'DeepSeek STAR filing, reported target February 6, 2027 at a reported $250 billion valuation (Reuters). A reported plan, not a filing we have read.',
   'Moonshot Hong Kong IPO, reported $3-5 billion raise in early 2027 after a confidential filing.',
   'Anthropic lockup tranches: 303 million shares unlock December 15, 2026; 23 release dates run to November 2027.',
@@ -76,6 +78,8 @@ export const faq = [
 ] as const
 
 export const primarySources = [
+  { label: 'Strider Technologies original procurement study, December 15, 2026 (research assessment)', href: 'https://striderintel.com/wp-content/uploads/2026/12/Alice-Huang-Network-Report.pdf' },
+  { label: 'Senate Banking Committee, December 17 export-controls hearing notice', href: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/' },
   { label: 'Stanford HAI, Inside the AI Index: 12 Takeaways from the 2026 Report, Apr 13, 2026', href: 'https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report' },
   { label: 'Anthropic final prospectus (Form 424B4), Nov 18, 2026 (SEC EDGAR)', href: 'https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm' },
   { label: 'SEC EDGAR full-text and XBRL filing data', href: 'https://www.sec.gov/edgar/search/' },
@@ -86,4 +90,12 @@ export const primarySources = [
 export const AD_SLOTS = {
   afterAnswer: '9285292529', // ad-unit-inside-report // between "The short answer" and the scoreboard
   aboveQuestions: '', // right above "Questions"
+} as const
+
+export const newsUpdate = {
+  date: 'December 16, 2026',
+  title: 'Chinese military demand for Nvidia chips and the next export-controls hearing',
+  description: "Military-linked procurement requests are a distinct measure from commercial AI adoption. Strider counted 304 Nvidia hardware requests (64 for already-restricted products); WSJ reports a separate CSET count of at least 79. Do not combine the datasets or infer completed deliveries.",
+  href: '/news/2026-12-16-nvidia-china-military-procurement-lutnick-hearing',
+  hearingHref: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/',
 } as const

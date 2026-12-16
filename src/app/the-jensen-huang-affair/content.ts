@@ -9,6 +9,7 @@ export const topics = [
 ] as const
 
 export const coverage = [
+ {date:'2026-12-16', title:'Chinese military Nvidia procurement requests and the next Senate hearing', href:'/news/2026-12-16-nvidia-china-military-procurement-lutnick-hearing', description:'Strider identifies 304 procurement efforts, 64 for already-restricted hardware. WSJ reports a separate CSET count. Requests do not establish receipt, a legal violation or personal wrongdoing.'},
  {date:'2026-12-03', title:'Senate hearing: key exchanges, senator by senator', href:'/blog/jensen-huang-senate-banking-hearing-transcript-december-3-2026', description:'Existing FG reporting compiled from media accounts; not an official transcript.'},
  {date:null, title:'The Nvidia investigation: what each party said', href:'/blog/nvidia-investigation-what-each-party-said', description:'Existing background reporting; original sources require review.'},
  {date:null, title:'Compute: Nvidia’s 15-year outlook', href:'/blog/compute-nvidia-15-year-outlook', description:'Related financial research.'},
@@ -17,6 +18,6 @@ export const coverage = [
 export const pending = [
  'Locate the official hearing recording and transcript, and map notes to speakers and timestamps.',
  'Verify corporate announcements and the chronology against original documents.',
- 'Confirm any future hearings, document deadlines and investigation milestones against official notices.',
+ 'Recheck the December 17 hearing schedule and obtain the recording, written testimony and any enforcement documents when available.',
  'Record corrections and additions with dates and source links.',
 ] as const

@@ -11,6 +11,7 @@ import ReportAnalytics from './ReportAnalytics'
 import {
   SECTION,
   shortAnswer,
+  newsUpdate,
   numbers,
   timeline,
   establishment,
@@ -113,6 +114,13 @@ export default async function NvidiaReportPage() {
             ))}
           </nav>
         </header>
+
+        <section aria-label="Latest export-controls coverage" className="mt-8 border-b border-black/15 pb-6">
+          <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-black/60">News · {newsUpdate.date}</p>
+          <h2 className="mt-2 text-[24px] font-black leading-tight"><Link href={newsUpdate.href} className="underline underline-offset-4">{newsUpdate.title}</Link></h2>
+          <p className="mt-2 max-w-3xl text-[16px] leading-relaxed text-black/75">{newsUpdate.description}</p>
+          <p className="mt-3 text-sm font-semibold">Next hearing: Thursday, December 17 · 9 a.m. ET · Hart 216. <a href={newsUpdate.hearingHref} className="underline underline-offset-4">Official notice and webcast</a></p>
+        </section>
 
         {/* ---------- Short answer + numbers ---------- */}
         <section aria-labelledby="answer" className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
