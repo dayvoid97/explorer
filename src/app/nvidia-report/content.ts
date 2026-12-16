@@ -48,6 +48,7 @@ export const numbers = [
 ] as const
 
 export const timeline = [
+  { date: 'Dec 16, 2026 (procurement)', text: 'WSJ and Washington Post report Chinese military procurement requests; Strider counted 304 requests, including 64 for already-restricted Nvidia hardware. Neither count proves deliveries or violations.', href: '/news/2026-12-16-nvidia-china-military-procurement-lutnick-hearing', who: 'Financial Gurkha; Strider; WSJ; Washington Post; CBS' },
   { date: 'Dec 10, 2025', text: 'NVIDIA describes an opt-in, customer-installed GPU monitoring service and says its GPUs have no kill switches or backdoors. Reuters, citing anonymous sources, reports NVIDIA built location verification technology that would use signal delay.', href: 'https://blogs.nvidia.com/blog/optional-data-center-fleet-management-software/', who: 'NVIDIA blog; Reuters' },
   { date: 'Mar 10, 2026', text: 'NVIDIA introduces Fleet Intelligence on its developer forums as a free service to monitor the health and integrity of GPU fleets.', href: 'https://forums.developer.nvidia.com/t/welcome-to-nvidia-fleet-intelligence/363067', who: 'NVIDIA Developer Forums' },
   { date: 'May 11, 2026', text: 'NVIDIA says Fleet Intelligence is generally available. The open-source agent reports to a cloud service. Attestation runs on Blackwell and Vera Rubin.', href: 'https://developer.nvidia.com/blog/introducing-nvidia-fleet-intelligence-for-real-time-gpu-fleet-visibility-and-optimization/', who: 'NVIDIA Technical Blog' },
@@ -72,6 +73,8 @@ export const establishment = [
 ] as const
 
 export const watch = [
+  'December 17, 2026, 9 a.m. Eastern: Senate Banking oversight hearing with Commerce Secretary Howard Lutnick, Hart 216; verify any further schedule changes on the official notice.',
+  'Whether primary transaction records establish delivery, ultimate end use, authorization or an enforceable violation; whether Nvidia clarifies the separately reported shipment pause.',
   'January 8, 2027: the lead-plaintiff deadline in the securities class actions.',
   'Whether the Taiwan deliveries review ends in a self-report to export authorities, and at what price.',
   'Who NVIDIA appoints as chief compliance officer, and whether the material weaknesses get remediated on any stated timetable.',
@@ -92,6 +95,8 @@ export const faq = [
 ] as const
 
 export const primarySources = [
+  { label: 'Strider Technologies original procurement study, December 15, 2026 (research assessment)', href: 'https://striderintel.com/wp-content/uploads/2026/12/Alice-Huang-Network-Report.pdf' },
+  { label: 'Senate Banking Committee, December 17 export-controls hearing notice', href: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/' },
   { label: 'NVIDIA Form 10-Q for the quarter ended Oct 25, 2026, filed Dec 9, 2026 (SEC EDGAR)', href: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm' },
   { label: 'NVIDIA Form 8-K (Item 5.02), Dec 9, 2026 (SEC EDGAR)', href: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm' },
   { label: 'NVIDIA press release, Nov 30, 2026', href: 'https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs' },
@@ -108,4 +113,12 @@ export const primarySources = [
 export const AD_SLOTS = {
   afterAnswer: '9285292529', // ad-unit-inside-report // between "The short answer" and "The reporting"
   aboveQuestions: '', // right above "Questions"
+} as const
+
+export const newsUpdate = {
+  date: 'December 16, 2026',
+  title: 'Chinese military demand for Nvidia chips and the next export-controls hearing',
+  description: "Strider's study identifies 304 requests for Nvidia hardware, 64 for products already restricted. The counts show demand, not completed deliveries or a finding against Nvidia. Reuters separately reports a shipment pause.",
+  href: '/news/2026-12-16-nvidia-china-military-procurement-lutnick-hearing',
+  hearingHref: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/',
 } as const
