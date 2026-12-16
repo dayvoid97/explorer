@@ -13,13 +13,14 @@ export const SECTION = {
   title: 'A Deeper Look Into Nvidia',
   kicker: 'Special report',
   dek: "Financial Gurkha's running deep-dive on NVIDIA: the litigation docket, the financing commitments behind the AI buildout, and the Fleet Intelligence software NVIDIA will require of non-US neoclouds. Every report is built from primary filings and NVIDIA's own pages, with research prepared with AI assistance and verified before publication.",
-  updated: 'December 15, 2026',
+  updated: 'December 16, 2026',
   // Posts shown in the section, in reading order. Titles and summaries come from the posts.
   articles: [
     'nvidia-litigation-map',
     'nvidia-guarantee-mountain',
     'nvidia-fleet-intelligence-chip-smuggling',
     'nvidia-fleet-intelligence-what-it-collects',
+    'nvidia-half-market-value-since-october',
   ],
   // Related coverage already on the site.
   related: [
@@ -58,6 +59,7 @@ export const timeline = [
   { date: 'Dec 10, 2026', text: 'Huang tells the House Intelligence Committee NVIDIA will supply complete systems to regional cloud providers and retain ownership for their entire useful life, starting immediately with Vera Rubin: a cloud provider cannot resell systems it does not own.', href: '/blog/nvidia-guarantee-mountain', who: 'Huang prepared remarks via WSJ and Reuters' },
   { date: 'Dec 15, 2026', text: 'Bloomberg reports a Shanghai firm half-owned by Alibaba partner Jiang Jiangwei rented Hopper-chip servers from companies linked to indicted executive Sam Shao; Alibaba not accused of wrongdoing.', href: '/news/2026-12-15-alibaba-executive-firm-client-alleged-nvidia-smuggler', who: 'Bloomberg; DOJ indictment Dec 8' },
   { date: 'Dec 15, 2026', text: 'Reuters reports Nvidia suspended shipments to China of four export-compliant AI chips and cancelled planned December RTX Pro 5500 shipments; reason and duration unknown; NVDA closed down about 3.6% at $119.22.', href: '/news/2026-12-15-nvidia-halts-china-ai-chip-shipments-rtx-pro-5500', who: 'Reuters' },
+  { date: 'Dec 16, 2026', text: 'Financial Gurkha report: Nvidia closed Dec 15 at $119.22, down 50.2% from its Oct 6 record close of $239.24, about $2.88 trillion of market value erased in 49 sessions; trailing P/E about 13x against a 5-year median about 54.5x. Scenarios are arithmetic, not investment advice.', href: '/blog/nvidia-half-market-value-since-october', who: 'Financial Gurkha; NVIDIA Q3 FY27 release; Reuters' },
   { date: 'Dec 15, 2026', text: 'FT reports Nvidia gave Amazon 364 days to pay for advanced GPUs and Meta 90 days; companies did not comment; Reuters could not verify.', href: '/news/2026-12-15-nvidia-amazon-364-days-pay-ai-chips', who: 'FT via Reuters' },
 ] as const
 
