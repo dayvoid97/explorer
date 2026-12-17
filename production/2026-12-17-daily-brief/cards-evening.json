@@ -1,0 +1,13 @@
+[
+  { "out": "public/news/micron-q1-fy2027-cover-v1.jpg", "kicker": "Earnings · Micron", "title": "Micron posts a record $63.6 billion quarter",
+    "tiles": [ { "value": "$63.61B", "label": "Revenue, +366% y/y (est. ~$62.28B)" }, { "value": "$39.93", "label": "Adjusted EPS (est. ~$38.50)" },
+               { "value": "86.7%", "label": "GAAP gross margin" }, { "value": "~$68.0B", "label": "Q2 revenue guidance (±$1.5B)" } ],
+    "note": "Fiscal Q1 2027, ended Dec 3, 2026 · Source: Micron release; estimates MarketBeat, LSEG" },
+  { "out": "public/news/epstein-veto-override-2026-12-17-cover-v1.jpg", "kicker": "Congress · Dec 17", "title": "Congress overrides the Epstein files bill veto",
+    "tiles": [ { "value": "415–5", "label": "House override vote" }, { "value": "98–1", "label": "Senate override vote" } ],
+    "note": "First override of a Trump veto in his second term · Sources: NBC News, NPR, C-SPAN" },
+  { "out": "public/news/block-doj-2026-12-17-cover-v1.jpg", "kicker": "Block · Cash App", "title": "Block settles the Cash App money-laundering probe",
+    "tiles": [ { "value": "$964M", "label": "DOJ penalty and forfeiture" }, { "value": "3 years", "label": "Deferred prosecution agreement" },
+               { "value": "~$764M", "label": "Already accrued by Block" }, { "value": "2019–23", "label": "Period of compliance failures" } ],
+    "note": "Sources: U.S. Department of Justice, Block SEC filing, Financial Times" }
+]
