@@ -39,7 +39,7 @@ export default function LivePage() {
             />
           </div>
           <p className="text-xs opacity-60">
-            Starts muted; tap the player for sound. Stream not loading?{' '}
+            Video: {stream.credit}, via YouTube. Starts muted; tap the player for sound. Stream not loading?{' '}
             <a className="underline" href={`https://www.youtube.com/watch?v=${stream.videoId}`} target="_blank" rel="noopener noreferrer">
               Watch on YouTube
             </a>{' '}
@@ -84,7 +84,7 @@ export default function LivePage() {
       </section>
 
       <p className="border-t border-current/20 pt-4 text-xs opacity-60">
-        The video is an embedded public broadcast of a U.S. Senate hearing; Financial Gurkha does not host or edit it. Quotes in our coverage are checked against the official record before
+        The video is {stream.credit}’s public broadcast of a U.S. Senate hearing, embedded from YouTube; Financial Gurkha does not host or edit it. Quotes in our coverage are checked against the official record before
         publishing. For education and information only. Not financial advice.
       </p>
     </article>
