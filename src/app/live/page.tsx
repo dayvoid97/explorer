@@ -60,6 +60,27 @@ export default function LivePage() {
         </p>
       )}
 
+      <section className="space-y-4 border-t border-current/20 pt-6">
+        <h2 className="text-xl font-bold">{stream.explainer.title}</h2>
+        <p className="max-w-3xl">{stream.explainer.intro}</p>
+        <div className="grid gap-4 md:grid-cols-2">
+          {stream.explainer.wings.map((w) => (
+            <div key={w.name} className="border border-current/20 p-5">
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] opacity-60">{w.role}</p>
+              <h3 className="mt-1 text-lg font-bold">{w.name}</h3>
+              <ul className="mt-3 space-y-2">
+                {w.tools.map((t) => (
+                  <li key={t.name}>
+                    <span className="font-semibold">{t.name}:</span> {t.note}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <p className="text-xs opacity-60">{stream.explainer.note}</p>
+      </section>
+
       <section className="grid gap-8 md:grid-cols-[3fr_2fr]">
         <div className="space-y-3">
           <h2 className="text-xl font-bold">What to know</h2>
