@@ -73,6 +73,8 @@ Wednesday's move had two reported drivers, Reuters said. The first was reports t
 
 The other side of the chip story moves to a hearing room. Lutnick is scheduled to testify before the Senate Banking Committee at **9 a.m. Eastern**, in a hearing billed as oversight of U.S. export controls, Barron's reported. Senators are expected to press him on how advanced Nvidia chips reached China.
 
+**[Watch the hearing live on Financial Gurkha →](/live)**
+
 Those smuggling claims remain allegations under scrutiny, not established findings. Separately, Treasury Secretary Scott Bessent said Wednesday the United States will not sell China AI chips more advanced than Nvidia's H200, Reuters reported.
 
 The longer record, including Nvidia closing about 50% below its October record on Tuesday, is in [A Deeper Look Into Nvidia](https://financialgurkha.com/nvidia-report) and yesterday's [Nvidia half-market-value report](https://financialgurkha.com/blog/nvidia-half-market-value-since-october).
