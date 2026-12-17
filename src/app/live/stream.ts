@@ -10,6 +10,7 @@ export const stream = {
   title: 'Lutnick Testifies on U.S. Export Controls',
   when: 'Thursday, December 17, 2026, 9:00 a.m. Eastern · Hart Senate Office Building, room 216',
   dek: 'Commerce Secretary Howard Lutnick is the sole witness at the committee’s “Oversight of U.S. Export Controls” hearing, as senators from both parties ask how advanced Nvidia chips reached China.',
+  credit: 'Associated Press',
   officialUrl: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/',
   context: [
     'The committee lists Lutnick as the only witness; the hearing is open and webcast on the committee’s site.',
