@@ -17,6 +17,16 @@ sources:
     url: 'https://www.morningstar.com/news/dow-jones/202612154759/retail-sales-on-tap-data-week-ahead'
   - name: 'Wall Street Journal, U.K. Inflation Holds Steady, Raising Chances of BOE Rate Hold (December 16, 2026)'
     url: 'https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3'
+  - name: 'U.S. Census Bureau, Advance Monthly Sales for Retail and Food Services, November 2026 (CB26-203, December 16, 2026)'
+    url: 'https://www.census.gov/retail/marts/www/marts_current.pdf'
+  - name: 'Reuters, US Retail Sales Unchanged in November as Expected (December 16, 2026)'
+    url: 'https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/'
+  - name: 'Board of Governors of the Federal Reserve System, Industrial Production and Capacity Utilization, November 2026 (G.17, December 16, 2026)'
+    url: 'https://www.federalreserve.gov/Releases/g17/Current/default.htm'
+  - name: 'Reuters, US Business Activity Slows Sharply as Factory Output Contracts, Survey Shows (December 16, 2026)'
+    url: 'https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/'
+  - name: 'Wall Street Journal, U.S. Stocks Rise After Tech Deals Ease AI Fears (December 16, 2026)'
+    url: 'https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2'
 ---
 
 Good morning. Wednesday starts with a bounce attempt after a bruising Tuesday, and one data print gets to referee it. In early trade this morning, Nasdaq futures were 1.1% higher, S&P 500 futures rose 0.7% and Dow futures 0.4%, the Wall Street Journal reported. That follows a settled Tuesday close in which the Dow Jones Industrial Average fell 786.04 points, or 1.62%, to 47,713.51 and closed lower for 2026 for the first time since April 10, the Nasdaq Composite dropped 202.32 points, or 0.87%, to 23,106.43 and also ended lower for the year, and the S&P 500 lost 91.12 points, or 1.3%, to 6,893.46, still slightly higher for 2026, the Journal reported. November retail sales land at 8:30 a.m. Eastern. Everything before that is positioning, and Tuesday is the warning label: our [Tuesday pre-market report](https://financialgurkha.com/news/2026-12-15-pre-market-futures-rise-ppi-anthropic-lockup) also opened with green futures, and the day still closed deep red after producer prices ran hot on the core measure.
@@ -33,6 +43,12 @@ What to watch today, in order. At 8:30 a.m. Eastern, November advance retail sal
 
 Plainly: futures say bounce, Europe and crypto say caution, the Trump-Xi dinner produced no paper, and the 8:30 print referees. For education and information only — not financial advice, and nothing here is a buy or sell call.
 
+**Update, December 16, 9:00 a.m. Eastern:** November retail sales were virtually unchanged from October at $748.7 billion, the U.S. Census Bureau reported at 8:30 a.m. Eastern, up 6.2% from a year earlier. October was revised up to a 0.3% monthly rise from 0.2% first reported. Sales excluding autos and gasoline rose 0.7%, and the core measure that feeds into consumer spending in gross domestic product also rose 0.7%, above the 0.4% economists had forecast, Reuters reported. Gasoline station sales fell 5.3% as pump prices dropped. Full detail in [our retail sales primer](https://financialgurkha.com/news/2026-12-16-retail-sales-november-flat-core-spending).
+
+**Update, December 16, 10:25 a.m. Eastern:** The later morning data pointed the other way. Industrial production edged down 0.1% in November after falling 0.4% in October, the Federal Reserve reported, with manufacturing output down 0.2%, mining up 2.1% and utilities down 2.2%; capacity utilization slipped to 76.7%. S&P Global's flash composite purchasing managers' index fell to 51.3 in December from 53.7 in November, its lowest since March, Reuters reported, with services at 51.7, manufacturing at 52.2 and factory output at 49.2 — below the 50 line separating growth from contraction for the first time since May 2025. Full detail in [our business-activity primer](https://financialgurkha.com/news/2026-12-16-us-business-activity-51-3-factory-output-contracts).
+
+**Update, December 16, evening:** By the settled close, chip stocks carried a rebound: the S&P 500 rose 1.17% to 6,974.08, the Nasdaq Composite gained 1.48% to 23,448.50, back above its level at the start of 2026, and the Dow added 0.43% to 47,916.42, still down about 0.3% for the year, the Wall Street Journal and Reuters reported. For education and information only — not financial advice, and nothing here is a buy or sell call.
+
 ## External Sources
 
 Wilkins, Joseph. "U.S. Futures Rebound as Investor Sentiment Remains Mixed." Wall Street Journal, 16 Dec. 2026.
@@ -46,5 +62,15 @@ Reuters. "G20 Takeaways: A Boost for Russia, a Warm Welcome for Xi and Little Pr
 Dow Jones Newswires. "Retail Sales on Tap — Data Week Ahead." Morningstar, 15 Dec. 2026. Wall Street Journal survey medians.
 
 Wall Street Journal. "U.K. Inflation Holds Steady, Raising Chances of BOE Rate Hold." Wall Street Journal, 16 Dec. 2026.
+
+U.S. Census Bureau. "Advance Monthly Sales for Retail and Food Services, November 2026." CB26-203, 16 Dec. 2026, https://www.census.gov/retail/marts/www/marts_current.pdf.
+
+Reuters. "US Retail Sales Unchanged in November as Expected." Reuters, 16 Dec. 2026, https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/.
+
+Board of Governors of the Federal Reserve System. "Industrial Production and Capacity Utilization." G.17, 16 Dec. 2026, https://www.federalreserve.gov/Releases/g17/Current/default.htm.
+
+Reuters. "US Business Activity Slows Sharply as Factory Output Contracts, Survey Shows." Reuters, 16 Dec. 2026, https://www.reuters.com/business/us-business-activity-slows-sharply-factory-output-contracts-survey-shows-2026-12-16/.
+
+Wall Street Journal. "U.S. Stocks Rise After Tech Deals Ease AI Fears." Wall Street Journal, 16 Dec. 2026, https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2.
 
 Disclosure: This article was researched and written in collaboration with Muse by Meta. [Try it today](https://muse.ai/join): redeem my code **5PLTO0** in Settings within 48 hours of joining and we'll both get 1 billion Muse tokens.
