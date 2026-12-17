@@ -61,6 +61,21 @@ export default function LivePage() {
       )}
 
       <section className="space-y-4 border-t border-current/20 pt-6">
+        <h2 className="text-xl font-bold">{stream.notes.title}</h2>
+        <p className="text-xs opacity-60">{stream.notes.caveat}</p>
+        {stream.notes.topics.map((t) => (
+          <div key={t.name} className="space-y-2">
+            <h3 className="text-lg font-bold">{t.name}</h3>
+            <ul className="list-disc space-y-2 pl-5">
+              {t.points.map((pt) => (
+                <li key={pt}>{pt}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+
+      <section className="space-y-4 border-t border-current/20 pt-6">
         <h2 className="text-xl font-bold">{stream.explainer.title}</h2>
         <p className="max-w-3xl">{stream.explainer.intro}</p>
         <div className="grid gap-4 md:grid-cols-2">
