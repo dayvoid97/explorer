@@ -44,6 +44,22 @@ export const stream = {
     ],
     note: 'Structure as described by Lutnick in testimony on December 17, 2026. Tool descriptions are Financial Gurkha’s plain-English summaries.',
   },
+  // Live notes from the testimony, newest topic last. Attributed; checked against the transcript later.
+  notes: {
+    title: 'From the testimony',
+    caveat: 'Taken live while watching the hearing. Paraphrased and attributed, not verbatim; we will check them against the official transcript.',
+    topics: [
+      {
+        name: 'Shared licenses',
+        points: [
+          'Commerce writes the license, then shares it with industry and with other agencies: War, Commerce, State and Energy, Lutnick said.',
+          'The licenses are very narrow and apply only to e-commerce and social-media uses, Lutnick said.',
+          'Lutnick said Nvidia CEO Jensen Huang was unhappy with them, saying $40 billion of sales were gone.',
+          'Chinese companies have given no feedback on the licenses, Lutnick said.',
+        ],
+      },
+    ],
+  },
   coverage: [
     { href: '/news/2026-12-17-daily-brief-nasdaq-futures-chips-rally-lutnick', title: 'Daily Brief Dec 17: Chips rally as Lutnick testifies' },
     { href: '/news/2026-12-16-nvidia-china-military-procurement-lutnick-hearing', title: 'Chinese military sought Nvidia chips under export controls' },
