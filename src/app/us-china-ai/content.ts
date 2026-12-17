@@ -22,6 +22,7 @@ export const SECTION = {
   ],
   // Related coverage already on the site.
   related: [
+    'us-senate-chinese-car-ban-connected-vehicle-security-act',
     'who-controls-anthropic-share-classes-long-term-benefit-trust',
     'anthropic-lockup-calendar-who-owns-ant',
     'anthropic-revenue-growth-2023-2026-quarterly-annual',
@@ -59,6 +60,7 @@ export const scoreboard = [
 ] as const
 
 export const watch = [
+  'Connected Vehicle Security Act (H.R. 8730): Senate passed an amended bill December 16; watch for final House action, presidential action and publication of the final text.',
   'December 17, 2026, 9 a.m. Eastern: Senate Banking oversight hearing with Commerce Secretary Howard Lutnick, Hart 216; verify any further schedule changes on the official notice.',
   'Whether primary transaction records establish delivery, ultimate end use, authorization or an enforceable violation; whether Nvidia clarifies the separately reported shipment pause.',
   'DeepSeek STAR filing, reported target February 6, 2027 at a reported $250 billion valuation (Reuters). A reported plan, not a filing we have read.',
@@ -78,6 +80,7 @@ export const faq = [
 ] as const
 
 export const primarySources = [
+  { label: 'GovInfo, H.R. 8730, House-passed connected-vehicle legislation, December 9 (not final Senate amendment)', href: 'https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/xhtml/BILLS-119hr8730eh.html' },
   { label: 'Strider Technologies original procurement study, December 15, 2026 (research assessment)', href: 'https://striderintel.com/wp-content/uploads/2026/12/Alice-Huang-Network-Report.pdf' },
   { label: 'Senate Banking Committee, December 17 export-controls hearing notice', href: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/' },
   { label: 'Stanford HAI, Inside the AI Index: 12 Takeaways from the 2026 Report, Apr 13, 2026', href: 'https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report' },
