@@ -10,6 +10,7 @@ import GlobalScrollToTop from './components/GlobalScrollToTop'
 import { AdSenseScript } from './components/AdsenseScript'
 import { PostHogProvider } from './providers/PostHogProvider'
 import { ResearchLinkTracker } from './components/ResearchLinkTracker'
+import AdblockNotice from './components/AdblockNotice'
 import { BRAND, BRAND_TITLE } from './lib/brand'
 import { FEEDS } from './lib/feed-links'
 
@@ -222,6 +223,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main className="flex-grow">{children}</main>
           <GlobalScrollToTop />
           <ResearchLinkTracker />
+          <AdblockNotice />
           <Footer />
         </PostHogProvider>
       </body>
