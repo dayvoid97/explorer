@@ -10,6 +10,9 @@ import { resolveCoverImage } from './lib/cover-image'
 import MarketStrip from './components/home/MarketStrip'
 import MarketsPanel from './components/home/MarketsPanel'
 import StreetGallery from './components/home/StreetGallery'
+import ReportCarousel, { type ReportSlide } from './components/home/ReportCarousel'
+import DisplayAd from './components/DisplayAd'
+import { SECTION as FLEET } from './nvidia-report/content'
 import { getStreetPhotos } from './lib/street-photos'
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800', '900'] })
@@ -35,6 +38,9 @@ export const revalidate = 600
  * latest briefs), more briefs, the markets panel, research, then the Wall
  * Street postcards.
  */
+// Articles in A Deeper Look Into Nvidia (see app/nvidia-report/content.ts)
+const fleetSlugs: string[] = [...FLEET.articles]
+
 const kicker = (item: NewsSummary) => item.tags?.[0] ?? 'Markets'
 
 // Covers are full-size originals; the optimizer serves a resized copy that fits the slot.
@@ -83,16 +89,84 @@ function SectionHead({ title, href, cta }: { title: string; href: string; cta: s
 export default async function Home() {
   const [news, posts, markets] = await Promise.all([getAllNews(), getAllPosts(), getMarkets()])
   const streetPhotos = getStreetPhotos()
-  // The newest research article leads the hero; the research section below starts after it
-  const [featured, ...research] = [...posts]
+  // Hero: the three newest research articles (newest in the middle), the three latest briefs on the right
+  const newestFirst = [...posts]
     .filter((p) => p.slug)
     .sort((a, b) => newsTimestamp(b.date) - newsTimestamp(a.date))
-    .slice(0, 6)
+  const [featured, second, third] = newestFirst
+  // Left hero = the Daily Brief section: newest pre-market / daily-brief item
+  const brief = news.find((n) =>
+    /pre-market|daily-brief/.test(n.slug) ||
+    /pre-market|daily brief/i.test(n.headline) ||
+    n.tags?.some((t) => /pre-market|daily brief/i.test(t))
+  )
+  // The Research section below continues after the hero. Special-report articles have their
+  // own band, so the grid skips them
+  const research = newestFirst.slice(brief ? 1 : 3).filter((p) => p.slug !== third?.slug).filter((p) => !fleetSlugs.includes(p.slug!)).slice(0, 5)
 
-  // Hero: the newest brief on the left, the next one under it, three more under Latest
-  const [lead, second, ...others] = news
-  const latest = others.slice(0, 3)
-  const more = others.slice(3, 7)
+  const titleOf = (slug: string) => posts.find((p) => p.slug === slug)?.title ?? slug
+  const reportSlides: ReportSlide[] = [
+    {
+      id: 'nvidia-report',
+      kicker: 'Special report',
+      title: 'A Deeper Look Into Nvidia',
+      dek: 'Eight lawsuits in thirty days, a delayed 10-Q with failed controls, and the chip-tracking software NVIDIA will require of non-US neoclouds. Our running deep-dive on NVIDIA, built from the primary filings.',
+      href: '/nvidia-report',
+      headlines: [
+        ...posts
+          .filter((p) => p.slug && fleetSlugs.includes(p.slug))
+          .sort((a, b) => fleetSlugs.indexOf(a.slug!) - fleetSlugs.indexOf(b.slug!))
+          .map((p) => ({ label: p.title, href: `/blog/${p.slug}` })),
+        { label: 'Timeline: the docket, the filings, the software', href: '/nvidia-report#timeline' },
+      ],
+    },
+    {
+      id: 'us-china-ai',
+      kicker: 'Special report',
+      title: 'US vs China AI: The Race Map',
+      dek: 'Our running neck-to-neck comparison of American and Chinese AI companies: who raises the equity, who has the users, who books the revenue, who builds the concrete. China wins users and tokens; America wins the money, 23 to 1.',
+      href: '/us-china-ai',
+      headlines: [
+        { label: titleOf('us-china-ai-companies-neck-to-neck'), href: '/blog/us-china-ai-companies-neck-to-neck' },
+        { label: 'The scoreboard: equity, users, revenue, capex', href: '/us-china-ai#scoreboard' },
+        { label: titleOf('who-controls-anthropic-share-classes-long-term-benefit-trust'), href: '/blog/who-controls-anthropic-share-classes-long-term-benefit-trust' },
+        { label: titleOf('anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft'), href: '/blog/anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft' },
+        { label: 'What to watch: DeepSeek, Moonshot, token pricing', href: '/us-china-ai#watch' },
+      ],
+    },
+    {
+      id: 'anthropic-report',
+      kicker: 'Special report',
+      title: 'Anthropic Reporting',
+      dek: 'Our running coverage of Anthropic: the record IPO, the 23-date lockup calendar freeing about 15.5 billion shares, who owns ANT and who controls it, the revenue, the compute deals and the valuation.',
+      href: '/anthropic-report',
+      headlines: [
+        'anthropic-s1-ipo-filing-complete-analysis',
+        'who-controls-anthropic-share-classes-long-term-benefit-trust',
+        'anthropic-lockup-calendar-who-owns-ant',
+        'anthropic-revenue-growth-2023-2026-quarterly-annual',
+        'anthropic-compute-deals-google-amazon-broadcom-nvidia-amd-microsoft',
+      ].map((slug) => ({ label: titleOf(slug), href: `/blog/${slug}` })),
+    },
+    {
+      id: 'jacky-liang-case',
+      kicker: 'Special report · New York',
+      title: 'The Jacky Liang Case',
+      dek: 'Follow the court proceedings following the death of Jacky Liang in Brooklyn. A developing record of the separate cases, reported upcoming hearings, public statements and the wider New York context.',
+      href: '/the-jacky-liang-case',
+      headlines: [
+        { label: 'What comes next: upcoming court proceedings', href: '/the-jacky-liang-case#next' },
+        { label: 'Court tracker: the three separate cases', href: '/the-jacky-liang-case#courts' },
+        { label: 'Chronology of the case', href: '/the-jacky-liang-case#timeline' },
+        { label: 'Public statements and legal positions', href: '/the-jacky-liang-case#voices' },
+        { label: 'The New York backdrop', href: '/the-jacky-liang-case#backdrop' },
+      ],
+    },
+  ]
+
+  const restNews = brief ? news.filter((n) => n.slug !== brief.slug) : news
+  const latest = restNews.slice(0, 3)
+  const more = restNews.slice(3, 7)
   const today = new Date().toLocaleDateString('en-US', {
     timeZone: 'America/New_York',
     weekday: 'long',
@@ -113,40 +187,52 @@ export default async function Home() {
           </Link>
         </div>
 
-        {/* ============ HERO: newest brief · newest research · latest ============ */}
-        {lead || featured ? (
+        {/* ============ HERO: three newest research · latest briefs ============ */}
+        {featured || latest.length ? (
           <section
             aria-label="Top stories"
             className="grid gap-10 border-t-2 border-black pt-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,2.2fr)_minmax(0,1fr)] lg:gap-0"
           >
-            {/* Left: the newest brief, with the next one pinned to the bottom */}
-            <div className="flex flex-col lg:pr-8">
-              {lead ? (
-                <Link href={`/news/${lead.slug}`} className="group block">
-                  <p className="text-[15px] font-semibold">{kicker(lead)}</p>
-                  <h1
+            {/* Left: the Daily Brief (newest pre-market/brief), third blog pinned below */}
+            <div className="order-2 flex flex-col lg:order-none lg:pr-8">
+              {brief ? (
+                <Link href={`/news/${brief.slug}`} className="group block">
+                  <p className="text-[15px] font-semibold">The Daily Brief</p>
+                  <h2
                     className={`${serif.className} mt-3 text-[34px] font-semibold leading-[1.08] tracking-[-0.01em] group-hover:underline sm:text-[42px]`}
                   >
-                    {lead.headline}
-                  </h1>
-                  <p className="mt-4 line-clamp-4 text-[17px] leading-relaxed text-black/65">{lead.dek}</p>
+                    {brief.headline}
+                  </h2>
+                  <p className="mt-4 line-clamp-4 text-[17px] leading-relaxed text-black/65">{brief.dek}</p>
+                  <p className="mt-3 text-[12px] text-black/50">{formatNewsDate(brief.date)}</p>
+                </Link>
+              ) : second ? (
+                <Link href={`/blog/${second.slug}`} className="group block">
+                  <p className="text-[15px] font-semibold">{second.categories?.[0] ?? 'Research'}</p>
+                  <h2
+                    className={`${serif.className} mt-3 text-[34px] font-semibold leading-[1.08] tracking-[-0.01em] group-hover:underline sm:text-[42px]`}
+                  >
+                    {second.title}
+                  </h2>
+                  <p className="mt-4 line-clamp-4 text-[17px] leading-relaxed text-black/65">{second.subtitle}</p>
                   <p className="mt-3 text-[12px] text-black/50">
-                    {formatNewsDate(lead.date)} · {lead.readMinutes} min read
+                    {second.author ? `By ${second.author} · ` : ''}
+                    {formatNewsDate(second.date)}
                   </p>
                 </Link>
               ) : null}
-              {second ? (
+              {third ? (
                 <Link
-                  href={`/news/${second.slug}`}
+                  href={`/blog/${third.slug}`}
                   className="group mt-8 block border-l border-black/30 pl-5 lg:mt-auto lg:pt-10"
                 >
-                  <h2
+                  <h3
                     className={`${serif.className} text-[20px] font-semibold leading-snug group-hover:underline`}
                   >
-                    {second.headline}
-                  </h2>
+                    {third.title}
+                  </h3>
                   <span className="mt-3 inline-block border border-black px-2 py-1 text-[11px] font-semibold uppercase tracking-[0.12em]">
-                    {kicker(second)}
+                    {third.categories?.[0] ?? 'Research'}
                   </span>
                 </Link>
               ) : null}
@@ -156,7 +242,7 @@ export default async function Home() {
             {featured ? (
               <Link
                 href={`/blog/${featured.slug}`}
-                className="group flex flex-col lg:border-l lg:border-black/15 lg:px-8"
+                className="group order-1 flex flex-col lg:order-none lg:border-l lg:border-black/15 lg:px-8"
               >
                 {featured.image ? (
                   <div className="relative aspect-[16/9] overflow-hidden bg-black/5">
@@ -165,12 +251,12 @@ export default async function Home() {
                 ) : null}
                 <div className="flex-1 bg-black/[0.05] px-6 py-6 text-center sm:px-10">
                   <p className="text-[15px] font-semibold">{featured.categories?.[0] ?? 'Research'}</p>
-                  <h2
+                  <h1
                     className={`${serif.className} mt-3 text-[26px] leading-tight group-hover:underline sm:text-[32px]`}
                   >
                     <span className="font-bold">Research.</span>{' '}
                     <span className="font-medium">{featured.title}</span>
-                  </h2>
+                  </h1>
                   <p className="mt-3 text-[13px] text-black/55">
                     {featured.author ? `By ${featured.author} · ` : ''}
                     {formatNewsDate(featured.date)}
@@ -179,9 +265,9 @@ export default async function Home() {
               </Link>
             ) : null}
 
-            {/* Right: Latest, the first with a picture */}
+            {/* Right: the three latest briefs, the first with a picture */}
             {latest.length ? (
-              <div className="lg:border-l lg:border-black/15 lg:pl-8">
+              <div className="order-3 lg:order-none lg:border-l lg:border-black/15 lg:pl-8">
                 <h2 className="text-[15px] font-semibold">
                   <Link href="/news" className="hover:underline">
                     Latest
@@ -213,6 +299,11 @@ export default async function Home() {
           </section>
         ) : null}
 
+        {/* ============ AD: AdSense unit "fg-homepage-dec", below the hero ============ */}
+        <div className="mt-10">
+          <DisplayAd position="home_hero_below" slot="6022461670" />
+        </div>
+
         {more.length ? (
           <section
             aria-label="More briefs"
@@ -243,6 +334,9 @@ export default async function Home() {
         <div className="mt-14">
           <MarketsPanel data={markets} />
         </div>
+
+        {/* ============ SPECIAL REPORTS: Nvidia · US vs China AI · Anthropic · Jacky Liang ============ */}
+        <ReportCarousel slides={reportSlides} />
 
         {/* ============ RESEARCH ============ */}
         {research.length ? (

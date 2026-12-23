@@ -1,0 +1,158 @@
+{
+  "name": "Financial Gurkha",
+  "about": "Financial Markets Reporting From Wall Street, New York. Equity Valuations, Earnings Analysis, Macro Research and Technical Analysis. The current focus is earnings coverage: results against estimates and the prior year, sourced to filings and established newsrooms.",
+  "audience": "New York and US finance readers: finance professionals and high-value individual investors with an active interest in the US stock market.",
+  "tone": "disciplined, trustworthy, energetic, plain-spoken; lead with the number; assume a financially literate reader, define specialist terms briefly; neutral to positive, never ominous or doomsday",
+  "language": "English",
+  "languages": ["English", "Spanish", "Nepali"],
+  "locales": ["en-US", "es-US", "ne-NP"],
+  "mode": "auto",
+  "platforms": ["instagram_reels", "tiktok", "threads", "facebook_reels", "youtube_shorts", "youtube", "linkedin"],
+  "colors": {
+    "primary": "#080808",
+    "accent": "#C8A048",
+    "text": "#F8F8F8"
+  },
+  "cta": "Full breakdown · link in bio",
+  "website": "https://financialgurkha.com",
+  "handle": "@financialgurkha",
+  "hashtags": ["#FinancialGurkha", "#Earnings", "#StockMarket"],
+  "disclaimer": "Not investment advice.",
+  "compliance": "finance",
+  "localized": {
+    "en-US": { "disclaimer": "Not investment advice.", "cta": "Full breakdown · link in bio" },
+    "es-US": { "disclaimer": "No es asesoramiento de inversión.", "cta": "Análisis completo · enlace en la bio" },
+    "ne-NP": { "disclaimer": "यो लगानी सल्लाह होइन।", "cta": "पूरा विश्लेषण · बायोको लिङ्कमा" }
+  },
+  "translation_rules": [
+    "English is the source; translate only from the verified English script",
+    "a fluent reviewer checks every figure, company name and disclaimer before publishing",
+    "company names and tickers stay in their original form",
+    "the website is English only, so Spanish and Nepali posts say the full article is in English"
+  ],
+  "narration": {
+    "enabled": true,
+    "voice": "en-US-AndrewMultilingualNeural",
+    "voices_by_locale": { "en-US": "en-US-AndrewMultilingualNeural", "es-US": "es-US-AlonsoNeural", "ne-NP": "ne-NP-SagarNeural" },
+    "preferred_voice": "Fish Audio \"Anchor News\"",
+    "speed": 1.25,
+    "words_per_second": 3,
+    "rules": ["one sentence per scene", "write numbers as spoken", "use emphasis cues sparingly"]
+  },
+  "shorts": {
+    "max_per_asset": 4,
+    "min_sec": 15,
+    "target_sec": 40,
+    "max_sec": 59
+  },
+  "long": {
+    "enabled": true,
+    "min_source_sec": 90,
+    "max_sec": 600
+  },
+  "captions": {
+    "burn": true,
+    "style": "word by word, up to three words, white Inter Black, spoken word in gold",
+    "devanagari_font": "Noto Sans Devanagari Black for Nepali (Inter has no Devanagari)"
+  },
+  "client": "financialgurkha",
+
+  "positioning": {
+    "tagline": "Financial Gurkha is for the winners.",
+    "founded": "2022",
+    "location": "New York, NY",
+    "promise": "Every figure traces to a source, and every number we derive shows its arithmetic.",
+    "pillars": ["Earnings analysis", "Equity valuation", "Macro research", "Technical analysis"],
+    "not_this": ["buy or sell calls", "price targets of our own", "doom framing", "unsourced claims", "\"Financial Gurkhas\" (the name is singular)"]
+  },
+
+  "aeo": {
+    "goal": "Be the page an answer engine quotes when someone asks what a company reported, how it compared, and why it moved.",
+    "entity_statement": "Financial Gurkha is a New York-based independent financial markets publication, founded in 2022 by Kanchan Sharma, covering earnings analysis, equity valuations, macro research and technical analysis.",
+    "target_questions": [
+      "What did {company} report for {quarter}?",
+      "Did {company} beat earnings estimates in {quarter}?",
+      "How did {company} revenue compare with a year earlier?",
+      "Why did {company} stock move after earnings?",
+      "What is {company} intrinsic value under a DCF, and which assumptions drive it?",
+      "What did the Federal Reserve decide on {date}?"
+    ],
+    "answer_rules": [
+      "Answer the question in the first two sentences, with the company, period, figure and comparison",
+      "Report results against estimates and the prior year",
+      "Make each key sentence readable on its own: name the subject and the date, not 'it' or 'last week'",
+      "Research articles carry a 60-second summary, a table of contents, an FAQ, a conclusion, and methodology and sources",
+      "FAQ questions are written the way a reader would type them",
+      "Headline under 110 characters for briefs and under 70 for research articles"
+    ]
+  },
+
+  "geo": {
+    "goal": "Be retrievable, attributable and safe to cite in generative search (ChatGPT, Perplexity, Claude, Gemini, Google AI features).",
+    "citation_signals": [
+      "At least one Tier 1 or Tier 2 source on every brief, linked by name",
+      "Original work: shown calculations, valuation scenarios and charts",
+      "A named author with a profile page on every piece",
+      "Visible publish date, and an updated date only for material changes",
+      "Author position disclosure, confirmed by the author",
+      "One-line disclosure wherever AI drafted or generated text, images, video or voice"
+    ],
+    "authors": [
+      { "name": "Kanchan Sharma", "role": "Founder & Analyst", "profile": "https://financialgurkha.com/about/kanchan", "topics": ["equity valuation", "discounted cash flow", "macroeconomics"] },
+      { "name": "Niraj Neupane", "role": "Quantitative Researcher, Contributing Author", "profile": "https://financialgurkha.com/about/niraj", "topics": ["value at risk", "financial econometrics", "market risk"] }
+    ],
+    "technical_in_place": ["AI crawlers allowed in robots.txt", "Organization, Person and WebSite structured data", "sitemaps including a news sitemap", "RSS feeds", "IndexNow and WebSub on publish"],
+    "gaps_to_close": [
+      "Add LinkedIn and other current profiles to structured data (only the publication Instagram is linked so far; none yet for Kanchan Sharma)",
+      "Keep the name, one-line bio and entity statement identical on every external profile",
+      "Earn mentions and links from independent sites",
+      "Optional: publish llms.txt (not present today; its effect on citations is unproven)"
+    ],
+    "geography": {
+      "primary_market": "United States",
+      "priority_city": "New York",
+      "subject_focus": "US stock market",
+      "social_languages": ["en-US", "es-US", "ne-NP"],
+      "website_language": "en-US"
+    }
+  },
+
+  "social": {
+    "series_rule": "one frame design per series: Gurkha Splash, black, off-white and logo gold, never navy",
+    "hook": "hardest number on screen in the first 2 seconds, framed as 'X, yet Y'",
+    "structure": ["hook", "setup", "two or three verified facts", "what it means", "call to action"],
+    "visuals": "one fact per shot; numbers are rendered plates; generated footage never contains text or numbers",
+    "founder_video_per_week": 1,
+    "by_platform": {
+      "instagram_reels": { "role": "primary discovery", "cta": "Full breakdown · link in bio", "label": "Meta AI label when video or voice is AI-generated" },
+      "tiktok": { "role": "discovery", "cta": "Full breakdown · link in bio", "label": "AI-generated content label" },
+      "threads": { "role": "timely takes and conversation", "format": "number first, one line of context, tracked link" },
+      "facebook_reels": { "role": "repost of the Instagram reel", "label": "Meta AI label when video or voice is AI-generated" },
+      "youtube_shorts": { "role": "search-friendly clips", "format": "title phrased as the viewer's question, with company and quarter", "cta": "Full breakdown on financialgurkha.com" },
+      "youtube": { "role": "long-form explainers and valuations", "format": "chapters, sources in the description, link to the article" },
+      "linkedin": { "role": "primary reach into the New York and US finance audience", "format": "finding, shown arithmetic, source, link" }
+    }
+  },
+
+  "discovery": {
+    "home_base": "Every post points back to an article or brief on financialgurkha.com",
+    "link_hub": "https://financialgurkha.com/links",
+    "tracking": {
+      "utm_source": ["instagram", "threads", "tiktok", "facebook", "youtube", "linkedin"],
+      "utm_medium": "social",
+      "utm_campaign": "{article-slug}",
+      "utm_content": "{post-type}-{YYYYMMDD}"
+    },
+    "publish_flow": ["merge to main", "sitemaps and RSS rebuild", "IndexNow and WebSub announce", "social posts cut from the verified fact table"],
+    "feeds": ["https://financialgurkha.com/rss.xml", "https://financialgurkha.com/blog/rss.xml", "https://financialgurkha.com/feed.xml"],
+    "measure": {
+      "weekly": ["engaged reading time and scroll depth", "link-hub clicks by post", "search queries and clicks in Google Search Console and Bing Webmaster Tools", "referrals from AI answer engines"],
+      "monthly": ["views, watch time, shares and saves by format", "spot-check target questions in answer engines and record whether Financial Gurkha is cited"]
+    }
+  },
+
+  "governance": {
+    "final_approval": "Kanchan Sharma, before anything publishes under the brand",
+    "pre_publish_checks": ["every number traces to a verified source", "no buy or sell language", "tone is not ominous", "disclaimer and AI label applied", "tracked link used"]
+  }
+}

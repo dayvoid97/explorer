@@ -4,7 +4,15 @@ date: '10/15/2026'
 title: 'An Intrinsic Valuation of Rent the Runway (NASDAQ:RENT)'
 subtitle: "Revenue is growing, the debt got cut in half, losses are shrinking — and the stock sits near all-time lows at $1.72. Let's run the numbers honestly: what the filings say, what the debt deal cost shareholders, and what the arithmetic implies."
 categories:
-  ['Rent the Runway', 'Nasdaq Listings', 'investment', 'finance', 'stocks', 'Signals', 'DCF Valuation']
+  [
+    'Rent the Runway',
+    'Nasdaq Listings',
+    'investment',
+    'finance',
+    'stocks',
+    'Signals',
+    'DCF Valuation',
+  ]
 image: 'https://financialgurkha.com/blog/rent-runway-hero.jpg'
 author: 'Kanchan'
 ---
@@ -23,14 +31,14 @@ The operating turnaround is real. Q2 FY2026 (quarter ended July 31, 2026, report
 
 ![Q2 FY2026 vs Q2 FY2025: revenue record, losses halved](https://financialgurkha.com/blog/rent-q2-yoy.jpg)
 
-| Metric | Q2 FY2025 | Q2 FY2026 | Change |
-|---|---|---|---|
-| Revenue | $80.9M | **$97.7M** | +20.8% (all-time quarterly high) |
-| Gross margin | 30.0% | **36.1%** | +609 bps |
-| Net loss | $(26.4)M | **$(12.9)M** | loss halved |
-| Adjusted EBITDA | $3.6M (4.4%) | **$12.6M (12.9%)** | +3.5x |
-| Ending active subscribers | 146,373 | 140,826 | −3.8% |
-| Cash | $43.6M | $29.0M | — |
+| Metric                    | Q2 FY2025    | Q2 FY2026          | Change                           |
+| ------------------------- | ------------ | ------------------ | -------------------------------- |
+| Revenue                   | $80.9M       | **$97.7M**         | +20.8% (all-time quarterly high) |
+| Gross margin              | 30.0%        | **36.1%**          | +609 bps                         |
+| Net loss                  | $(26.4)M     | **$(12.9)M**       | loss halved                      |
+| Adjusted EBITDA           | $3.6M (4.4%) | **$12.6M (12.9%)** | +3.5x                            |
+| Ending active subscribers | 146,373      | 140,826            | −3.8%                            |
+| Cash                      | $43.6M       | $29.0M             | —                                |
 
 Two things to note. First, subscriber count actually slipped 3.8% — the growth is coming from monetization, not headcount: add-on bookings were up 81% year-over-year, and a third of subscribers now use add-ons. Second, Q1 was even hotter (+29.2% to $89.9M). Full-year FY2025 revenue was $329.8M (+7.7%), and management reaffirmed FY2026 guidance of double-digit revenue growth with 4–7% adjusted EBITDA margins.
 

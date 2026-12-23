@@ -2,15 +2,7 @@
 date: '11/09/2026'
 title: 'The Nvidia Investigation: What Jensen Huang, the Board, Trump and Beijing Have Actually Said'
 subtitle: 'Nvidia board opened an independent investigation on November 8 after reports that its CEO was the target of a foreign intelligence effort. This post separates the on-record statements from the allegations, party by party.'
-categories:
-  [
-    'Nvidia',
-    'NVDA',
-    'Corporate Governance',
-    'China',
-    'Export Controls',
-    'Signals',
-  ]
+categories: ['Nvidia', 'NVDA', 'Corporate Governance', 'China', 'Export Controls', 'Signals']
 image: '/nvidia-investigation-what-each-party-said/hero.jpg'
 author: 'Kanchan'
 ---
@@ -86,16 +78,16 @@ Three dated events will move this story, in order: **November 11**, Huang's dead
 
 ## External Sources
 
-CNN Business. "Nvidia Stock Falls after Investigation into CEO, Bucking Market Rally." *CNN*, 9 Nov. 2026, www.cnn.com/2026/11/09/investing/nvidia-stock-huang-investigation
+CNN Business. "Nvidia Stock Falls after Investigation into CEO, Bucking Market Rally." _CNN_, 9 Nov. 2026, www.cnn.com/2026/11/09/investing/nvidia-stock-huang-investigation
 
-Huang, Jensen. "A Message to Our Company." *NVIDIA Newsroom*, 8 Nov. 2026, nvidianews.nvidia.com/news/a-message-to-our-company
+Huang, Jensen. "A Message to Our Company." _NVIDIA Newsroom_, 8 Nov. 2026, nvidianews.nvidia.com/news/a-message-to-our-company
 
-NVIDIA Board of Directors. "Statement from NVIDIA Board of Directors." *NVIDIA Newsroom*, 8 Nov. 2026, nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors
+NVIDIA Board of Directors. "Statement from NVIDIA Board of Directors." _NVIDIA Newsroom_, 8 Nov. 2026, nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors
 
-"Reactions to Nvidia's Probe into CEO Jensen Huang." *Reuters*, 9 Nov. 2026, www.reuters.com/technology/reactions-nvidias-probe-into-ceo-jensen-huang-2026-11-09/
+"Reactions to Nvidia's Probe into CEO Jensen Huang." _Reuters_, 9 Nov. 2026, www.reuters.com/technology/reactions-nvidias-probe-into-ceo-jensen-huang-2026-11-09/
 
-"Trump Calls Nvidia's Huang 'Honorable,' Says He Has Not Discussed Allegations with Him." *Reuters*, 8 Nov. 2026, www.reuters.com/world/china/trump-calls-nvidias-huang-honorable-says-he-has-not-discussed-allegations-with-2026-11-08/
+"Trump Calls Nvidia's Huang 'Honorable,' Says He Has Not Discussed Allegations with Him." _Reuters_, 8 Nov. 2026, www.reuters.com/world/china/trump-calls-nvidias-huang-honorable-says-he-has-not-discussed-allegations-with-2026-11-08/
 
-"What We Know about Nvidia's Probe into CEO Jensen Huang." *Reuters*, 9 Nov. 2026, www.reuters.com/world/asia-pacific/what-we-know-about-nvidias-probe-into-ceo-jensen-huang-2026-11-09/
+"What We Know about Nvidia's Probe into CEO Jensen Huang." _Reuters_, 9 Nov. 2026, www.reuters.com/world/asia-pacific/what-we-know-about-nvidias-probe-into-ceo-jensen-huang-2026-11-09/
 
-Additional reporting referenced in the text: *The New York Times* (Oct. 2026), the *Financial Times* (Nov. 2026), and *Bloomberg News* (Oct. 2026).
+Additional reporting referenced in the text: _The New York Times_ (Oct. 2026), the _Financial Times_ (Nov. 2026), and _Bloomberg News_ (Oct. 2026).

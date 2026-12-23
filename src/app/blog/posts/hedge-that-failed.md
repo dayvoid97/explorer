@@ -1,7 +1,7 @@
 ---
 date: '11/21/2026'
-title: "The Hedge That Failed: Why Gold, Bitcoin and Stocks Fell Together"
-subtitle: "In the week the S&P 500 entered a correction, gold fell 8.9%, Bitcoin 7.9% and stocks 8.6%. The assets investors buy to protect a portfolio moved with it, not against it. This is what correlation-to-one looks like from the inside, and why the diversification most portfolios rely on is weakest exactly when it is needed."
+title: 'The Hedge That Failed: Why Gold, Bitcoin and Stocks Fell Together'
+subtitle: 'In the week the S&P 500 entered a correction, gold fell 8.9%, Bitcoin 7.9% and stocks 8.6%. The assets investors buy to protect a portfolio moved with it, not against it. This is what correlation-to-one looks like from the inside, and why the diversification most portfolios rely on is weakest exactly when it is needed.'
 categories:
   [
     'Gold',
@@ -61,16 +61,29 @@ _Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute · 
 ### What's in this report
 
 - [The week by the numbers](#the-week-by-the-numbers)
+  - [What's in this report](#whats-in-this-report)
 - [1. Seven assets, one direction](#1-seven-assets-one-direction)
 - [2. Why gold failed](#2-why-gold-failed)
+  - [Force 1: forced liquidation](#force-1-forced-liquidation)
+  - [Force 2: rates](#force-2-rates)
+  - [Force 3: the hedge was already a crowded trade](#force-3-the-hedge-was-already-a-crowded-trade)
 - [3. Why Bitcoin failed](#3-why-bitcoin-failed)
 - [4. Why Treasuries worked, this time](#4-why-treasuries-worked-this-time)
 - [5. The diversification math](#5-the-diversification-math)
+  - [5.1 What different portfolios lost this week](#51-what-different-portfolios-lost-this-week)
+  - [5.2 Ten assets, one bet](#52-ten-assets-one-bet)
+  - [5.3 Same assets, same volatility, 54% more risk](#53-same-assets-same-volatility-54-more-risk)
 - [6. What the research shows](#6-what-the-research-shows)
+  - [6.1 Synchronized crashes are worse than they look: STER](#61-synchronized-crashes-are-worse-than-they-look-ster)
+  - [6.2 Every asset's tail is understated in stress, including the "hedges"](#62-every-assets-tail-is-understated-in-stress-including-the-hedges)
+  - [6.3 The fix: calibrate by regime](#63-the-fix-calibrate-by-regime)
 - [7. What investors and risk managers should take from this](#7-what-investors-and-risk-managers-should-take-from-this)
 - [8. The case against my reading](#8-the-case-against-my-reading)
 - [9. What to watch](#9-what-to-watch)
 - [The bottom line](#the-bottom-line)
+  - [Your take](#your-take)
+  - [About the author](#about-the-author)
+  - [Sources](#sources)
 
 ---
 

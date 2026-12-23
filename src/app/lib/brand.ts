@@ -23,6 +23,13 @@ export const BRAND = {
   tagline: 'Financial Gurkha is for the winners.',
 
   founded: '2022',
+
+  /**
+   * Profiles the publication itself runs, emitted as `sameAs` on the
+   * Organization so search and answer engines tie them to this site. Only list
+   * accounts we control. People's own profiles go in authors.ts.
+   */
+  profiles: ['https://www.instagram.com/financialgurkha/'],
 } as const
 
 /** Homepage and default title: "Financial Gurkha — Financial Markets Reporting From Wall Street, New York". */

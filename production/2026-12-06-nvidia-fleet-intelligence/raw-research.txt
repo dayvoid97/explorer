@@ -1,0 +1,208 @@
+### This is entirely raw research, and it's not even in markdown. 
+
+- Official Youtube Link for Jensen Huang hearing LIVE: Nvidia CEO testifies before Senate (FULL)
+https://www.youtube.com/watch?v=d-jQsrSTNhY
+
+
+
+- Nvidia Technical Blog
+Introducing NVIDIA Fleet Intelligence for Real-Time GPU Fleet Visibility and Optimization.
+'The compute capability of large GPU fleets presents unprecedented opportunities to innovate and provide value to customers in record time. Yet these advancements come with a variety of challenges. At scale, teams are juggling heterogeneous hardware, fast‑moving software stacks, tight power envelopes, and spiky, multitenant workloads. A single hotspot, misconfigured driver, or subtle hardware fault can ripple, causing throttled jobs, missed SLAs and wasted spend. 
+
+As well, the complexity and number of components involved in large-scale clusters can be daunting, so it’s essential to maintain visibility into the day-to-day operations and understand the operational state at any given time. Monitoring GPU utilization and identifying bottlenecks during job execution becomes more difficult. Identifying areas of low utilization and migrating workloads to them is one of the best ways to ensure the highest return on investment.  
+
+For these reasons, GPU‑aware monitoring is essential at scale. Teams need visibility beyond whether or not the node is up. They need to know whether, at any given moment, every accelerator is performing as expected, safely, and consistently. 
+
+This post introduces NVIDIA Fleet Intelligence, an agent-based managed service for continuous monitoring of NVIDIA data center GPUs. It is now generally available. 
+
+What are the key focus areas of GPU monitoring?
+Important areas of GPU monitoring include power, temperature, performance, health, and uniform configuration.
+
+Power: Track power utilization and throttling to stay within data center budgets while maximizing performance per watt.
+Temperature: Detect hotspots and airflow issues early to avoid thermal throttling and premature component aging.
+Performance: Watch utilization, memory bandwidth, interconnect health, and throttling reasons to spot regressions and imbalance across the fleet.
+Health: Surface ECC and XID errors, retired pages, HBM/NVLink/PCIe anomalies, and other RAS signals to catch failing parts before they fail.
+Uniform configuration and integrity: As part of GPU inventory validation, check for consistent drivers, firmware, and BIOS settings to ensure reproducible results and safe operation, as well as verify firmware integrity.
+What is NVIDIA Fleet Intelligence?
+NVIDIA Fleet Intelligence is a low-level, deployment-agnostic managed service that can be used regardless of software stack or scheduler choice. Initially, the service supports data center GPU and CPU customers that are managing their own infrastructure, and engineers requiring more insight into GPU and CPU behavior. 
+
+The service leverages technology and IP from across the NVIDIA portfolio of products and learnings from running the NVIDIA fleet of hundreds of thousands of GPUs across NVIDIA DGX Cloud. 
+
+Fleet Intelligence uses a low-footprint, host-based agent to stream GPU telemetry back to the fully managed Fleet Intelligence cloud service. NVIDIA is releasing the Fleet Intelligence agent as an open source project for auditability. The agent leverages other NVIDIA open source solutions such as GPUd, NVIDIA Data Center GPU Manager (DCGM), and the NVIDIA Attestation SDK. To learn more, visit NVIDIA/fleet-intelligence-agent on GitHub. Fleet Intelligence has been developed with feedback from early access (EA) customers, including NVIDIA Cloud Partners (NCPs), Lambda and IREN. 
+
+This GA release focuses on three main areas: 
+
+Inventory and visualization
+Reporting, alerts, and health checks
+Integrity and attestation 
+Inventory and visualization
+Fleet Intelligence offers a rich capability to visualize global fleet inventory across data centers and clouds. An agent, with a minimal footprint, is installed through Linux packages managers or helm install on the GPU worker nodes.
+
+Screenshot of the Fleet Intelligence dashboard that summarizes fleet wide aggregations of data such as GPU and memory utilization as well as total GPUs in an up state. 
+
+Figure 1. The NVIDIA Fleet Intelligence dashboard summarizes fleet-wide aggregations of data such as GPU and memory utilization as well as total GPUs in an up state
+Once enrolled, the agent captures node-level information which is displayed in the Health portal resident on NVIDIA NGC. As a user, you can view your GPU fleet utilization globally or by compute zones, including groups of nodes enrolled in the same physical or cloud location. 
+
+At any level of the infrastructure, anomalies are immediately surfaced—for example, from errors or thresholds that were crossed by power consumption or temperature. This enables direct access to review detailed information about what triggered the alert. 
+
+Reporting, alerts, and health checks
+The Fleet Intelligence agent leverages technology from GPUd and DCGM. Metrics provided by both tools are analyzed and communicated back to the Health Service for review. The agent allows Fleet Intelligence to monitor the health of the fleet in near real time, as well as execute periodic health checks. The agent collects telemetry on host, GPUs, NVLink, and networking to provide a holistic picture of overall system health. 
+
+As signals are collected, the service analyzes errors in the context of current state and history to provide recommendations on remediation actions. The agent is read-only, will not make modifications to host configuration, and only collects machine telemetry and state data. To verify the data collected, you can write sample output locally or review the source code from the public repo.  
+
+You can also opt in to receive alert messages in event of an error or failure through email, Slack, and other channels, and configure custom alerts for low utilization thresholds or other areas of interest. Users can configure reports to view inventory and historical graphs of power consumption, temperature trends, errors, and downtime. 
+
+Screenshot of the machine view that allows users to view a sorted list of machines or hosts with the detail panel expanded to display metadata specific to an individual machine. 
+
+Figure 2. The Machine View displays a sorted list of machines or hosts as well as metadata specific to individual machines
+The Fleet Intelligence agent employs passive health checks as well as periodic checks. These health checks have been available through DCGM and GPUd. New health checks created from learnings derived from operating the fleets are added as they become available. Fleet Intelligence will continuously gather anonymous signals and other metadata around faults and errors across the install base. This approach enables greater fidelity of data to apply to predictive failure categorization models that will be available in future releases.
+
+Screenshot of the alert panel that displays alerts associated with an individual machine.
+
+Figure 3. The Machine View displays alerts associated with an individual machine
+Integrity and attestation 
+Leveraging technology from NVIDIA Confidential Computing solutions, Fleet Intelligence cryptographically verifies GPU integrity, ensuring the authenticity and trustworthiness of your system. The Fleet Intelligence agent uses the Attestation SDK to obtain measurements from the GPU (or “evidence”) at run time. These measurements are then digitally signed using on-device certificates based on NVIDIA root of trust. 
+
+The evidence is then sent to NVIDIA Remote Attestation Service (NRAS) over a secure channel for verification. The NRAS service leverages NVIDIA Reference Integrity Manifests (RIMs), which are structures generated as part of vBIOS builds. The NRAS service validates that the evidence matches the expected values and returns a pass/fail to the Fleet Intelligence service.  
+
+You can then view your inventory dashboards and see the resulting integrity checks that are run daily or on demand. These integrity checks ensure every GPU in the fleet has known-good configuration that is untampered with and up to date. You can also create Fleet Intelligence reports that detail GPU Fleet information with the current integrity status. These can be downloaded and used with other reporting tools.
+
+According to Chuan Li, Chief Scientific Officer at Lambda, “NVIDIA Fleet Intelligence gave Lambda’s research team end-to-end visibility across our NVIDIA Blackwell/Hopper GPU fleet with minimal setup. Its alerts catch both active failures and early warning signs. Its reports turn fleet-wide health into actionable insights.” 
+
+Get started with NVIDIA Fleet Intelligence 
+NVIDIA Fleet Intelligence service provides comprehensive insights into power, temperature, performance, health, and configuration of NVIDIA GPU and CPU fleets, ensuring that every chip operates with optimal efficiency and reliability. The integration of low-footprint agents for real-time telemetry, combined with robust visualization and alert mechanisms, empowers enterprises to maximize ROI and maintain optimal operational standards. 
+
+The open source Fleet Intelligence agent and the incorporation of cutting-edge integrity and attestation technologies underscore the NVIDIA commitment to transparency and security. As businesses continue to scale GPU and CPU deployments, Fleet Intelligence provides essential tools for navigating the complexities of modern data centers, ensuring sustainable and predictable performance across diverse environments. 
+
+Request access to NVIDIA Fleet Intelligence and experience firsthand how it can improve the availability and integrity of your GPU fleet. It is now generally available and offered at no cost to NVIDIA data center GPU owners, operators, and cloud tenants. Fleet Intelligence supports NVIDIA data center-class GPU architectures Vera Rubin, Blackwell, and Hopper. Attestation is only supported on Vera Rubin and Blackwell.'
+
+
+- From Stocktwits via Yahoo Finance
+'
+Nvidia's Fleet Intelligence Tracks 100,000 GPUs Huang said Nvidia developed a technology called Fleet Intelligence to verify the identity and location of GPUs shipped through its distribution network. The software is installed in data centers further down the supply chain, allowing Nvidia to check whether chips reaching its customers' customers are the same ones originally shipped and whether they remain at their intended locations.
+"We developed software technologies that are installed in the data centers that would verify the identity and the location of the GPUs," Huang told lawmakers.
+He said Nvidia began developing the technology after reports of chip diversion came to its attention. The company deployed it in 2025 and was already monitoring and verifying 100,000 GPUs, Huang said. The technology is designed to address a key challenge for chipmakers: Nvidia sells to systems makers, which then supply cloud service providers and other customers, making it difficult to monitor end users several distribution layers downstream.
+'
+
+- @GavinSBaker from X
+'As far as yesterday's Senate Banking hearing goes, a policy disagreement is not a crime. The GPU export policy Jensen advocates for is pro-American national security as described below. It is a policy that was supported by both the Biden and Trump administrations. He has not been charged with anything and the DOJ has said he is not a target for them. And the idea that Nvidia could stop all computer smuggling is ridiculous on its face. A high-end GPU is worth about twice its weight in wholesale cocaine. America has spent more than a trillion dollars on the war on drugs, we have jailed hundreds of thousands of people for drug offenses, and cocaine still comes into the country in significant volumes. If the US government cannot entirely stop drug smuggling, notable recent success with Fentanyl aside, it is ridiculous to expect one private company to be able stop the smuggling of much more valuable GPUs. 
+
+I have known Jensen for nearly 30 years. He is one of the most patriotic CEOs I have met and is absolutely committed to ensuring that America stays ahead of China in every way. He did not have an easy job yesterday. He told the Senate that he now believes computers with Nvidia chips in them are being smuggled into China. Changing your mind when new facts come to light is a virtue not a sin. I do think the actual substance of his comments was positive: a new Chief Compliance Officer, a new VP of Global Intelligence, a Chief Security Officer who now reports directly to Jensen, and a new board committee overseeing national security and export controls. And Nvidia had already created their “Fleet Intelligence” product in 2025 and released it in May, 2026 to help minimize diversion and smuggling, but again it is impossible to stop it entirely.
+
+We need Jensen on team America if we want to maximize the odds of America winning AI and staying ahead of China. I have been doing this for 27 years and I've met one Elon and one Jensen. That's it. Some CEOs really are irreplaceable in the same way that Michael Jordan was irreplaceable for the Chicago Bulls.
+
+Yesterday's hearing was bad for American national security. There is clear bipartisan momentum to cut China's access to less powerful American GPUs and to the clouds that run them. That will 1) maximize the odds of Huawei developing a credible Nvidia alternative in 2027 that could then be shared with Iran, Russia and North Korea and 2. simultaneously eliminate one of our most important leverage points vs. China.
+'
+
+
+
+- The Fleet Intelligence Github Repo  Readme
+
+NVIDIA Fleet Intelligence Agent
+OSS Health: 71.5/100 Proficient
+
+NVIDIA Fleet Intelligence Agent gives GPU infrastructure operators a single, lightweight agent for collecting hardware health, system telemetry, and attestation data. It helps teams detect node-level problems and export consistent diagnostics from bare-metal or Kubernetes environments without assembling separate collectors for each signal source.
+
+Built on top of leptonai/gpud.
+
+Overview
+What It Monitors:
+
+GPU Metrics: Power, temperature, clocks, utilization, memory, Xid events
+System Metrics: CPU, memory, disk, network usage
+Infrastructure: NVIDIA drivers, CUDA runtime, InfiniBand, containers
+Export Formats:
+
+HTTP API Server: Serves data via REST endpoints (JSON) and Prometheus metrics (/metrics)
+File Export (Offline Mode): Writes data to local files in CSV or JSON format
+Remote Export: Sends telemetry data to OpenTelemetry-compatible endpoints via OTLP over HTTP
+Key Features:
+
+Lightweight: <500 MB RAM, <1% CPU usage
+Non-intrusive: Read-only operations, no system modifications
+Production-ready: 24/7 datacenter operation
+How It Works
+The agent discovers GPU and system components, collects their telemetry and health signals, and evaluates the resulting component state. It can optionally expose that state through an HTTP API and Prometheus endpoint, send it to a remote OpenTelemetry endpoint, or write it to local files. Bare-metal and Kubernetes deployments use the same collection and evaluation pipeline, with deployment-specific access to NVIDIA DCGM and host resources.
+
+See Architecture for component boundaries, deployment models, data flow, and failure behavior.
+
+Persistent Local State
+The agent stores its node identity, enrollment metadata, and retained metrics and events in /var/lib/fleetint/fleetint.state by default. The /var/lib/fleetint directory must use persistent local storage that survives agent and host restarts, reboots, upgrades, and reinstalls.
+
+Deleting or replacing this directory removes the persisted node identity and enrollment credentials. The agent may then generate a new node identity and create a separate record for the same physical node in Fleet Intelligence. When using custom images, installers, or container deployments, preserve or mount this directory from persistent host storage and restrict access because it contains enrollment credentials.
+
+Attribute GPU health to Slurm jobs
+Fleet Intelligence Agent can send GPU-to-job identity alongside its normal GPU telemetry using a stable metric and label contract.
+
+The feature uses scheduler-maintained mapping files inspired by the dcgm-exporter HPC job-mapping convention. FleetInt converts each active GPU or MIG-instance/job relationship into a normalized metric:
+
+fleetint_gpu_workload_info{uuid="GPU-abc",gpu="0",workload_source="hpc",workload_id="123456"} 1
+MIG mappings preserve the scheduler-provided GPU instance as the optional gpu_instance_id label.
+
+Workload attribution is opt-in. The cluster administrator configures Slurm Prolog/Epilog hooks to maintain the files, then configures FleetInt with the mapping directory and filename identifier. Existing GPU metrics are unchanged; the identity metric is exported through the agent's normal telemetry path.
+
+See Send Slurm workload identity to Fleet Intelligence for setup and verification instructions.
+
+Supported Platforms
+OS Family	Supported Versions	Architecture	GPU
+Ubuntu	22.04, 24.04	x86_64, ARM64	Ampere, Ada Lovelace, Hopper, Blackwell, Rubin
+RHEL	8, 9, 10	x86_64, ARM64	Ampere, Ada Lovelace, Hopper, Blackwell, Rubin
+Rocky Linux	8, 9, 10	x86_64, ARM64	Ampere, Ada Lovelace, Hopper, Blackwell, Rubin
+AlmaLinux	8, 9, 10	x86_64, ARM64	Ampere, Ada Lovelace, Hopper, Blackwell, Rubin
+Amazon Linux	2023	x86_64, ARM64	Ampere, Ada Lovelace, Hopper, Blackwell, Rubin
+Quickstart
+Install the agent using the guide for your environment:
+
+Ubuntu package
+RHEL, Rocky Linux, AlmaLinux, or Amazon Linux package
+Kubernetes with Helm
+After installing a host package, validate the machine and run a one-time health scan:
+
+sudo fleetint precheck
+sudo fleetint scan
+To export telemetry to the Fleet Intelligence backend, generate an enrollment token from the Fleet Intelligence UI and enroll the host:
+
+sudo fleetint enroll \
+  --endpoint=https://data.fleet-intelligence.nvidia.com \
+  --token-file=/path/to/enrollment-token
+sudo fleetint status
+Use --token-file instead of --token to avoid exposing the token in the process list. Enrollment is optional for local scans and offline collection. Kubernetes users configure enrollment during Helm installation.
+
+See Getting Started for prerequisites, deployment verification, and the next configuration steps.
+
+Documentation
+Full documentation is available at docs.nvidia.com/fleet-intel/agent, including installation guides, configuration reference, architecture overview, and usage examples.
+
+For the broader Fleet Intelligence platform documentation, see docs.nvidia.com/fleet-intel.
+
+Getting Started
+Usage
+Configuration
+Architecture
+Development
+Contributing
+See CONTRIBUTING.md for development setup and guidelines.
+
+Participation in this project is governed by the Code of Conduct.
+
+For questions, ideas, and community support, use GitHub Discussions.
+
+Related: leptonai/gpud (upstream dependency)
+
+License
+Apache License 2.0 - see LICENSE for details.
+'
+
+
+
+
+- BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology
+WASHINGTON, D.C. – Today, the U.S. Commerce Department’s Bureau of Industry and Security (BIS) released an interim final rule (IFR)—written by and at the direction of the Department of Treasury and the National Security Council—to address remote access to advanced super intelligence (SI) chips and servers. The rule is designed to ensure that existing restrictions on access to sensitive American technology cannot be circumvented through remote computing arrangements involving data centers in third countries.
+
+The United States is the global leader in advanced computing and super intelligence technology and is committed to promoting the global adoption of American technology for legitimate commercial purposes while ensuring that sensitive technologies are not exploited in ways that threaten U.S. national security.
+
+Rapid advancement in cloud computing and SI infrastructure have made it increasingly possible to access advanced American computing capabilities remotely, including through data centers located outside countries subject to U.S. export restrictions.  This IFR addresses this evolving technological landscape by further aligning protections governing remote access to advanced computing capabilities with existing controls on the physical shipment of sensitive American technology. 
+
+The IFR is on display https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors.
+
+For more information, visit www.bis.gov. 

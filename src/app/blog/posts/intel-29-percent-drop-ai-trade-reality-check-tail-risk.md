@@ -54,13 +54,22 @@ _Quantitative Researcher, Korvane · Financial Economist, Calderyn Institute · 
 - [1. The week: one day did most of the damage](#1-the-week-one-day-did-most-of-the-damage)
 - [2. The Fed holds, but two officials wanted to hike](#2-the-fed-holds-but-two-officials-wanted-to-hike)
 - [3. The AI reality check: spending is easy, cash flow is the test](#3-the-ai-reality-check-spending-is-easy-cash-flow-is-the-test)
+  - [How much is being spent](#how-much-is-being-spent)
+  - [Who is converting spending into cash](#who-is-converting-spending-into-cash)
+  - [Capital intensity and the rise of debt](#capital-intensity-and-the-rise-of-debt)
+  - [The company details](#the-company-details)
 - [4. Intel: beat the quarter, lost 29% on the outlook](#4-intel-beat-the-quarter-lost-29-on-the-outlook)
 - [5. Friday's flight from risk](#5-fridays-flight-from-risk)
 - [6. The research: how "impossible" was Friday?](#6-the-research-how-impossible-was-friday)
+  - [Same 99% VaR, very different tails](#same-99-var-very-different-tails)
 - [7. Five papers, one week](#7-five-papers-one-week)
+  - [Why this matters beyond one stock](#why-this-matters-beyond-one-stock)
 - [8. What risk managers can do now](#8-what-risk-managers-can-do-now)
 - [9. What to watch next week](#9-what-to-watch-next-week)
 - [The bottom line](#the-bottom-line)
+  - [Your take](#your-take)
+  - [About the author](#about-the-author)
+  - [Sources](#sources)
 
 ---
 
@@ -332,20 +341,15 @@ Is this week's selloff a **healthy reset** in the AI trade, or the start of a de
 
 > **Read the research** (all on SSRN)
 >
-> **When Backtests Lie: A Governance-Grade Validation Framework for Machine-Learning Value-at-Risk Models under Regime Shifts**
-> [papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318)
+> **When Backtests Lie: A Governance-Grade Validation Framework for Machine-Learning Value-at-Risk Models under Regime Shifts** > [papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7652318)
 >
-> **Systemic Tail Episode Risk: Persistence and Cumulative Severity of Synchronized Extreme-Loss Episodes Across Markets**
-> [papers.ssrn.com/sol3/papers.cfm?abstract_id=7534899](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7534899)
+> **Systemic Tail Episode Risk: Persistence and Cumulative Severity of Synchronized Extreme-Loss Episodes Across Markets** > [papers.ssrn.com/sol3/papers.cfm?abstract_id=7534899](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7534899)
 >
-> **Conditional Tail Episode Risk: A Path-Dependent Framework for Extreme-Loss Episodes Beyond Value-at-Risk and Expected Shortfall**
-> [papers.ssrn.com/sol3/papers.cfm?abstract_id=7502499](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7502499)
+> **Conditional Tail Episode Risk: A Path-Dependent Framework for Extreme-Loss Episodes Beyond Value-at-Risk and Expected Shortfall** > [papers.ssrn.com/sol3/papers.cfm?abstract_id=7502499](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7502499)
 >
-> **ML-LiqVaR: A Liquidity- and Regime-Aware, Extreme-Value-Calibrated Gradient-Boosting Value-at-Risk Model for US Equity Markets**
-> [papers.ssrn.com/sol3/papers.cfm?abstract_id=7222958](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7222958)
+> **ML-LiqVaR: A Liquidity- and Regime-Aware, Extreme-Value-Calibrated Gradient-Boosting Value-at-Risk Model for US Equity Markets** > [papers.ssrn.com/sol3/papers.cfm?abstract_id=7222958](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7222958)
 >
-> **Backtesting Value-at-Risk Models Under SR 11-7: A Comparative Analysis of Kupiec, Christoffersen, and Basel Traffic-Light Tests Applied to S&P 500 Returns (2018–2024)**
-> [papers.ssrn.com/sol3/papers.cfm?abstract_id=7170418](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7170418)
+> **Backtesting Value-at-Risk Models Under SR 11-7: A Comparative Analysis of Kupiec, Christoffersen, and Basel Traffic-Light Tests Applied to S&P 500 Returns (2018–2024)** > [papers.ssrn.com/sol3/papers.cfm?abstract_id=7170418](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7170418)
 >
 > **All papers:** [SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=12339168)
 

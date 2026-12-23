@@ -1,0 +1,52 @@
+[
+  {
+    "out": "public/news/daily-brief-2026-12-17-cover-v1.jpg",
+    "kicker": "Daily Brief · Dec 17",
+    "title": "Chips lead futures higher as a central-bank Thursday begins",
+    "tiles": [
+      { "value": "+1.92%", "label": "Nasdaq 100 futures" },
+      { "value": "+1.25%", "label": "S&P 500 futures" },
+      { "value": "+5%", "label": "Nvidia premarket" },
+      { "value": "9 AM ET", "label": "Lutnick at Senate Banking" }
+    ],
+    "note": "Futures as of 4:50 a.m. ET, Dec 17, 2026 · Source: Reuters"
+  },
+  {
+    "out": "public/news/daily-brief-2026-12-17-highlight-1.jpg",
+    "kicker": "Premarket · Chips",
+    "title": "The chip rally carries into a second morning",
+    "tiles": [
+      { "value": "+5%", "label": "Nvidia" },
+      { "value": "+4.1%", "label": "AMD" },
+      { "value": "+3.6%", "label": "Micron (reports after close)" },
+      { "value": "+3.4%", "label": "Intel" },
+      { "value": "+1.9%", "label": "Broadcom" },
+      { "value": "+7.9%", "label": "Micron on Wednesday" }
+    ],
+    "note": "Premarket moves Dec 17, 2026 · Source: Reuters"
+  },
+  {
+    "out": "public/news/daily-brief-2026-12-17-highlight-2.jpg",
+    "kicker": "Rates · Dollar · Oil",
+    "title": "Bonds, the dollar and oil price in tighter money",
+    "tiles": [
+      { "value": "4.909%", "label": "U.S. 10-year yield, overnight" },
+      { "value": "106.65", "label": "Dollar index, highest since March 2025" },
+      { "value": "$87.99", "label": "Brent crude, +2.1%" },
+      { "value": "~80%", "label": "Odds of a January Fed hike (CME FedWatch)" }
+    ],
+    "note": "Early trade Dec 17, 2026 · Source: Reuters"
+  },
+  {
+    "out": "public/news/daily-brief-2026-12-17-highlight-3.jpg",
+    "kicker": "Central banks · Earnings",
+    "title": "London holds, Frankfurt is expected to hike, Accenture beats",
+    "tiles": [
+      { "value": "4.0%", "label": "BoE holds, 5–4 vote" },
+      { "value": "2.75%", "label": "ECB deposit rate expected (+0.25)" },
+      { "value": "$19.44B", "label": "Accenture revenue vs $19.33B est." },
+      { "value": "$4.06", "label": "Accenture EPS vs $3.94 est." }
+    ],
+    "note": "Dec 17, 2026 · Source: Reuters"
+  }
+]

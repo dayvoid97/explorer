@@ -61,14 +61,21 @@ export function isTrackableEnvironment(): boolean {
 
   if (NON_PRODUCTION_HOST.test(window.location.hostname)) return false
 
+  return !isAutomatedClient()
+}
+
+/** Crawler, monitor or headless browser, judged by what the browser reports. */
+export function isAutomatedClient(): boolean {
+  if (typeof window === 'undefined') return true
+
   const nav = window.navigator
-  if (nav.webdriver) return false
-  if (BOT_UA.test(nav.userAgent)) return false
+  if (nav.webdriver) return true
+  if (BOT_UA.test(nav.userAgent)) return true
 
   // A browser reporting zero languages is almost always automated.
-  if (!nav.languages || nav.languages.length === 0) return false
+  if (!nav.languages || nav.languages.length === 0) return true
 
-  return true
+  return false
 }
 
 export function track(event: string, props: Props = {}) {
