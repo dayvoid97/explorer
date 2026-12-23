@@ -62,14 +62,16 @@ function Banner({ position }: { position: string }) {
   return (
     // `ad-slot` collapses the whole band, label included, if AdSense returns no ad
     <div ref={ref} className="ad-slot w-full border-b border-black/10 bg-[#f2f2f2] py-3">
-      {/* 63.125rem = 1010px. In rem, like `md`, so Tailwind orders it after `md` and it wins */}
-      <div className="min-[63.125rem]:w-[970px] mx-auto w-[320px] md:w-[728px]">
+      {/* Phones get a rectangle (336×280, or 300×250 under 360px): far more ads come in those
+          sizes than in a thin strip. Tablets 728×90, desktop 970×250.
+          22.5rem = 360px, 63.125rem = 1010px. In rem, like `md`, so Tailwind orders them around `md` correctly */}
+      <div className="min-[63.125rem]:w-[970px] min-[22.5rem]:w-[336px] mx-auto w-[300px] md:w-[728px]">
         <AdLabel align="right" />
         {/* The size is reserved up front so the page doesn't jump when the ad fills */}
-        <div className="min-[63.125rem]:h-[250px] h-[100px] md:h-[90px]">
+        <div className="min-[63.125rem]:h-[250px] min-[22.5rem]:h-[280px] h-[250px] md:h-[90px]">
           {shouldRender ? (
             <ins
-              className="adsbygoogle min-[63.125rem]:h-[250px] min-[63.125rem]:w-[970px] h-[100px] w-[320px] md:h-[90px] md:w-[728px]"
+              className="adsbygoogle min-[63.125rem]:h-[250px] min-[63.125rem]:w-[970px] min-[22.5rem]:h-[280px] min-[22.5rem]:w-[336px] h-[250px] w-[300px] md:h-[90px] md:w-[728px]"
               style={{ display: 'inline-block' }}
               data-ad-client="ca-pub-8441965953327461"
               data-ad-slot="6225768937"
