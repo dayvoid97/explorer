@@ -27,13 +27,8 @@ export default async function BlogListPage() {
 
   return (
     <main className="mx-auto max-w-3xl px-4">
-      <div className="flex gap-3 mb-6">
-        <div className="h-px flex-grow bg-white/10" />
-        <h2 className="text-[20px] font-black uppercase tracking-[0.3em] bg-green-400">
-          FINANCIAL GURKHA BLOGS
-        </h2>
-        <div className="h-px flex-grow bg-white/10" />
-      </div>
+      {/* No visible title; kept for screen readers and search engines */}
+      <h1 className="sr-only">Financial Gurkha Blogs</h1>
 
       <div className="space-y-8">
         {sortedPosts.map((post, i) => (

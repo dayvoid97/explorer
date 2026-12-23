@@ -158,13 +158,8 @@ export default async function NewsIndexPage() {
             <span>{items.length} briefs</span>
           </div>
           <div className="mt-3 border-t-[3px] border-double border-black" />
-          <h1
-            className="py-4 text-5xl font-bold leading-none text-black sm:py-5 sm:text-7xl"
-            style={{ fontFamily: SERIF, letterSpacing: '-0.02em' }}
-          >
-            The Daily Brief
-          </h1>
-          <div className="border-t border-black" />
+          {/* No visible title; kept for screen readers and search engines */}
+          <h1 className="sr-only">The Daily Brief</h1>
           <div className="flex flex-col items-center justify-between gap-1 py-2 text-[11px] uppercase tracking-[0.18em] text-black/65 sm:flex-row">
             <span>{edition}</span>
             <span
