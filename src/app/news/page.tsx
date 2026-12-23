@@ -1,8 +1,10 @@
+import { Fragment } from 'react'
 import Link from 'next/link'
 import { formatNewsDate, getAllNews, type NewsSummary } from '@/app/lib/news'
 import { NewsThumb } from './news-thumb'
 import { NewsRailAd } from './news-ads'
-import { NEWS_RAIL_AD_SLOT } from './news-ad-config'
+import { BRIEFS_PER_AD, NEWS_FEED_AD_SLOT, NEWS_RAIL_AD_SLOT } from './news-ad-config'
+import FeedAd from '../components/FeedAd'
 
 export const metadata = {
   title: 'The Daily Brief | Financial Gurkha News',
@@ -26,9 +28,9 @@ const BODY = "Georgia, 'Times New Roman', serif"
 const LABEL = 'rgba(0, 0, 0, 0.6)' // kicker text: black, as on the homepage
 /*
  * Ads on this page: the layout's banner above the masthead (TopBannerAd, every
+ * screen size), a large ad after every fourth brief in the list (FeedAd, every
  * screen size) and, on desktop, one sticky 300×600 in the newspaper ad column
- * (NewsRailAd). Phones and tablets get nothing else here; readers meet the
- * in-article ads inside each brief instead.
+ * (NewsRailAd).
  */
 
 /** First tag, shown as the story's kicker ("META", "OIL"…). */
@@ -145,6 +147,15 @@ export default async function NewsIndexPage() {
     ) ?? items[0]
   const rest = items.filter((n) => n.slug !== lead?.slug)
   const days = groupByDay(rest)
+  // Slug → ad number for every fourth brief, counted down the whole list rather
+  // than per day, and never after the last one
+  const adAfter = new Map(
+    rest.flatMap((n, i) =>
+      (i + 1) % BRIEFS_PER_AD === 0 && i < rest.length - 1
+        ? [[n.slug, (i + 1) / BRIEFS_PER_AD] as const]
+        : []
+    )
+  )
   const edition = lead ? formatNewsDate(lead.date, 'long') : ''
 
   return (
@@ -197,7 +208,16 @@ export default async function NewsIndexPage() {
                     </h2>
                     <div className="divide-y divide-black/15">
                       {day.items.map((item) => (
-                        <BriefRow key={item.slug} item={item} />
+                        <Fragment key={item.slug}>
+                          <BriefRow item={item} />
+                          {adAfter.has(item.slug) ? (
+                            <FeedAd
+                              slot={NEWS_FEED_AD_SLOT}
+                              position={`news_feed_${adAfter.get(item.slug)}`}
+                              className="-mx-8 sm:mx-0"
+                            />
+                          ) : null}
+                        </Fragment>
                       ))}
                     </div>
                   </section>

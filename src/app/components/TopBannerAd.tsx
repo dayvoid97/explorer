@@ -1,10 +1,9 @@
 'use client'
 
-import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { useAdSlot } from '@/app/hooks/useAdSlot'
+import { useAdBlocked } from '@/app/hooks/useAdBlocked'
 import { AdLabel } from '@/app/components/AdLabel'
-import { detectAdblock } from '@/app/lib/adblock/detect'
 
 /**
  * Banner above the masthead on the homepage and everything under /blog, /news
@@ -29,34 +28,7 @@ function placementFor(pathname: string | null) {
 
 function Banner({ position }: { position: string }) {
   const { ref, shouldRender } = useAdSlot(position)
-  const [blocked, setBlocked] = useState(false)
-
-  // A blocked ad never reports "unfilled", so without these checks readers with an
-  // ad blocker would get a tall empty band as the first thing on the page
-  useEffect(() => {
-    let cancelled = false
-    detectAdblock().then((result) => {
-      if (!cancelled && result.blocked) setBlocked(true)
-    })
-    return () => {
-      cancelled = true
-    }
-  }, [])
-
-  // Brave answers the network check with a dummy script and hides the ad with CSS
-  // instead, so also look at the slot itself for the first few seconds
-  useEffect(() => {
-    if (!shouldRender) return
-    let checks = 0
-    const timer = window.setInterval(() => {
-      const ins = ref.current?.querySelector('ins')
-      const hidden =
-        ins && ins.dataset.adStatus !== 'unfilled' && getComputedStyle(ins).display === 'none'
-      if (hidden) setBlocked(true)
-      if (hidden || ++checks >= 10) window.clearInterval(timer)
-    }, 400)
-    return () => window.clearInterval(timer)
-  }, [shouldRender, ref])
+  const blocked = useAdBlocked(ref, shouldRender)
 
   if (blocked) return null
   return (
