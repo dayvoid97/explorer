@@ -25,9 +25,10 @@ const SERIF = "'Freight Big Pro', Georgia, 'Times New Roman', serif"
 const BODY = "Georgia, 'Times New Roman', serif"
 const LABEL = 'rgba(0, 0, 0, 0.6)' // kicker text: black, as on the homepage
 /*
- * Ads on this page: desktop only, one sticky 300×600 in the newspaper ad column
- * (NewsRailAd). Phones and tablets get no ads on the front page; readers meet
- * the in-article ads inside each brief instead.
+ * Ads on this page: the layout's banner above the masthead (TopBannerAd, every
+ * screen size) and, on desktop, one sticky 300×600 in the newspaper ad column
+ * (NewsRailAd). Phones and tablets get nothing else here; readers meet the
+ * in-article ads inside each brief instead.
  */
 
 /** First tag, shown as the story's kicker ("META", "OIL"…). */

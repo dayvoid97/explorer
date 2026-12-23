@@ -6,7 +6,7 @@ import NavBarClientWrapper from './components/NavBarClientWrapper'
 import Footer from './components/Footer'
 import Script from 'next/script'
 import GlobalScrollToTop from './components/GlobalScrollToTop'
-import HomeTopAd from './components/home/HomeTopAd'
+import TopBannerAd from './components/TopBannerAd'
 
 import { AdSenseScript } from './components/AdsenseScript'
 import { PostHogProvider } from './providers/PostHogProvider'
@@ -218,8 +218,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Script>
 
         <PostHogProvider>
-          {/* Homepage-only banner; above the header so the header stays pinned */}
-          <HomeTopAd />
+          {/* Banner on home, /blog, /news and /links; above the header so the header stays pinned */}
+          <TopBannerAd />
           <NavBarClientWrapper />
 
           <AdSenseScript />
