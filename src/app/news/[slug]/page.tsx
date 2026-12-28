@@ -10,7 +10,9 @@ import {
 } from '@/app/components/article/mdx'
 import { NewsShareButtons } from '@/app/news/share-buttons'
 import { AdSenseSidebarAd } from '@/app/components/AdsenseSidebarAd'
-import { AdSenseInArticle } from '@/app/components/adsense-in-article'
+import { makeArticleAd } from '@/app/components/article/ArticleAd'
+import { placeArticleAds } from '@/app/lib/ads/article-ads'
+import { NEWS_FEED_AD_SLOT } from '@/app/news/news-ad-config'
 
 import remarkGfm from 'remark-gfm'
 
@@ -22,14 +24,13 @@ export async function generateStaticParams() {
   return items.map((item) => ({ slug: item.slug }))
 }
 
-// Split the snippet body at the "What it means for you" heading so a mobile
-// in-article ad can sit in the natural pause between the two halves. A second
-// unit goes just above the sources box on longer pieces.
-function splitForAds(content: string): { top: string; bottom: string } {
-  const idx = content.search(/^##\s+What it means for you/im)
-  if (idx < 0) return { top: content, bottom: '' }
-  return { top: content.slice(0, idx), bottom: content.slice(idx) }
-}
+// Full-size ads in the text (AdSense unit "fg-news-mobile", shared with the /news list).
+// 41px = the page padding, card border and card padding on phones.
+const ArticleAd = makeArticleAd({
+  slot: NEWS_FEED_AD_SLOT,
+  position: 'news_article',
+  bleed: '-mx-[41px] sm:mx-0',
+})
 
 export default async function NewsDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
@@ -41,9 +42,9 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
     notFound()
   }
 
-  const { top, bottom } = splitForAds(item.content)
+  // Ads start after the opening paragraph and get closer together further down
+  const { content: contentWithAds } = placeArticleAds(sanitizeMarkdownForMdx(item.content))
   const wordCount = item.content.split(/\s+/).length
-  const longEnoughForTwo = wordCount > 450
 
   const url = `https://financialgurkha.com/news/${slug}`
 
@@ -157,27 +158,11 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
 
             <div className="prose prose-lg max-w-none text-black">
               <MDXRemote
-                source={sanitizeMarkdownForMdx(top)}
-                components={makeComponents(false)}
+                source={contentWithAds}
+                components={{ ...makeComponents(false), ArticleAd }}
                 options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
               />
             </div>
-
-            {/* Mobile in-article ad in the pause between sections. Desktop
-                readers get the sticky sidebar instead (see aside below). */}
-            <AdSenseInArticle position="news_mid" />
-
-            {bottom && (
-              <div className="prose prose-lg max-w-none text-black">
-                <MDXRemote
-                  source={sanitizeMarkdownForMdx(bottom)}
-                  components={makeComponents(false)}
-                  options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
-                />
-              </div>
-            )}
-
-            {longEnoughForTwo && <AdSenseInArticle position="news_bottom" />}
 
             {/* Sources — every claim traceable, in plain sight. */}
             {item.sources?.length > 0 && (

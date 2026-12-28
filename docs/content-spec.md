@@ -99,7 +99,7 @@ the term premium <Info label="Term premium">The extra yield investors demand for
 
 Articles dated from 09/20/2026 on should have:
 
-1. `## The 60-Second Version`: key numbers and the takeaways. The first mobile ad sits directly above it.
+1. `## The 60-Second Version`: key numbers and the takeaways. Ads place themselves: the first follows the opening paragraph, then they get closer together further down (`src/app/lib/ads/article-ads.ts`).
 2. `### What's in this report`: a table of contents linking every `##` section ⚠.
 3. Numbered sections, with the shown arithmetic for any number we derive.
 4. `## Frequently Asked Questions`, formatted as `**Question?**` on one line and the answer on the next ⚠. This feeds Google's FAQ data.

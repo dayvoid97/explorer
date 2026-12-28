@@ -30,7 +30,8 @@ export async function generateStaticParams() {
 }
 import { ShareButtons } from './share-buttons'
 import { AdSenseSidebarAd } from '@/app/components/AdsenseSidebarAd'
-import { AdSenseInArticle } from '@/app/components/adsense-in-article'
+import { makeArticleAd } from '@/app/components/article/ArticleAd'
+import { placeArticleAds } from '@/app/lib/ads/article-ads'
 
 import remarkGfm from 'remark-gfm'
 
@@ -70,118 +71,12 @@ function extractToc(content: string): { text: string; id: string }[] {
 
 const MANUAL_TOC_RE = /^#{2,3}\s+(what's in this report|table of contents)/im
 
-// --- In-article ad placement -------------------------------------------------
-//
-// One fixed unit sits directly above "The 60-Second Version" (see
-// injectAdsIntoContent below). The rest are placed section by section.
-//
-// Section placement is SECTION-based rather than word-count based, because that is how
-// readers actually arrive. Deep links from Google's "jump to" results, ChatGPT
-// citations and our own table of contents drop people into the middle of a
-// 6,000-word article. A reader who lands at section nine and reads one section
-// should still see an ad; word-count placement measured from the top cannot
-// guarantee that.
-//
-// Anchoring to H2 boundaries means every entry point has a unit within a
-// section or two, and units always land in the natural pause between sections
-// rather than interrupting an argument.
-//
-// The ad renders a <div>, so it must be emitted as a standalone block. Appending
-// it to a paragraph makes MDX treat it as inline content, producing invalid
-// <p>...<div/></p> markup and a hydration error.
-
-// Ad density scales with length: roughly one unit per 1,100 words of body,
-// capped at 5. On an 8,000-word piece that is a unit every ~1,600 words, which
-// leaves several screens of uninterrupted reading between them.
-const WORDS_PER_AD = 1100
-const MAX_ADS = 5
-// Never place a section unit before this many words — keeps the opening, the
-// 60-second summary and the table of contents (the fast path) to one unit.
-const LEAD_IN_WORDS = 350
-// Keep the closing stretch (FAQ, takeaways, read-next widget) clear.
-const TAIL_WORDS = 300
-
-function isHeading2(block: string) {
-  return /^##\s/.test(block.trim())
-}
-
-// The 60-second summary is the first thing most readers scroll to, so the
-// opening unit goes directly above it. Section-based units never land on the
-// same heading, so the two never stack.
-const SIXTY_SECOND_RE = /^##\s+The 60[- ]Second Version/i
-
-function injectSectionAds(content: string) {
-  const blocks = content.split('\n\n')
-  const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length
-
-  // Every H2 boundary is a candidate slot, recorded with its position in the
-  // article. Section boundaries are the only place an ad belongs — they are the
-  // natural pause, and they guarantee a deep-linked reader meets one quickly.
-  const candidates: { index: number; wordsBefore: number }[] = []
-  let cumulative = 0
-  blocks.forEach((b, i) => {
-    if (isHeading2(b)) candidates.push({ index: i, wordsBefore: cumulative })
-    cumulative += words(b)
-  })
-
-  const totalWords = cumulative
-  const usable = totalWords - LEAD_IN_WORDS - TAIL_WORDS
-  if (usable <= 0 || candidates.length === 0) return content
-
-  const eligible = candidates.filter(
-    (c) =>
-      c.wordsBefore >= LEAD_IN_WORDS &&
-      c.wordsBefore <= totalWords - TAIL_WORDS &&
-      !SIXTY_SECOND_RE.test(blocks[c.index].trim())
-  )
-  if (eligible.length === 0) return content
-
-  const adCount = Math.min(MAX_ADS, Math.max(1, Math.round(usable / WORDS_PER_AD)))
-
-  // Evenly spaced word targets, each snapped to the NEAREST eligible section
-  // boundary. Walking forward and taking every Nth heading clusters units in
-  // whichever part of the article happens to have short sections — that is how
-  // a long piece ends up with nothing across its final third.
-  const targets = Array.from(
-    { length: adCount },
-    (_, i) => LEAD_IN_WORDS + (usable * (i + 1)) / (adCount + 1)
-  )
-
-  const minGap = Math.max(600, usable / (adCount + 1) / 2)
-  const placed: { index: number; wordsBefore: number }[] = []
-
-  for (const target of targets) {
-    const pick = eligible
-      .filter(
-        (c) =>
-          !placed.some((p) => p.index === c.index) &&
-          placed.every((p) => Math.abs(p.wordsBefore - c.wordsBefore) >= minGap)
-      )
-      .sort((a, b) => Math.abs(a.wordsBefore - target) - Math.abs(b.wordsBefore - target))[0]
-    if (pick) placed.push(pick)
-  }
-
-  if (placed.length === 0) return content
-
-  placed.sort((a, b) => a.index - b.index)
-  const insertBefore = new Map(placed.map((p, i) => [p.index, i + 1]))
-
-  const out: string[] = []
-  blocks.forEach((block, i) => {
-    const n = insertBefore.get(i)
-    if (n) out.push(`<AdSenseInArticle position="section_${n}" />`)
-    out.push(block)
-  })
-
-  return out.join('\n\n')
-}
-
-function injectAdsIntoContent(content: string) {
-  const blocks = injectSectionAds(content).split('\n\n')
-  const sixty = blocks.findIndex((b) => SIXTY_SECOND_RE.test(b.trim()))
-  if (sixty >= 0) blocks.splice(sixty, 0, '<AdSenseInArticle position="above_60_second" />')
-  return blocks.join('\n\n')
-}
+// Full-size ads in the text (AdSense unit "fg-blogs-header-display", shared with the /blog list)
+const ArticleAd = makeArticleAd({
+  slot: '1069517892',
+  position: 'blog_article',
+  bleed: '-mx-4 sm:mx-0',
+})
 
 export default async function BlogArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
@@ -193,8 +88,8 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     notFound()
   }
 
-  // Inject ads into content based on length
-  const contentWithAds = injectAdsIntoContent(sanitizeMarkdownForMdx(post.content))
+  // Ads start after the opening paragraph and get closer together further down
+  const { content: contentWithAds } = placeArticleAds(sanitizeMarkdownForMdx(post.content))
 
   // Universe of articles for the "Your Next Position" order ticket
   const allPosts = await getAllPosts()
@@ -438,7 +333,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
               source={contentWithAds}
               components={{
                 ...makeComponents(hasToc, contentsHref),
-                AdSenseInArticle,
+                ArticleAd,
                 Info: InfoNote,
                 Paper: PaperCard,
               }}
