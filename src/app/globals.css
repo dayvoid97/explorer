@@ -1,4 +1,7 @@
-@import 'tailwindcss';
+/* Look for class names in src only. Scanning the whole project also watches
+   .claude/worktrees, whose links to node_modules crash `next build` whenever a
+   file has changed since the last one ("reading 'length'" in WasmHash). */
+@import 'tailwindcss' source('../');
 @plugin '@tailwindcss/typography';
 
 /* In-article ad panel: collapse it entirely when AdSense has no ad to show,

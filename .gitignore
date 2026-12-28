@@ -62,7 +62,3 @@ next-env.d.ts
 
 # raw S-1 filing photos (HEIC, ~250MB) — source material, never deploy
 /public/anthropic-ipo-s1-filing/
-
-# Extra work copies. Tailwind skips ignored folders; scanning these (they link back
-# to node_modules) crashes every second build with "reading 'length'" in WasmHash
-/.claude/worktrees/
