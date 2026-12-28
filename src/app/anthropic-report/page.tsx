@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
-import { Inter } from 'next/font/google'
-import { playfair } from '@/app/fonts'
+import { inter, playfair } from '@/app/fonts'
 import { getAllPosts } from '@/app/lib/markdown'
 import { formatNewsDate } from '@/app/lib/news'
 import { resolveCoverImage } from '@/app/lib/cover-image'
@@ -19,7 +18,6 @@ import {
   AD_SLOTS,
 } from './content'
 
-const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800', '900'] })
 
 const TITLE = 'Anthropic Reporting: IPO, Lockup, Ownership and the ANT Stock'
 const DESCRIPTION =

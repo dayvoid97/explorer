@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { Inter } from 'next/font/google'
-import { playfair } from './fonts'
+import { inter, playfair } from './fonts'
 import { getAllPosts } from './lib/markdown'
 import { formatNewsDate, getAllNews, newsTimestamp, type NewsSummary } from './lib/news'
 import { getMarkets } from './lib/markets'
@@ -15,7 +14,6 @@ import DisplayAd from './components/DisplayAd'
 import { SECTION as FLEET } from './nvidia-report/content'
 import { getStreetPhotos } from './lib/street-photos'
 
-const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800', '900'] })
 // Newspaper-style serif for the hero headlines; the brand serif used in video plates and cards
 const serif = playfair
 
