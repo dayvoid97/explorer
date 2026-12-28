@@ -9,7 +9,6 @@ import {
   toIsoDate,
 } from '@/app/components/article/mdx'
 import { NewsShareButtons } from '@/app/news/share-buttons'
-import { AdSenseSidebarAd } from '@/app/components/AdsenseSidebarAd'
 import { makeArticleAd } from '@/app/components/article/ArticleAd'
 import { placeArticleAds } from '@/app/lib/ads/article-ads'
 import { NEWS_FEED_AD_SLOT } from '@/app/news/news-ad-config'
@@ -91,126 +90,119 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      <div className="grid grid-cols-1 lg:grid-cols-4 lg:gap-8">
-        <main className="lg:col-span-3">
-          <Link
-            href="/news"
-            className="inline-flex items-center text-sm font-semibold text-black/70 hover:text-black mb-6 transition"
+      <main className="mx-auto max-w-3xl">
+        <Link
+          href="/news"
+          className="inline-flex items-center text-sm font-semibold text-black/70 hover:text-black mb-6 transition"
+        >
+          <span className="mr-2">←</span>
+          All news
+        </Link>
+
+        {/* Warm fuzzy card — the news desk's home. Cream paper, soft edges,
+            friendly serif: the opposite of a trading terminal. */}
+        <article className="max-w-3xl rounded-2xl border border-black/15 bg-white p-6 sm:p-10 shadow-[0_2px_24px_rgba(0,0,0,0.06)]">
+          <p
+            className="mb-4 text-sm font-bold uppercase"
+            style={{ letterSpacing: '0.22em', color: 'rgba(0, 0, 0, 0.6)' }}
           >
-            <span className="mr-2">←</span>
-            All news
-          </Link>
+            The Daily Brief
+          </p>
 
-          {/* Warm fuzzy card — the news desk's home. Cream paper, soft edges,
-              friendly serif: the opposite of a trading terminal. */}
-          <article className="max-w-3xl rounded-2xl border border-black/15 bg-white p-6 sm:p-10 shadow-[0_2px_24px_rgba(0,0,0,0.06)]">
-            <p
-              className="mb-4 text-sm font-bold uppercase"
-              style={{ letterSpacing: '0.22em', color: 'rgba(0, 0, 0, 0.6)' }}
-            >
-              The Daily Brief
-            </p>
+          <h1
+            className="text-3xl sm:text-4xl font-bold mb-4 text-black"
+            style={{ fontFamily: "'Freight Big Pro', Georgia, serif", letterSpacing: '-0.02em' }}
+          >
+            {item.headline}
+          </h1>
 
-            <h1
-              className="text-3xl sm:text-4xl font-bold mb-4 text-black"
-              style={{ fontFamily: "'Freight Big Pro', Georgia, serif", letterSpacing: '-0.02em' }}
-            >
-              {item.headline}
-            </h1>
+          <p
+            className="text-lg sm:text-xl text-black/65 mb-6 leading-relaxed"
+            style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
+          >
+            {item.dek}
+          </p>
 
-            <p
-              className="text-lg sm:text-xl text-black/65 mb-6 leading-relaxed"
-              style={{ fontFamily: 'Georgia, serif', fontStyle: 'italic' }}
-            >
-              {item.dek}
-            </p>
-
-            {/* Cover image — shown when the brief sets an `image` in frontmatter. */}
-            {item.image && (
-              <figure className="relative mb-8 aspect-video overflow-hidden rounded-xl border border-black/15 bg-black/5">
-                <NewsThumb
-                  src={item.image}
-                  alt={item.headline}
-                  sizes="(min-width: 1024px) 700px, 100vw"
-                  priority
-                />
-              </figure>
-            )}
-
-            <div className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-black/55">
-              <span>Financial Gurkha News Desk</span>
-              <span className="text-black/25">·</span>
-              <time dateTime={toIsoDate(item.date)}>{formatNewsDate(item.date, 'long')}</time>
-            </div>
-
-            {item.tags?.length > 0 && (
-              <div className="mb-8 flex flex-wrap gap-2">
-                {item.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-sm bg-black/5 px-3 py-1 rounded-full text-black/80"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            )}
-
-            <div className="prose prose-lg max-w-none text-black">
-              <MDXRemote
-                source={contentWithAds}
-                components={{ ...makeComponents(false), ArticleAd }}
-                options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+          {/* Cover image — shown when the brief sets an `image` in frontmatter. */}
+          {item.image && (
+            <figure className="relative mb-8 aspect-video overflow-hidden rounded-xl border border-black/15 bg-black/5">
+              <NewsThumb
+                src={item.image}
+                alt={item.headline}
+                sizes="(min-width: 1024px) 700px, 100vw"
+                priority
               />
-            </div>
+            </figure>
+          )}
 
-            {/* Sources — every claim traceable, in plain sight. */}
-            {item.sources?.length > 0 && (
-              <div className="mt-10 rounded-xl bg-white border border-black/15 p-5">
-                <p
-                  className="mb-3 text-xs font-bold uppercase text-black/55"
-                  style={{ letterSpacing: '0.18em' }}
+          <div className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-black/55">
+            <span>Financial Gurkha News Desk</span>
+            <span className="text-black/25">·</span>
+            <time dateTime={toIsoDate(item.date)}>{formatNewsDate(item.date, 'long')}</time>
+          </div>
+
+          {item.tags?.length > 0 && (
+            <div className="mb-8 flex flex-wrap gap-2">
+              {item.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="text-sm bg-black/5 px-3 py-1 rounded-full text-black/80"
                 >
-                  Where this came from
-                </p>
-                <ul className="space-y-2">
-                  {item.sources.map((s) => (
-                    <li key={s.url} className="text-[15px]">
-                      <a
-                        href={s.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-semibold text-black underline decoration-[#C8A048] decoration-2 underline-offset-4 hover:text-black/70 transition"
-                      >
-                        {s.name}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-
-            <div className="mt-8">
-              <NewsShareButtons
-                title={item.headline}
-                url={url}
-                image={item.image}
-                excerpt={item.dek}
-              />
+                  {tag}
+                </span>
+              ))}
             </div>
+          )}
 
-            <p className="mt-8 text-sm text-black/45 italic">
-              Plain-English explainers, not advice. Nothing here tells you to buy, sell, or hold
-              anything.
-            </p>
-          </article>
-        </main>
+          <div className="prose prose-lg max-w-none text-black">
+            <MDXRemote
+              source={contentWithAds}
+              components={{ ...makeComponents(false), ArticleAd }}
+              options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+            />
+          </div>
 
-        {/* Desktop sidebar ad — same unit and behavior as articles. */}
-        <aside className="hidden lg:block lg:col-span-1 mt-8 lg:mt-[100px]">
-          <AdSenseSidebarAd />
-        </aside>
-      </div>
+          {/* Sources — every claim traceable, in plain sight. */}
+          {item.sources?.length > 0 && (
+            <div className="mt-10 rounded-xl bg-white border border-black/15 p-5">
+              <p
+                className="mb-3 text-xs font-bold uppercase text-black/55"
+                style={{ letterSpacing: '0.18em' }}
+              >
+                Where this came from
+              </p>
+              <ul className="space-y-2">
+                {item.sources.map((s) => (
+                  <li key={s.url} className="text-[15px]">
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-black underline decoration-[#C8A048] decoration-2 underline-offset-4 hover:text-black/70 transition"
+                    >
+                      {s.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <div className="mt-8">
+            <NewsShareButtons
+              title={item.headline}
+              url={url}
+              image={item.image}
+              excerpt={item.dek}
+            />
+          </div>
+
+          <p className="mt-8 text-sm text-black/45 italic">
+            Plain-English explainers, not advice. Nothing here tells you to buy, sell, or hold
+            anything.
+          </p>
+        </article>
+      </main>
     </div>
   )
 }

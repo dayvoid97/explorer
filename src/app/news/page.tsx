@@ -2,8 +2,7 @@ import { Fragment } from 'react'
 import Link from 'next/link'
 import { formatNewsDate, getAllNews, type NewsSummary } from '@/app/lib/news'
 import { NewsThumb } from './news-thumb'
-import { NewsRailAd } from './news-ads'
-import { BRIEFS_PER_AD, NEWS_FEED_AD_SLOT, NEWS_RAIL_AD_SLOT } from './news-ad-config'
+import { BRIEFS_PER_AD, NEWS_FEED_AD_SLOT } from './news-ad-config'
 import FeedAd from '../components/FeedAd'
 
 export const metadata = {
@@ -28,9 +27,8 @@ const BODY = "Georgia, 'Times New Roman', serif"
 const LABEL = 'rgba(0, 0, 0, 0.6)' // kicker text: black, as on the homepage
 /*
  * Ads on this page: the layout's banner above the masthead (TopBannerAd, every
- * screen size), a large ad after every fourth brief in the list (FeedAd, every
- * screen size) and, on desktop, one sticky 300×600 in the newspaper ad column
- * (NewsRailAd).
+ * screen size) and a large ad after every fourth brief in the list (FeedAd,
+ * every screen size).
  */
 
 /** First tag, shown as the story's kicker ("META", "OIL"…). */
@@ -193,38 +191,29 @@ export default async function NewsIndexPage() {
               <LeadStory item={lead} />
             </section>
 
-            {/* Desktop: the day-by-day list beside a newspaper ad column (once its unit is set). */}
-            <div
-              className={
-                NEWS_RAIL_AD_SLOT ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-10' : ''
-              }
-            >
-              <div className="min-w-0">
-                {days.map((day) => (
-                  <section key={day.label} className="mt-10" aria-label={day.label}>
-                    <h2 className="flex items-center gap-4 text-[11px] font-bold uppercase tracking-[0.25em] text-black">
-                      {day.label === edition ? `More from ${day.label}` : day.label}
-                      <span className="h-px flex-1 bg-black/25" />
-                    </h2>
-                    <div className="divide-y divide-black/15">
-                      {day.items.map((item) => (
-                        <Fragment key={item.slug}>
-                          <BriefRow item={item} />
-                          {adAfter.has(item.slug) ? (
-                            <FeedAd
-                              slot={NEWS_FEED_AD_SLOT}
-                              position={`news_feed_${adAfter.get(item.slug)}`}
-                              className="-mx-8 sm:mx-0"
-                            />
-                          ) : null}
-                        </Fragment>
-                      ))}
-                    </div>
-                  </section>
-                ))}
-              </div>
-              {/* Desktop only; renders nothing on phones and tablets. */}
-              <NewsRailAd />
+            <div>
+              {days.map((day) => (
+                <section key={day.label} className="mt-10" aria-label={day.label}>
+                  <h2 className="flex items-center gap-4 text-[11px] font-bold uppercase tracking-[0.25em] text-black">
+                    {day.label === edition ? `More from ${day.label}` : day.label}
+                    <span className="h-px flex-1 bg-black/25" />
+                  </h2>
+                  <div className="divide-y divide-black/15">
+                    {day.items.map((item) => (
+                      <Fragment key={item.slug}>
+                        <BriefRow item={item} />
+                        {adAfter.has(item.slug) ? (
+                          <FeedAd
+                            slot={NEWS_FEED_AD_SLOT}
+                            position={`news_feed_${adAfter.get(item.slug)}`}
+                            className="-mx-8 sm:mx-0"
+                          />
+                        ) : null}
+                      </Fragment>
+                    ))}
+                  </div>
+                </section>
+              ))}
             </div>
 
             <footer

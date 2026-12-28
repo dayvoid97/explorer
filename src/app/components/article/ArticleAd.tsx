@@ -5,9 +5,8 @@ import FeedAd from '@/app/components/FeedAd'
  * list ads: edge to edge and 300px tall on phones, the full column on desktop.
  * Placement comes from src/app/lib/ads/article-ads.ts.
  *
- * Desktop shows every other one. The sidebar ad is always on screen there, and
- * the wider column fits twice the words in the same height, so showing them all
- * would put ads on top of ads.
+ * Desktop shows every other one: the wider column fits about twice the words in
+ * the same height, so showing them all would put ads on top of ads.
  */
 export function makeArticleAd({
   slot,

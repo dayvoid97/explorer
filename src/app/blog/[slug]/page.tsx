@@ -29,7 +29,6 @@ export async function generateStaticParams() {
   return posts.filter((p) => p.slug).map((p) => ({ slug: p.slug }))
 }
 import { ShareButtons } from './share-buttons'
-import { AdSenseSidebarAd } from '@/app/components/AdsenseSidebarAd'
 import { makeArticleAd } from '@/app/components/article/ArticleAd'
 import { placeArticleAds } from '@/app/lib/ads/article-ads'
 
@@ -230,7 +229,6 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   }
 
   return (
-    // <<< MODIFIED: Use a flexible container for responsive two-column layout >>>
     <div className="mx-auto max-w-7xl p-4 sm:p-8">
       {/* Structured data — read by Google, and by AI answer engines deciding
           which source to cite. FAQPage is the one that earns direct quotes. */}
@@ -257,105 +255,97 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
 
       <ArticleAnalytics slug={slug} wordCount={wordCount} />
 
-      <div className="grid grid-cols-1 lg:grid-cols-4 lg:gap-8">
-        {/* Main Content Area (takes 3/4 space on large screens) */}
-        <main className="lg:col-span-3">
-          <Link
-            href="/blog"
-            className="inline-flex items-center bg-red-700 hover:text-gray-900 mb-8 transition"
-          >
-            <span className="mr-2">←</span>
-            Back to Blog
-          </Link>
+      <main className="mx-auto max-w-3xl">
+        <Link
+          href="/blog"
+          className="inline-flex items-center bg-red-700 hover:text-gray-900 mb-8 transition"
+        >
+          <span className="mr-2">←</span>
+          Back to Blog
+        </Link>
 
-          <h1 className="text-4xl font-bold mb-2">{post.title}</h1>
-          <h2 className="text-lg  mb-4">{post.subtitle}</h2>
+        <h1 className="text-4xl font-bold mb-2">{post.title}</h1>
+        <h2 className="text-lg  mb-4">{post.subtitle}</h2>
 
-          {/* Visible byline. The Person schema above is invisible to readers,
-              and a finance article with no attributable human on the page is
-              exactly what an E-E-A-T review flags. The link is the same URL the
-              structured data points at, so machine and reader agree. */}
-          <div className="mb-5 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm text-gray-600">
-            <span>
-              By{' '}
-              <Link
-                href={new URL(author.url).pathname}
-                className="font-semibold text-black underline decoration-1 underline-offset-4 hover:text-green-600 transition"
-              >
-                {author.name}
-              </Link>
-            </span>
-            <span className="text-gray-400">·</span>
-            <span>{author.role}</span>
-            <span className="text-gray-400">·</span>
-            <time dateTime={toIsoDate(post.date)}>{post.date}</time>
-          </div>
-
-          <div className="mb-6 flex flex-wrap gap-2">
-            {post.categories.map((cat) => (
-              <span key={cat} className="text-sm bg-gray-200 px-2 py-1 rounded-full text-gray-700">
-                {cat}
-              </span>
-            ))}
-          </div>
-          <ShareButtons title={post.title} subtitle={post.subtitle} />
-
-          {tocEntries.length >= 2 && (
-            <nav
-              aria-label="Table of contents"
-              id="whats-in-this-report"
-              className="max-w-3xl mb-8 mt-8 scroll-mt-24 rounded-lg border border-gray-200 bg-stone-50 p-5 sm:p-6"
+        {/* Visible byline. The Person schema above is invisible to readers,
+            and a finance article with no attributable human on the page is
+            exactly what an E-E-A-T review flags. The link is the same URL the
+            structured data points at, so machine and reader agree. */}
+        <div className="mb-5 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm text-gray-600">
+          <span>
+            By{' '}
+            <Link
+              href={new URL(author.url).pathname}
+              className="font-semibold text-black underline decoration-1 underline-offset-4 hover:text-green-600 transition"
             >
-              <p
-                className="mb-4 text-sm font-bold uppercase"
-                style={{ letterSpacing: '0.18em', color: '#C9A24B' }}
-              >
-                What&apos;s in this report
-              </p>
-              <ol className="space-y-2.5">
-                {tocEntries.map((e) => (
-                  <li key={e.id}>
-                    <a
-                      href={`#${e.id}`}
-                      className="text-[17px] font-semibold text-black underline decoration-1 underline-offset-4 hover:text-green-700 transition"
-                      style={{ fontFamily: "'Freight Big Pro', Georgia, serif" }}
-                    >
-                      {e.text}
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </nav>
-          )}
+              {author.name}
+            </Link>
+          </span>
+          <span className="text-gray-400">·</span>
+          <span>{author.role}</span>
+          <span className="text-gray-400">·</span>
+          <time dateTime={toIsoDate(post.date)}>{post.date}</time>
+        </div>
 
-          <article className="prose prose-lg  mt-8 max-w-3xl">
-            <MDXRemote
-              source={contentWithAds}
-              components={{
-                ...makeComponents(hasToc, contentsHref),
-                ArticleAd,
-                Info: InfoNote,
-                Paper: PaperCard,
-              }}
-              options={{
-                mdxOptions: {
-                  remarkPlugins: [remarkGfm],
-                },
-              }}
-            />
-          </article>
+        <div className="mb-6 flex flex-wrap gap-2">
+          {post.categories.map((cat) => (
+            <span key={cat} className="text-sm bg-gray-200 px-2 py-1 rounded-full text-gray-700">
+              {cat}
+            </span>
+          ))}
+        </div>
+        <ShareButtons title={post.title} subtitle={post.subtitle} />
 
-          {/* Your Next Position — interactive read-next order ticket */}
-          <div className="max-w-3xl">
-            <NextOrder posts={nextOrderPosts} currentSlug={slug} />
-          </div>
-        </main>
+        {tocEntries.length >= 2 && (
+          <nav
+            aria-label="Table of contents"
+            id="whats-in-this-report"
+            className="max-w-3xl mb-8 mt-8 scroll-mt-24 rounded-lg border border-gray-200 bg-stone-50 p-5 sm:p-6"
+          >
+            <p
+              className="mb-4 text-sm font-bold uppercase"
+              style={{ letterSpacing: '0.18em', color: '#C9A24B' }}
+            >
+              What&apos;s in this report
+            </p>
+            <ol className="space-y-2.5">
+              {tocEntries.map((e) => (
+                <li key={e.id}>
+                  <a
+                    href={`#${e.id}`}
+                    className="text-[17px] font-semibold text-black underline decoration-1 underline-offset-4 hover:text-green-700 transition"
+                    style={{ fontFamily: "'Freight Big Pro', Georgia, serif" }}
+                  >
+                    {e.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
 
-        {/* Sidebar Ad Area (takes 1/4 space on large screens) */}
-        <aside className="hidden lg:block lg:col-span-1 mt-8 lg:mt-[100px]">
-          <AdSenseSidebarAd />
-        </aside>
-      </div>
+        <article className="prose prose-lg  mt-8 max-w-3xl">
+          <MDXRemote
+            source={contentWithAds}
+            components={{
+              ...makeComponents(hasToc, contentsHref),
+              ArticleAd,
+              Info: InfoNote,
+              Paper: PaperCard,
+            }}
+            options={{
+              mdxOptions: {
+                remarkPlugins: [remarkGfm],
+              },
+            }}
+          />
+        </article>
+
+        {/* Your Next Position — interactive read-next order ticket */}
+        <div className="max-w-3xl">
+          <NextOrder posts={nextOrderPosts} currentSlug={slug} />
+        </div>
+      </main>
     </div>
   )
 }
