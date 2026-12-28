@@ -77,7 +77,7 @@ export function makeComponents(hasToc: boolean, contentsHref = '#whats-in-this-r
       return (
         <a
           href={href}
-          className="text-[#000] font-semibold underline decoration-1 underline-offset-4 hover:text-green-600 transition"
+          className="text-[#000] [overflow-wrap:anywhere] font-semibold underline decoration-1 underline-offset-4 hover:text-green-600 transition"
           {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
           {...props}
         />
@@ -97,7 +97,10 @@ export function makeComponents(hasToc: boolean, contentsHref = '#whats-in-this-r
     code: (props: any) => <code className=" px-2 py-1 rounded text-sm font-mono" {...props} />,
     pre: (props: any) => <pre className=" p-4 rounded-lg overflow-x-auto mb-4" {...props} />,
     table: (props: any) => (
-      <table className="min-w-full border-collapse border border-gray-300 my-6" {...props} />
+      // Wide tables scroll in their own box, so they never push the page wider than a phone
+      <div className="my-6 overflow-x-auto">
+        <table className="my-0 min-w-full border-collapse border border-gray-300" {...props} />
+      </div>
     ),
     thead: (props: any) => <thead {...props} />,
     tbody: (props: any) => <tbody {...props} />,
