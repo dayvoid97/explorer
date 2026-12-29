@@ -162,11 +162,11 @@ US markets will be closed Friday, January 1, for New Year's Day. Lower holiday t
 
 Financial Gurkha's related coverage:
 
-- Global Drugmakers Commit Up to $162B to Chinese Medicines in Record Licensing Spree
-- Pentagon Removes China's CXMT From Military Blacklist, Retains Right to Relist
-- Indonesia Introduces 60% Mining Benefit Levy, Shares Fall
-- Harry Potter Draws Record 46.8 Million Viewers to HBO in Three Days
-- China Buys Over 700,000 Tons of US Soybeans Despite AI Chip Restrictions
+- [Global Drugmakers Commit Up to $162B to Chinese Medicines in Record Licensing Spree](/news/2026-12-29-drugmakers-record-162b-chinese-medicines-licensing)
+- [Pentagon Removes China's CXMT From Military Blacklist, Retains Right to Relist](/news/2026-12-29-pentagon-removes-cxmt-military-blacklist)
+- [Indonesia Introduces 60% Mining Benefit Levy, Shares Fall](/news/2026-12-29-indonesia-60-percent-mining-benefit-levy)
+- [Harry Potter Draws Record 46.8 Million Viewers to HBO in Three Days](/news/2026-12-29-harry-potter-record-46-8-million-viewers-hbo)
+- [China Buys Over 700,000 Tons of US Soybeans Despite AI Chip Restrictions](/news/2026-12-29-china-buys-700000-tons-us-soybeans)
 
 ## External Sources
 
