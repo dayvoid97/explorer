@@ -25,6 +25,7 @@ export async function GET() {
       { loc: `${SITE}/blog`, lastmod: blogUpdated },
       { loc: `${SITE}/links`, lastmod: latest },
       { loc: `${SITE}/nvidia-report` },
+      { loc: `${SITE}/cuba-report` },
       { loc: `${SITE}/wall-street` },
       { loc: `${SITE}/postcards-from-wall-st` },
       { loc: `${SITE}/consult` },

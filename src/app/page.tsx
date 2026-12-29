@@ -12,6 +12,7 @@ import StreetGallery from './components/home/StreetGallery'
 import ReportCarousel, { type ReportSlide } from './components/home/ReportCarousel'
 import DisplayAd from './components/DisplayAd'
 import { SECTION as FLEET } from './nvidia-report/content'
+import { SECTION as CUBA } from './cuba-report/content'
 import { getStreetPhotos } from './lib/street-photos'
 
 // Newspaper-style serif for the hero headlines; the brand serif used in video plates and cards
@@ -104,6 +105,17 @@ export default async function Home() {
 
   const titleOf = (slug: string) => posts.find((p) => p.slug === slug)?.title ?? slug
   const reportSlides: ReportSlide[] = [
+    {
+      id: 'cuba-report',
+      kicker: 'Special report',
+      title: CUBA.title,
+      dek: 'The US strike on Havana, the sanctions that reach foreign companies, an economy down 11.5%, and the listed companies with money at stake. Our running guide for investors, built from primary sources.',
+      href: CUBA.path,
+      headlines: [
+        ...CUBA.articles.map((slug) => ({ label: titleOf(slug), href: `/blog/${slug}` })),
+        { label: 'Timeline: from the January order to the strike', href: `${CUBA.path}#timeline` },
+      ],
+    },
     {
       id: 'nvidia-report',
       kicker: 'Special report',

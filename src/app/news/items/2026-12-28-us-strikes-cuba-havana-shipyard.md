@@ -49,6 +49,8 @@ Stock futures fell after the announcement, with the Nasdaq taking the largest hi
 
 Bitcoin briefly fell below $48,000 before paring losses and was last down 2.7% at $48,232, the Journal reported. Early premarket indications pointed to defense names such as Lockheed Martin and RTX trading higher, but those are thin early prints, not settled prices, and they should be read as direction only. Cruise and travel names tied to the Caribbean are the other group to watch at the open, given the airspace ban and regional risk. Monday's cash open is the first full equity read, since Asia's major markets were already closed when the announcement landed.
 
+**Continue reading:** [The Cuba Primer](/cuba-report), our running guide to the strike, the sanctions, the economy and the companies exposed.
+
 **Also this morning**
 
 Our Monday Daily Brief carries the full pre-market picture, including the chip export bill becoming law without a signature and the Christmas Eve close. The chip export curbs primer and Beyond ASML report map the other shock landing on the same thin tape. Each piece carries its own sources and fences.
