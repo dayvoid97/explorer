@@ -74,7 +74,7 @@ Visitors bring the dollars and euros that pay for imports. Cuba's statistics off
 
 ECLAC lists the reasons: no jet fuel, suspended flights and tours, and tighter US sanctions. Seven foreign hotel chains running 46% of the country's rooms have left, according to the Cuban government. In 2018 the island welcomed about 4.6 million visitors.
 
-Other sources of hard currency shrank too. Several countries in the region ended medical-services agreements with Cuba. The main formal channel for US remittances, Orbit, was added to the US sanctions list on July 23.
+Other sources of hard currency shrank too. Several countries in the region ended medical-services agreements with Cuba. The main formal channel for US [remittances](/blog/cuba-remittances-2026-orbit-western-union-sanctions), Orbit, was added to the US sanctions list on July 23.
 
 ## 4. The peso and prices
 

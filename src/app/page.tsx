@@ -112,7 +112,7 @@ export default async function Home() {
       dek: 'The US strike on Havana, the sanctions that reach foreign companies, an economy down 11.5%, and the listed companies with money at stake. Our running guide for investors, built from primary sources.',
       href: CUBA.path,
       headlines: [
-        ...CUBA.articles.map((slug) => ({ label: titleOf(slug), href: `/blog/${slug}` })),
+        ...CUBA.articles.slice(0, 4).map((slug) => ({ label: titleOf(slug), href: `/blog/${slug}` })),
         { label: 'Timeline: from the January order to the strike', href: `${CUBA.path}#timeline` },
       ],
     },

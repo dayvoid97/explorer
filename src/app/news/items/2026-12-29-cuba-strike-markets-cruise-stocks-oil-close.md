@@ -1,10 +1,14 @@
 ---
 date: '12/29/2026'
 headline: 'Cuba Strike: S&P 500 Slips 0.2%, Cruise Stocks Fall Up to 3%, Oil Ends Lower'
-dek: 'Markets recovered most of their early losses on Monday after the US strike on Havana. Cruise lines took the largest hit, Brent settled down 0.7% at $90.15, and Asian stocks mostly rose on Tuesday.'
+dek: 'Markets recovered most of their early losses on Monday after the US strike on Havana. Cruise lines took the largest hit and Brent settled down 0.7% at $90.15. On Tuesday stocks slipped again, led by technology.'
 tags: ['Cuba', 'Stocks', 'Oil', 'Cruise Lines', 'Airlines']
 image: '/news/cuba-strike-markets-2026-12-29.jpg'
 sources:
+  - name: 'AP via BNN Bloomberg, Stocks Close Lower on Wall Street (December 29, 2026)'
+    url: 'https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/'
+  - name: 'Reuters via Yahoo Finance, FAA Eases Cuba Airspace Restrictions (December 29, 2026)'
+    url: 'https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html'
   - name: 'CNBC, Markets Shrug Off U.S. Strike on Cuba (December 29, 2026)'
     url: 'https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html'
   - name: 'Al Jazeera, Asia''s Stock Markets Climb, Shrugging Off US Strikes on Cuba (December 29, 2026)'
@@ -39,22 +43,31 @@ Norwegian Cruise Line fell 3%, Royal Caribbean 2.3% and Carnival 1.9%. Southwest
 
 US cruise ships have not called in Cuba since 2019, so investors were weighing the wider Caribbean in its busiest season. The lines also carry an older Cuba issue in court: [the Havana Docks claim](/blog/havana-docks-cruise-lines-helms-burton-cuba-claims).
 
-For airlines the effect was direct. The aviation regulator closed Cuban airspace to US carriers until 9 a.m. Eastern on Tuesday. American, the largest operator to the island, suspended its Cuba flights through January 1 and expects to resume on January 2 if airspace reopens.
+For airlines the effect was direct. The aviation regulator closed Cuban airspace to US carriers until 9 a.m. Eastern on Tuesday. It then reopened part of it, and kept part of the Havana region shut until 2 p.m. Eastern on Wednesday, Reuters reported. American, the largest operator to the island, canceled its Cuba flights through January 1.
 
 ## Why oil shrugged
 
 Cuba buys oil; it does not sell it. It imported about 35,000 barrels a day of crude last year and none since March, Reuters reported, citing Kpler. Prices rose briefly on the news, then fell.
 
-By early Tuesday Brent was back up 0.9% at $90.98. The driver was the Strait of Hormuz, where more tanker attacks were reported, not Havana.
+Brent rose early on Tuesday after more tanker attacks near the Strait of Hormuz, then fell back below $90.
 
-## Tuesday so far
+## Tuesday: a second small decline
 
-Asian markets mostly rose: Taiwan 2.4%, South Korea 1.9% and Japan 1.4%. US futures were slightly lower before the open. The 10-year Treasury yield stood just under 5.1%.
+| Market | Close or settle | Change |
+| --- | --- | --- |
+| S&P 500 | 7,393.40 | -0.3% |
+| Dow Jones Industrial Average | 50,455.94 | -0.1% |
+| Nasdaq Composite | 24,936.33 | -0.6% |
+| Brent crude | $89.37 | -0.9% |
+
+Large technology stocks weighed most, the Associated Press reported. Norwegian fell another 1.6% and American 0.7%, while Carnival ended flat. The 10-year Treasury yield rose to 5.06%.
+
+Goldman Sachs analysts told clients they saw "limited earnings impact" for cruise lines so far, Reuters reported. They added that near-term Caribbean bookings could soften.
 
 ## What to watch
 
 President Trump said the US was "not finished" with Cuba. US officials told CBS News that no further strikes were planned. That gap, and Havana's response, matter more to markets than Monday's damage. The [Cuba primer](/cuba-report) tracks both, along with [sanctions](/blog/cuba-sanctions-2026-embargo-secondary-sanctions-explained) and the [economy](/blog/cuba-economy-2026-gdp-energy-tourism).
 
-Index closing levels were reported by International Business Times and agree with our December 24 closes and the percentage moves above.
+Monday's index levels match the point changes the Associated Press reported on Tuesday.
 
 Disclosure: Researched and drafted with AI assistance.

@@ -77,12 +77,9 @@ Read this with care. The table shows amounts, not each company's current account
 
 On June 23, 2026, the Court ruled 6 to 3 for Exxon Mobil in a second case. It held that Cuban state companies cannot use sovereign immunity <Info label="Sovereign immunity">The rule that a foreign government and its companies generally cannot be sued in US courts.</Info> to block Helms-Burton suits.
 
-Exxon's certified loss was $71.6 million, plus interest at 6% a year from 1960. Our arithmetic, using simple interest:
+Exxon's loss was certified at more than $70 million in 1969. With interest and triple damages, the Court said, the figure now exceeds **$1 billion**.
 
-- 66 years at 6% adds 396%, so $71.6 million becomes about **$355 million**.
-- Tripled, that is about **$1.07 billion**, in line with the roughly $1 billion law firm Cleary Gottlieb cites.
-
-Winning is not the same as collecting. The Court accepted that Cuban state property keeps separate protection from seizure.
+Winning is not the same as collecting. The Court left open whether Cuban state property keeps separate protection from seizure. Our [report on Exxon's claim](/blog/exxon-cuba-claim-cimex-helms-burton-collecting) explains why.
 
 Behind these two sit thousands more. The Justice Department's claims commission reviewed 8,816 claims and found 5,911 valid, with principal of **$1,851,057,358**. The United States has not settled them with Cuba.
 
@@ -119,11 +116,12 @@ For the wider picture, start with [The Cuba Primer](/cuba-report).
 
 ## Methodology and Sources
 
-The $440 million, the multiple of 49 and the Exxon interest figures are our arithmetic from the cited amounts.
+The $440 million and the multiple of 49 are our arithmetic from the cited amounts.
 
 - [Havana Docks Corp. v. Royal Caribbean Cruises, US Supreme Court, May 21, 2026](https://www.supremecourt.gov/opinions/25pdf/24-983_c07d.pdf)
 - [SCOTUSblog on the ruling](https://www.scotusblog.com/2026/05/court-rules-against-cruise-lines-in-cuban-confiscation-case/)
 - [Justice Department, Foreign Claims Settlement Commission, Cuba programs](https://www.justice.gov/fcsc/claims-against-cuba)
 - SEC data: [Royal Caribbean](https://data.sec.gov/api/xbrl/companyconcept/CIK0000884887/us-gaap/LossContingencyLossInPeriod.json), [Norwegian](https://data.sec.gov/api/xbrl/companyconcept/CIK0001513761/us-gaap/LossContingencyEstimateOfPossibleLoss.json), [Carnival](https://data.sec.gov/api/xbrl/companyconcept/CIK0000815097/us-gaap/LossContingencyAccrualAtCarryingValue.json)
+- [Exxon Mobil Corp. v. Corporación CIMEX, US Supreme Court, June 23, 2026](https://www.supremecourt.gov/opinions/25pdf/24-699_f204.pdf)
 - [Cleary Gottlieb on Exxon v. CIMEX](https://www.clearygottlieb.com/-/media/files/alert-memos-2026/us-supreme-court-rules-libertad-act-eliminates-sovereign-immunity-of-cuban-agencies-and-instrumental.pdf) and [Transnational Litigation Blog on enforcement](https://tlblog.org/cimex/)
 - [22 U.S.C. 6064](https://www.law.cornell.edu/uscode/text/22/6064), on suspending the right of action
