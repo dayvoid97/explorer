@@ -153,7 +153,7 @@ export default async function CubaReportPage() {
         <section aria-labelledby="facts" className="mt-14">
           <Head id="facts">What is confirmed</Head>
           <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-black/70">
-            The main claims about the December 28 strike, and who stands behind each, as of December 29.
+            The main claims about the December 28 strike, and who stands behind each, as of the morning of December 30.
           </p>
           <div className="mt-5 overflow-x-auto">
             <table className="w-full min-w-[640px] border-collapse text-left text-[14px]">

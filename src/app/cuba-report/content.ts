@@ -11,10 +11,11 @@ export const SECTION = {
   path: '/cuba-report',
   title: 'The Cuba Primer',
   kicker: 'Special report',
-  dek: "What investors need to know about the US and Cuba: Monday's strike on Havana, the sanctions that now reach foreign companies, the state of the economy, and the listed companies with money at stake. Built from executive orders, court opinions, company filings and UN data.",
-  updated: 'December 29, 2026',
+  dek: "What investors need to know about the US and Cuba: the December 28 strike on Havana, the sanctions that now reach foreign companies, the state of the economy, and the listed companies with money at stake. Built from executive orders, court opinions, company filings and UN data.",
+  updated: 'December 30, 2026',
   // Posts shown in the section, in reading order. Titles and summaries come from the posts.
   articles: [
+    'us-cuba-asset-demands-ports-cupet-privatization',
     'cuba-sanctions-2026-embargo-secondary-sanctions-explained',
     'cuba-economy-2026-gdp-energy-tourism',
     'havana-docks-cruise-lines-helms-burton-cuba-claims',
@@ -29,7 +30,7 @@ export const newsUpdate = {
   date: 'December 29, 2026',
   title: 'Security Council ends Cuba meeting without a vote as Havana cuts US ties',
   description:
-    'Most speakers criticized the strike on Tuesday, but no resolution was put forward. US airlines regained part of Cuban airspace, and House Democrats plan a war powers vote next week.',
+    'President Trump says Secretary Rubio is delivering US terms to Havana, which denies any talks. Most Security Council speakers criticized the strike, and House Democrats plan a war powers vote next week.',
   href: '/news/2026-12-29-cuba-cuts-us-ties-security-council-war-powers',
 } as const
 
@@ -44,6 +45,7 @@ export const shortAnswer = [
   'Markets barely moved. The S&P 500 fell 0.2% and oil settled lower. Cuba is an oil importer, not an exporter, and had already stopped receiving crude.',
   'The larger financial change came on May 1, when Washington gained the power to sanction foreign companies and banks for dealing with Cuba’s state.',
   'Direct exposure among listed companies is narrow: a Canadian nickel miner, a Spanish hotel group that has left, and cruise lines facing a revived lawsuit.',
+  'Washington says it is now giving Havana its terms, without saying what they are. USA Today reported that earlier talks were about control of Cuba’s ports, land and state oil company. Neither government has officially confirmed that.',
 ] as const
 
 export const numbers = [
@@ -56,11 +58,11 @@ export const numbers = [
 ] as const
 
 export const exposure = [
-  { name: 'Sherritt International', link: 'Half of the Moa nickel and cobalt venture; a third of power producer Energas', status: 'Idle', note: 'No finished nickel or cobalt since June. Restart needs a US license and more than C$500M.', href: '/blog/sherritt-moa-cuba-nickel-cobalt-after-us-strike' },
+  { name: 'Sherritt International', link: 'Half of the Moa nickel and cobalt venture; a third of power producer Energas', status: 'Idle', note: 'No finished nickel or cobalt since June. Restart needs a US license and more than C$500M. Gillon Capital is in talks for up to 55%; nothing is signed.', href: '/blog/sherritt-moa-cuba-nickel-cobalt-after-us-strike' },
   { name: 'Carnival, Royal Caribbean, Norwegian', link: 'Lawsuit over use of Havana’s piers from 2016 to 2019', status: 'In court', note: 'About $110M each. The lawful-travel defense is undecided.', href: '/blog/havana-docks-cruise-lines-helms-burton-cuba-claims' },
-  { name: 'Exxon Mobil', link: 'Claimant: refinery and fuel assets seized in 1960', status: 'Can sue', note: 'Won on immunity 6 to 3 on June 23. Collecting is a separate problem.', href: '/blog/exxon-cuba-claim-cimex-helms-burton-collecting' },
+  { name: 'Exxon Mobil', link: 'Claimant: refinery and fuel assets seized in 1960', status: 'Can sue', note: 'Won on immunity 6 to 3 on June 23. One defendant, CUPET, is also under US sanctions. Collecting is a separate problem.', href: '/blog/exxon-cuba-claim-cimex-helms-burton-collecting' },
   { name: 'Meliá Hotels International', link: 'Managed 34 Cuban hotels at the end of 2025', status: 'Left in July', note: '€79.8M loss tied to Cuba over nine months.', href: '/blog/cuba-sanctions-2026-embargo-secondary-sanctions-explained#5-who-has-already-left' },
-  { name: 'American, Delta, Southwest', link: 'Scheduled flights to the island', status: 'Suspended', note: 'Partial airspace reopening on December 29. American canceled Cuba flights through January 1.', href: '/news/2026-12-29-cuba-strike-markets-cruise-stocks-oil-close' },
+  { name: 'American, Delta, Southwest', link: 'Scheduled flights to the island', status: 'Suspended', note: 'Most airspace reopened on December 29; eastern Cuba stayed closed. American canceled Cuba flights through January 1.', href: '/news/2026-12-29-cuba-strike-markets-cruise-stocks-oil-close' },
 ] as const
 
 export const facts = [
@@ -69,7 +71,7 @@ export const facts = [
   { claim: 'One person was injured', standing: 'Cuban government', basis: 'President Díaz-Canel' },
   { claim: 'Cuba was building attack drones and missiles there', standing: 'Disputed', basis: 'US claim, denied by Cuba. Analysts say the drones shown look small and short-range' },
   { claim: 'An attack on the US was imminent', standing: 'Not claimed', basis: 'Trump said intelligence did not indicate an imminent attack' },
-  { claim: 'Washington and Havana are talking', standing: 'Disputed', basis: 'Trump says Secretary Rubio spoke with Cuban leaders. Cuba says no talks took place' },
+  { claim: 'Washington and Havana are talking', standing: 'Disputed', basis: 'Trump says Secretary Rubio is in “hourly” contact. US media report a call with Raúl Castro’s grandson. Cuba says no talks took place' },
   { claim: 'More strikes are coming', standing: 'Unclear', basis: 'Officials told CBS News none were planned; Trump said “we may go all the way”' },
 ] as const
 
@@ -82,21 +84,23 @@ export const timeline = [
   { date: 'May 1, 2026', text: 'Executive Order 14404 opens foreign companies and banks to sanctions for dealing with Cuba’s state or key sectors.', href: `${FR}/full_text/text/2026/05/07/2026-09173.txt`, who: 'Federal Register' },
   { date: 'May 7, 2026', text: 'Washington designates military conglomerate GAESA and Moa Nickel. Sherritt suspends its direct role in Cuba. Foreign firms get until June 5 to wind down dealings with GAESA.', href: 'https://ofac.treasury.gov/faqs/1254', who: 'US Treasury; Sherritt' },
   { date: 'May 21, 2026', text: 'The Supreme Court revives Havana Docks’ case against four cruise lines, 8 to 1.', href: 'https://www.supremecourt.gov/opinions/25pdf/24-983_c07d.pdf', who: 'US Supreme Court' },
+  { date: 'Jun 11, 2026', text: 'The State Department sanctions CUPET, Cuba’s state oil and gas company.', href: 'https://www.cubatrade.org/blog/2026/6/12/ojgo6jctr6uvdhva6e69qddzu29bvx', who: 'State Department, via US-Cuba Trade and Economic Council' },
   { date: 'June 2026', text: 'Cuba’s National Assembly approves 176 economic measures, including more room for private business.', href: 'https://repositorio.cepal.org/server/api/core/bitstreams/0489fd7b-6ab9-4814-839c-3c8f4e02637b/content', who: 'ECLAC' },
   { date: 'Jun 23, 2026', text: 'The Supreme Court rules 6 to 3 that Cuban state companies cannot claim sovereign immunity in these suits.', href: 'https://www.supremecourt.gov/opinions/25pdf/24-699_f204.pdf', who: 'US Supreme Court' },
   { date: 'Jul 23, 2026', text: 'Treasury blocks Orbit, the company that processed Western Union transfers to Cuba.', href: '/blog/cuba-remittances-2026-orbit-western-union-sanctions', who: 'Financial Gurkha; ECLAC' },
   { date: 'Jul 31, 2026', text: 'A London court orders Banco Nacional de Cuba to pay the fund CRF I about £18.1 million, press reports say.', href: '/blog/cuba-foreign-debt-paris-club-spain-crf-lawsuit', who: 'Financial Gurkha; CiberCuba' },
   { date: 'Sep 30, 2026', text: 'Treasury tightens the embargo rules: no group people-to-people travel, no “U-turn” payments through US banks.', href: `${FR}/2026/09/30/2026-19973/cuban-assets-control-regulations`, who: 'Federal Register' },
   { date: 'Nov 5, 2026', text: 'Treasury adds electronics, manufacturing, marine and technology to the sectors exposed to sanctions.', href: `${FR}/2026/12/04/2026-24611/publication-of-a-cuba-related-determination`, who: 'Federal Register' },
+  { date: 'Dec 14, 2026', text: 'USA Today reports that Washington pressed Cuba to give up control of major state industries in talks that stalled in May. The White House did not respond to the paper.', href: '/blog/us-cuba-asset-demands-ports-cupet-privatization', who: 'Financial Gurkha; USA Today' },
   { date: 'Dec 16, 2026', text: 'The UN’s regional commission estimates Cuba’s economy shrank 11.5% in 2026 and projects a 5.2% fall in 2027.', href: '/blog/cuba-economy-2026-gdp-energy-tourism', who: 'Financial Gurkha; ECLAC' },
   { date: 'Dec 28, 2026', text: 'US F-35s strike a naval shipyard in Havana. Cuba reports one injury and cuts diplomatic relations.', href: '/news/2026-12-28-us-strikes-cuba-havana-shipyard', who: 'Financial Gurkha; Reuters; AP; NBC News' },
-  { date: 'Dec 29, 2026', text: 'The UN Security Council meets for more than three hours and takes no action. The US reopens part of Cuban airspace to its airlines.', href: '/news/2026-12-29-cuba-cuts-us-ties-security-council-war-powers', who: 'Financial Gurkha; NPR; CBC; Reuters' },
+  { date: 'Dec 29, 2026', text: 'The UN Security Council meets for more than three hours and takes no action. Trump says Rubio is delivering “our terms.” The US reopens most of Cuban airspace to its airlines.', href: '/news/2026-12-29-cuba-cuts-us-ties-security-council-war-powers', who: 'Financial Gurkha; NPR; CBC; CBS News' },
 ] as const
 
 export const watch = [
-  'Havana’s next move, and whether talks with Secretary Rubio happen. Trump said the US would talk “for a short period of time.”',
-  'December 30: the 48-hour war powers report to Congress falls due, and the remaining US airspace limits are set to lapse at 2 p.m. Eastern.',
-  'January 2, 2027: the date American Airlines expects to resume Cuba flights, if airspace reopens.',
+  'Washington’s terms, and whether Havana confirms any talks. Trump said US patience is “not unlimited.”',
+  'December 30: the 48-hour war powers report to Congress falls due, and the US flight ban over eastern Cuba is set to lapse at 2 p.m. Eastern.',
+  'January 2, 2027: the date American Airlines expects to resume Cuba flights.',
   'January 3: the new Congress is sworn in, with Democrats leading both chambers. A House war powers resolution is planned for the following days.',
   'January 5: a classified Senate Intelligence session on the strike, as planned.',
   'New Treasury licenses. They are the fastest way policy could ease, in our reading.',
@@ -107,6 +111,7 @@ export const watch = [
 
 export const faq = [
   { q: 'Why did the US strike Cuba in December 2026?', a: 'President Trump said the strike destroyed a drone and missile program in Havana that threatened the United States. Cuba denies having offensive weapons. The administration has published little evidence, and Trump said intelligence did not indicate an imminent attack.' },
+  { q: 'What does the US want from Cuba?', a: 'Washington has not published its terms. Secretary Rubio says Cubans should be able to choose their leaders. USA Today reported that US officials earlier pressed Havana to give up control of major state industries, which neither government has officially confirmed.' },
   { q: 'How did markets react to the US strike on Cuba?', a: 'Mildly. On December 28 the S&P 500 fell 0.2% and Brent crude settled 0.7% lower at $90.15. Cruise lines fell between 1.9% and 3%.' },
   { q: 'Which public companies are exposed to Cuba?', a: 'The clearest cases are Sherritt International, whose nickel venture is idle, and Carnival, Royal Caribbean and Norwegian, which face a lawsuit over Havana’s piers. Meliá left Cuba in July. Exxon Mobil is a claimant, not an operator.' },
   { q: 'What are US secondary sanctions on Cuba?', a: 'Penalties on foreign companies and banks for dealing with Cuba’s government or named sectors, even with no US link. Executive Order 14404 created them on May 1, 2026.' },

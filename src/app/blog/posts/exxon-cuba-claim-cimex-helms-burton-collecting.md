@@ -78,7 +78,7 @@ Many readers assume a new government in Havana would help claimants. On this law
 
 Section 302(d) says a judgment against a Cuban state agency "shall not be enforceable" against an agency of a transition government or a democratically elected one.
 
-The likelier route then is negotiation. The act itself plans for a claims agreement between Washington and Havana. A certified claimant that sues and recovers nothing can still be paid under such an agreement. One that recovers its full certified amount in court cannot be paid twice. That a deal is likelier than collection is our reading, not a forecast.
+The likelier route then is negotiation. The act itself plans for a claims agreement between Washington and Havana. A certified claimant that sues and recovers nothing can still be paid under such an agreement. One that recovers its full certified amount in court cannot be paid twice. That a deal is likelier than collection is our reading, not a forecast. USA Today reports that compensation came up in this year's [US-Cuba talks](/blog/us-cuba-asset-demands-ports-cupet-privatization).
 
 ## 6. What it means for Exxon
 
@@ -86,7 +86,7 @@ Exxon is a claimant, not an operator. It has no business in Cuba to lose. A clai
 
 The ruling matters more for others:
 
-- **Foreign partners of CUPET and CIMEX.** Their Cuban partners can now be sued in the United States.
+- **Foreign partners of CUPET and CIMEX.** Their Cuban partners can now be sued in the United States. CUPET has also been under US sanctions since June 11.
 - **Other certified claimants.** They can bring the same kind of case, if they meet the act's terms.
 - **Any future deal.** Each judgment adds to the list a negotiator must clear. See [Cuba's foreign debt](/blog/cuba-foreign-debt-paris-club-spain-crf-lawsuit) for the rest of that list.
 
@@ -122,4 +122,5 @@ The reading of what follows a change of government is our analysis of the statut
 - [22 U.S.C. 6082, liability for trafficking](https://www.law.cornell.edu/uscode/text/22/6082)
 - [Treasury, Terrorist Assets Report 2015](https://ofac.treasury.gov/system/files/126/tar2015.pdf) and [2020](https://ofac.treasury.gov/media/912651/download)
 - [Justice Department, claims against Cuba](https://www.justice.gov/fcsc/claims-against-cuba)
+- [State Department statement on CUPET, June 11, 2026, reproduced by the US-Cuba Trade and Economic Council](https://www.cubatrade.org/blog/2026/6/12/ojgo6jctr6uvdhva6e69qddzu29bvx)
 - [Transnational Litigation Blog on enforcement](https://tlblog.org/cimex/)

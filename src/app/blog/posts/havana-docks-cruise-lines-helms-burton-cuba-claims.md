@@ -1,7 +1,7 @@
 ---
 date: '12/29/2026'
 title: 'Havana Docks: The $440 Million Cuba Claim Against Cruise Lines'
-subtitle: 'Four cruise lines face judgments of about $110 million each for using a Havana pier Cuba seized in 1960. The Supreme Court revived the case in May. It is the clearest financial link between US-listed companies and Cuba.'
+subtitle: 'Four cruise lines face claims of about $110 million each for using a Havana pier Cuba seized in 1960. The Supreme Court revived the case in May. It is the clearest financial link between US-listed companies and Cuba.'
 categories: ['Cuba', 'Cruise Lines', 'Litigation', 'Helms-Burton']
 image: '/havana-docks-cruise-lines/cover.jpg'
 author: 'Kanchan'
@@ -11,7 +11,7 @@ _Disclaimer: This article is for educational purposes only and is not investment
 
 > **AI disclosure.** Researched and drafted with AI assistance from the Supreme Court's opinion, SEC data and the Justice Department's claims record, linked at the end.
 
-Cruise stocks fell the most on Monday after the [US strike on Havana](/news/2026-12-29-cuba-strike-markets-cruise-stocks-oil-close). Yet US cruise ships have not called in Cuba since 2019. The older Cuba question for these companies sits in court, and it is about where their ships docked years ago. This is part of our [Cuba primer](/cuba-report).
+Cruise stocks were among the hardest hit on December 28, after the [US strike on Havana](/news/2026-12-29-cuba-strike-markets-cruise-stocks-oil-close). Yet US cruise ships have not called in Cuba since 2019. The older Cuba question for these companies sits in court, and it is about where their ships docked years ago. This is part of our [Cuba primer](/cuba-report).
 
 ## The 60-Second Version
 
@@ -85,7 +85,7 @@ Behind these two sit thousands more. The Justice Department's claims commission 
 
 ## 6. Why the strike does not settle it
 
-Monday's reported target was a naval shipyard, not the cruise terminal in this case. The lawsuit looks back at 2016 to 2019, so nothing on the ground changes it.
+The reported target on December 28 was a naval shipyard, not the cruise terminal in this case. The lawsuit looks back at 2016 to 2019, so nothing on the ground changes it.
 
 Politics could. If a transition government took power, US law would let the president suspend the right to file **new** suits against Cuba's government. Suits already filed against cruise lines are a different matter. Any future deal between the two countries would also have to deal with the certified claims, which is why Cuba's reopening, if it comes, starts with a bill. Our [sanctions explainer](/blog/cuba-sanctions-2026-embargo-secondary-sanctions-explained) covers that sequence.
 

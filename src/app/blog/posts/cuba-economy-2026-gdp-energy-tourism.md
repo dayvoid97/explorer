@@ -11,7 +11,7 @@ _Disclaimer: This article is for educational purposes only and is not investment
 
 > **AI disclosure.** Researched and drafted with AI assistance, mainly from the UN regional commission's December 2026 report, linked at the end.
 
-Oil barely reacted to Monday's [US strike on Havana](/news/2026-12-29-cuba-strike-markets-cruise-stocks-oil-close), and the reason is in Cuba's own accounts. This is a small importer that had already stopped importing. The best single source is the UN's Economic Commission for Latin America and the Caribbean, known as ECLAC or CEPAL, which published its year-end estimate on December 16. This is part of our [Cuba primer](/cuba-report).
+Oil barely reacted to the December 28 [US strike on Havana](/news/2026-12-29-cuba-strike-markets-cruise-stocks-oil-close), and the reason is in Cuba's own accounts. This is a small importer that had already stopped importing. The best single source is the UN's Economic Commission for Latin America and the Caribbean, known as ECLAC or CEPAL, which published its year-end estimate on December 16. This is part of our [Cuba primer](/cuba-report).
 
 ## The 60-Second Version
 
@@ -94,12 +94,12 @@ In June, Cuba's National Assembly approved 176 economic measures. Security Counc
 - A cut in the profit tax from 35% to 30%, and a value-added tax planned for 2027.
 - Since October, an end to the state oil company's monopoly.
 
-US officials have reportedly said they expect political reform as well, not only economic change.
+US officials have reportedly said they expect political reform as well, not only economic change. USA Today reports they also pressed for [control of major state industries](/blog/us-cuba-asset-demands-ports-cupet-privatization).
 
 ## 6. What could change the outlook
 
 - **Fuel.** Almost everything else follows from it. Any licensed or tolerated flow of fuel would show up quickly in power supply and output.
-- **Flights.** American Airlines, the largest US carrier to the island, plans to resume on January 2 if airspace reopens.
+- **Flights.** American Airlines, the largest US carrier to the island, expects to resume on January 2. US regulators reopened most of Cuba's airspace on December 29.
 - **Sanctions.** Banks and shippers act on US rules long before courts do.
 - **Security.** Further strikes, or a negotiated opening, would each make the 2027 projection out of date.
 

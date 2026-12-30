@@ -11,7 +11,7 @@ _Disclaimer: This article is for educational purposes only. It is not investment
 
 > **AI disclosure.** Researched and drafted with AI assistance from the executive orders, Federal Register rules and Treasury guidance linked at the end.
 
-For most of its life, the US embargo on Cuba bound Americans. A Spanish hotel group or a Canadian miner could do business in Havana as long as the deal stayed clear of the United States. That changed on May 1, 2026. This is the legal backdrop to Monday's [US strike on Havana](/news/2026-12-28-us-strikes-cuba-havana-shipyard). It is one part of our [Cuba primer](/cuba-report).
+For most of its life, the US embargo on Cuba bound Americans. A Spanish hotel group or a Canadian miner could do business in Havana as long as the deal stayed clear of the United States. That changed on May 1, 2026. This is the legal backdrop to the December 28 [US strike on Havana](/news/2026-12-28-us-strikes-cuba-havana-shipyard). It is one part of our [Cuba primer](/cuba-report).
 
 ## The 60-Second Version
 
@@ -56,7 +56,7 @@ Executive Order 14404 reaches three groups.
 
 That third group is why the order travels so far. A hotel group may be willing to take the risk. Its bank usually is not. This is what lawyers call a secondary sanction: the penalty falls on a third party with no American link at all.
 
-GAESA itself had been on the US blacklist since December 21, 2020, Treasury notes. What changed on May 7 was the consequence for everyone else. Later designations followed the same logic: the state foreign-trade group GECOMEX and the port and shipping group GEMAR on July 13, and the construction ministry on August 20.
+GAESA itself had been on the US blacklist since December 21, 2020, Treasury notes. What changed on May 7 was the consequence for everyone else. Moa Nickel S.A. was named the same day. Later designations followed the same logic: the state oil company CUPET on June 11, the state foreign-trade group GECOMEX and the port and shipping group GEMAR on July 13, the construction ministry on August 20, and four nickel-sector firms on September 17.
 
 Being named in a sector is a risk, not an automatic penalty. Sherritt International, the Canadian nickel producer, suspended its direct role in Cuba on May 7 while stating it had **not** been designated.
 
@@ -99,7 +99,7 @@ Markets sometimes trade a change of government as if sanctions would vanish the 
 3. That government must meet a list of conditions, including planning elections within 18 months. It may not include Fidel or Raúl Castro.
 4. The embargo is **terminated** only after a democratically elected government is in power.
 
-The 2026 layers are different. They rest on executive orders, and a president can revoke those alone. Licenses are faster still: Treasury has already issued one allowing fuel deliveries to Sherritt's venture. Our read is that any easing would show up first in licenses, then in the 2026 orders, and last in the embargo.
+The 2026 layers are different. They rest on executive orders, and a president can revoke those alone. Licenses are faster still: Treasury has already issued one allowing fuel deliveries to Sherritt's venture. That limit matters for the [deal Washington has reportedly sought](/blog/us-cuba-asset-demands-ports-cupet-privatization) with Havana. Our read is that any easing would show up first in licenses, then in the 2026 orders, and last in the embargo.
 
 ## Frequently Asked Questions
 
@@ -141,6 +141,7 @@ We read the executive orders and rules directly and used news reports only for e
 - [Cuban Assets Control Regulations, amended September 30, 2026](https://www.federalregister.gov/documents/2026/09/30/2026-19973/cuban-assets-control-regulations)
 - [22 U.S.C. 6032](https://www.law.cornell.edu/uscode/text/22/6032), [6064](https://www.law.cornell.edu/uscode/text/22/6064) and [6065](https://www.law.cornell.edu/uscode/text/22/6065), the Helms-Burton provisions
 - [Reuters via BNN Bloomberg, hotel exits, June 2, 2026](https://www.bnnbloomberg.ca/business/international/2026/06/02/cuba-defends-military-run-gaesa-as-us-sanctions-prompt-hotel-exodus/)
+- [State Department statement on CUPET, June 11, 2026, reproduced by the US-Cuba Trade and Economic Council](https://www.cubatrade.org/blog/2026/6/12/ojgo6jctr6uvdhva6e69qddzu29bvx) and [UPI via Yahoo on the September 17 nickel sanctions](https://www.yahoo.com/news/politics/articles/u-sanctions-cubas-nickel-reserves-063633360.html)
 - [Squire Patton Boggs on the May 1 order](https://www.squirepattonboggs.com/insights/publications/the-1-may-2026-executive-order-on-cuba-a-new-era-for-us-sanctions-on-cuba/)
 - [Security Council Report, December 28, 2026](https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php) and [Al Jazeera, December 27, 2026](https://aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment)
 - [Hosteltur on Meliá's nine-month results](https://www.hosteltur.com/179678_melia-eleva-sus-ingresos-un-73-pero-su-beneficio-cae-un-474-por-el-efecto-cuba.html)

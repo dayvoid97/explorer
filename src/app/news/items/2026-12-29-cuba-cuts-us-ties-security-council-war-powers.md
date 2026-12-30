@@ -1,7 +1,7 @@
 ---
 date: '12/29/2026'
 headline: 'Security Council Ends Cuba Meeting Without a Vote as Havana Cuts US Ties'
-dek: 'Havana severed diplomatic relations and reported one injury. Most Security Council speakers criticized the US strike on Tuesday, but no resolution was put forward. House Democrats plan a war powers vote next week.'
+dek: 'Havana severed diplomatic relations and reported one injury. Most Security Council speakers criticized the US strike on Tuesday, but no resolution was put forward. President Trump says Secretary Rubio is delivering US terms. House Democrats plan a war powers vote next week.'
 tags: ['Cuba', 'Congress', 'United Nations', 'Geopolitics']
 image: '/news/cuba-diplomacy-congress-2026-12-29.jpg'
 sources:
@@ -17,6 +17,12 @@ sources:
     url: 'https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html'
   - name: 'CBS News, Cuba Live Updates (December 29, 2026)'
     url: 'https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/'
+  - name: 'CBS News, Trump Says U.S. Is Having "Extremely Good Talks" With Cuba (updated December 30, 2026)'
+    url: 'https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/'
+  - name: 'USA Today via Yahoo News, Rubio Tells Castro''s Grandson US Wants Deal (December 29, 2026)'
+    url: 'https://www.yahoo.com/news/politics/articles/rubio-tells-castros-grandson-us-232027867.html'
+  - name: 'Simple Flying, citing AP, FAA Lifts Most Of Its Cuba Flight Ban (December 29, 2026)'
+    url: 'https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/'
   - name: 'Al Jazeera, Cuba Cuts Diplomatic Ties With US After Attack (December 28, 2026)'
     url: 'https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks'
   - name: 'NPR, Will Strikes on Cuba Pressure the New Congress to Reassert Its Power Over War? (December 28, 2026)'
@@ -41,10 +47,10 @@ The General Assembly could still vote on the strike. Its resolutions are not bin
 
 ## What is now confirmed
 
-- **Diplomatic ties.** Foreign Minister Bruno Rodríguez announced the break and said US diplomats would get a deadline to leave. A State Department official said none had been received.
+- **Diplomatic ties.** Foreign Minister Bruno Rodríguez announced the break and said US diplomats would have to leave. A State Department official said on Tuesday that no deadline had been received.
 - **Injuries.** President Miguel Díaz-Canel said one person was hurt and a small fire was put out. No US injuries were reported.
 - **Damage.** NBC News journalists saw the bombed facility on Tuesday. They described it as destroyed but still standing, with cleanup under way.
-- **Airspace.** The US aviation regulator reopened part of Cuban airspace to US airlines on Tuesday, Reuters reported. Part of the Havana region stays closed until 2 p.m. Eastern on Wednesday.
+- **Airspace.** The US aviation regulator reopened most of Cuban airspace to US airlines on Tuesday, including Havana. A block over eastern Cuba stays closed until 2 p.m. Eastern on Wednesday. European regulators advise airlines to stay away until January 4.
 
 ## What is still disputed
 
@@ -52,9 +58,19 @@ Trump says the site built drones and missiles that directly threatened the Unite
 
 Independent evidence is thin. Analysts at the Center for Strategic and International Studies told NBC News that the drones in photos released by the White House look small and limited in range. One resembled a commercial model. Trump also said intelligence did not point to an imminent attack, CBS News reported.
 
+## Are the two sides talking?
+
+Washington says yes and Havana says no. Trump said on Tuesday that Secretary of State Marco Rubio was in touch with Cuba on an "hourly basis" and had been sent "to deliver our terms." He did not say what the terms are.
+
+Rubio briefly phoned Raúl Guillermo Rodríguez Castro, a grandson of former president Raúl Castro, on Monday, the New York Times first reported. A source told USA Today that Rubio said the US still wants a deal and warned of more military action without progress. Rodríguez Castro holds no official post.
+
+Rubio would not name his counterparts. "We don't want dominion. We don't want domination," he said. Cuba's foreign minister denied any talks before, during or after the strike.
+
+USA Today reported on December 14 that Washington had earlier pressed Cuba to give up [control of major state industries](/blog/us-cuba-asset-demands-ports-cupet-privatization). The White House has not confirmed that.
+
 ## Will there be more strikes?
 
-The signals conflict. Trump says Secretary of State Marco Rubio has spoken with Cuban leaders. Cuba says no talks took place. US officials told CBS News that none were planned. Trump said "we may go all the way," and also that Washington was willing to talk "for a short period of time." Díaz-Canel said Cuba would do everything possible to prevent escalation and would respond forcefully to any further attack.
+The signals conflict. US officials told CBS News that no further strikes were planned. Trump said "we may go all the way," and also that Washington was willing to talk "for a short period of time." Díaz-Canel said Cuba would do everything possible to prevent escalation and would respond forcefully to any further attack.
 
 ## How other countries responded
 
@@ -76,7 +92,7 @@ Some Republicans have asked for answers too. Senator John Curtis of Utah said th
 
 | Date | Event |
 | --- | --- |
-| December 30 | War powers report to Congress due; partial airspace closure set to end at 2 p.m. Eastern |
+| December 30 | War powers report to Congress due; closure over eastern Cuba set to end at 2 p.m. Eastern |
 | January 3 | New Congress sworn in |
 | January 5 | Classified Senate Intelligence session on the strike, as planned |
 | January 27 | Hearing at which Senator Chris Coons has asked Secretary Rubio to testify |

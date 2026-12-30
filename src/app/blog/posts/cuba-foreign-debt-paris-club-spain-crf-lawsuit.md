@@ -96,7 +96,7 @@ If relations with Washington ever reopened, a debt deal would need three groups 
 - **Funds** hold loans governed by English law and can sue.
 - **US claimants** rely on US statutes. Washington would normally negotiate for them. See [Exxon's claim](/blog/exxon-cuba-claim-cimex-helms-burton-collecting).
 
-This is our analysis. No such talks have been announced.
+This is our analysis. No debt talks of this kind have been announced. USA Today reports that compensation for US claimants came up in this year's [US-Cuba talks](/blog/us-cuba-asset-demands-ports-cupet-privatization), which stalled in May.
 
 ## Frequently Asked Questions
 

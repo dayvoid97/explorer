@@ -9,6 +9,10 @@ sources:
     url: 'https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/'
   - name: 'Reuters via Yahoo Finance, FAA Eases Cuba Airspace Restrictions (December 29, 2026)'
     url: 'https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html'
+  - name: 'Simple Flying, citing AP, FAA Lifts Most Of Its Cuba Flight Ban (December 29, 2026)'
+    url: 'https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/'
+  - name: 'Reuters via BNN Bloomberg, Sherritt Chief Hopes US Will Lift Sanctions on Cuba Mine Soon (December 29, 2026)'
+    url: 'https://www.bnnbloomberg.ca/business/company-news/2026/12/29/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon-shares-soar/'
   - name: 'CNBC, Markets Shrug Off U.S. Strike on Cuba (December 29, 2026)'
     url: 'https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html'
   - name: 'Al Jazeera, Asia''s Stock Markets Climb, Shrugging Off US Strikes on Cuba (December 29, 2026)'
@@ -43,7 +47,7 @@ Norwegian Cruise Line fell 3%, Royal Caribbean 2.3% and Carnival 1.9%. Southwest
 
 US cruise ships have not called in Cuba since 2019, so investors were weighing the wider Caribbean in its busiest season. The lines also carry an older Cuba issue in court: [the Havana Docks claim](/blog/havana-docks-cruise-lines-helms-burton-cuba-claims).
 
-For airlines the effect was direct. The aviation regulator closed Cuban airspace to US carriers until 9 a.m. Eastern on Tuesday. It then reopened part of it, and kept part of the Havana region shut until 2 p.m. Eastern on Wednesday, Reuters reported. American, the largest operator to the island, canceled its Cuba flights through January 1.
+For airlines the effect was direct. The aviation regulator closed Cuban airspace to US carriers and later extended the ban into Tuesday. On Tuesday afternoon it reopened most of the airspace, including Havana. A block over eastern Cuba stays shut until 2 p.m. Eastern on Wednesday. American, the largest operator to the island, canceled its Cuba flights through January 1.
 
 ## Why oil shrugged
 
@@ -61,6 +65,8 @@ Brent rose early on Tuesday after more tanker attacks near the Strait of Hormuz,
 | Brent crude | $89.37 | -0.9% |
 
 Large technology stocks weighed most, the Associated Press reported. Norwegian fell another 1.6% and American 0.7%, while Carnival ended flat. The 10-year Treasury yield rose to 5.06%.
+
+One small stock moved the other way. Sherritt International, the Canadian partner in Cuba's Moa nickel mine, was up 67.5% at C$0.34 in early afternoon trading in Toronto, Reuters reported. The [mine has been idle since June](/blog/sherritt-moa-cuba-nickel-cobalt-after-us-strike).
 
 Goldman Sachs analysts told clients they saw "limited earnings impact" for cruise lines so far, Reuters reported. They added that near-term Caribbean bookings could soften.
 
